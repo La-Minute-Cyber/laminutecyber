@@ -1,7 +1,7 @@
 {
     "name": "Gabin Fouquet",
     "image" : "img/authors/gabin/gabin.jpg",
-    "bio": "Product owner chez Escape, passionné par la cybersécurité et l'open source. J'aime partager mes connaissances et aider les autres à apprendre.",
+    "bio": "PM chez Escape le jour, lecteur compulsif de post-mortems la nuit. Je raconte les incidents cyber comme des histoires, parce que c'est souvent ce qu'ils sont.",
     "social": [
         { "linkedin": "https://linkedin.com/in/gabin-fouquet" },
         { "github": "https://github.com/GabinFqt" }
