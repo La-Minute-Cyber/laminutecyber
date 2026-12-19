@@ -1,0 +1,59 @@
+name: Captures
+
+# Fabrique les captures de sources primaires décrites dans les captures.yml des articles
+# et les ajoute à la branche de la pull request (voir scripts/captures.py).
+
+on:
+  pull_request:
+    paths:
+      - "content/**/captures.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: captures-${{ github.head_ref }}
+  cancel-in-progress: false
+
+jobs:
+  captures:
+    # Uniquement pour les branches de ce dépôt (pas les forks) : il faut pouvoir pousser.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer Playwright
+        run: |
+          pip install playwright pyyaml
+          python -m playwright install --with-deps chromium
+
+      - name: Produire les captures manquantes
+        id: captures
+        run: python3 scripts/captures.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+        continue-on-error: true
+        shell: bash -o pipefail {0}
+
+      - name: Ajouter les captures à la pull request
+        run: |
+          git add content
+          if git diff --cached --quiet; then
+            echo "Rien à ajouter."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Captures automatiques"
+            git push
+          fi
+
+      - name: Signaler un échec
+        if: steps.captures.outcome == 'failure'
+        run: |
+          echo "Au moins une capture a échoué : voir le résumé du job."
+          exit 1

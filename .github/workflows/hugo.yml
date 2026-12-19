@@ -6,6 +6,9 @@ on:
   push:
     branches:
       - main
+  # Sur les pull requests : construction seulement, pour que la relecture voie si le site compile.
+  # Le déploiement reste réservé à main (condition de l'étape Deploy).
+  pull_request:
   schedule:
     - cron: "0 5 * * *"
 
