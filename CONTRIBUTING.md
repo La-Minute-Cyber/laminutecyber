@@ -28,12 +28,14 @@ Longueur visée : 250 à 350 mots hors front matter.
 
 ## Les images
 
-- La couverture `featured.png` est générée par `scripts/covers.py` à partir du titre et de la rubrique :
+- La couverture `featured.png` est générée par `scripts/covers.py` : fond noir, rubrique en rouge, titre court en blanc, et une ligne grise en dessous. Les couleurs sont celles du logo et sont fixées dans le script.
   ```bash
   pip install cairocffi pyyaml
   python3 scripts/covers.py content/news/mon-article
   ```
-  Champs optionnels : `coverTitle` (titre plus court pour l'image) et `coverKicker` (étiquette en haut à droite, par exemple l'identifiant CVE).
+  Deux champs du front matter servent à la couverture :
+  - `coverTitle` (à remplir) : le titre affiché en grand, 2 à 4 mots. Sans lui, le script prend le titre complet de l'article, trop long pour l'image.
+  - `coverKicker` (optionnel) : la ligne grise sous le titre, par exemple l'identifiant CVE. Sans lui, c'est la date.
 - Pas d'image générée par IA, pas de logo de marque.
 - Dans le corps de l'article : captures ou schémas issus de la source (avec un lien vers elle), ou photos sous licence libre avec leur crédit.
 
@@ -42,6 +44,7 @@ Longueur visée : 250 à 350 mots hors front matter.
 ```yaml
 ---
 title: "Titre factuel, sans emoji"
+coverTitle: "Roundcube"
 date: 2025-06-05
 tags: ["Roundcube", "CVE"]
 summary: "Une ou deux phrases qui donnent l'information, pas une accroche."
