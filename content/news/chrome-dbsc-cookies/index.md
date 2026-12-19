@@ -10,7 +10,7 @@ authors:
     - "gabin"
 ---
 
-Fin mai 2026, Google a activé par défaut DBSC (Device Bound Session Credentials) dans Chrome pour Windows, pour les comptes Google Workspace comme personnels. Le déploiement graduel a commencé le 25 mai. Annoncé en avril 2024, il lie chaque session à l'appareil qui l'a ouverte pour priver de valeur les cookies volés.
+Fin mai 2026, Google a activé par défaut DBSC (Device Bound Session Credentials) dans Chrome pour Windows pour les comptes Google Workspace ; la fonctionnalité est également disponible pour les abonnés Workspace Individual et les utilisateurs à compte Google personnel. Le déploiement graduel a commencé le 25 mai. Annoncé en avril 2024, il lie chaque session à l'appareil qui l'a ouverte pour priver de valeur les cookies volés.
 
 ![Le mécanisme DBSC en quatre étapes](dbsc-etapes.png)
 
