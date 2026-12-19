@@ -1,7 +1,7 @@
 ---
 title: "Black-out du 17 novembre : une rumeur virale démentie, un exercice national prévu en 2027"
 coverTitle: "Rumeur black-out"
-coverKicker: "Exercice national · 17 novembre 2026"
+coverKicker: "Démenti · 17 novembre 2026"
 date: 2026-11-17
 showHero: False
 tags: ["Black-out", "Résilience", "SGDSN", "Infrastructures critiques", "Désinformation"]
