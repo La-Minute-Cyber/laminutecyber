@@ -145,6 +145,16 @@
 @media screen and (min-width: 768px) {
     .thumbnail {
         height: auto;
+        /* Zoom léger pour que le texte des couvertures reste lisible : à
+           partir de md la vignette fait toujours 300 px de large, donc le
+           recadrage est déterministe. À 130 %, l'image est affichée à 390 px
+           dans la boîte de 300 px : 45 px sont rognés de chaque côté à
+           l'écran, soit x[138,1062] dans l'image d'origine — la zone sûre
+           des couvertures (x[200,1000], voir scripts/covers.py) reste
+           entièrement visible. Le texte gagne 30 % par rapport à `contain`.
+           En dessous de md on garde `contain` : la boîte y fait toute la
+           largeur de la carte et un zoom rognerait le haut/le bas. */
+        background-size: 130% auto;
     }
 }
 
