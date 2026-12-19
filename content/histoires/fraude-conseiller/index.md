@@ -1,96 +1,34 @@
 ---
-title: "🎣 Du phishing à l’arnaque au faux conseiller : la nouvelle ruse des cybercriminels"
+title: "Arnaque au faux conseiller : un SMS d'hameçonnage, puis un appel"
+coverTitle: "Faux conseiller"
 date: 2025-07-29
 showHero: true
-tags: ["Phishing", "Ingénierie sociale", "Cybersécurité", "Fraude", "Conseiller"]
-summary: "Les cybercriminels affinent leurs méthodes : après avoir piégé leurs victimes par phishing, ils les appellent en se faisant passer pour leur banque, un opérateur ou même la police. Décryptage d’une arnaque en plein essor."
+tags: ["Phishing", "Ingénierie sociale", "Fraude bancaire"]
+summary: "Les escrocs combinent désormais hameçonnage et appel téléphonique : les informations volées par SMS servent à rendre crédible le faux conseiller qui rappelle ensuite. Comment ça marche et comment réagir."
 authors:
   - "gabin"
 ---
 
+L'arnaque au faux conseiller bancaire n'est pas nouvelle, mais elle s'est perfectionnée en s'appuyant sur une première étape d'hameçonnage. Le principe : quand le faux conseiller appelle, il sait déjà beaucoup de choses sur vous, et c'est précisément ce qui le rend crédible.
 
-## 📞 Une escroquerie en deux temps
+## Le scénario type
 
-Les **arnaques au faux conseiller** ne sont pas nouvelles, mais leur sophistication actuelle marque un tournant. Désormais, les cybercriminels orchestrent **des attaques en plusieurs étapes**, combinant **phishing** et **ingénierie sociale téléphonique** pour manipuler leurs victimes.
+1. **L'hameçonnage.** Un SMS ou un e-mail imite un message de livraison, des impôts, de l'Assurance maladie ou de votre banque. Le lien mène à un faux site qui demande nom, adresse, téléphone, parfois identifiants bancaires.
+2. **L'appel.** Quelques heures ou jours plus tard, un « conseiller » appelle pour signaler une opération suspecte sur votre compte. Il cite vos informations, parfois le nom de votre agence, et le numéro affiché peut ressembler à celui de votre banque.
+3. **La manipulation.** Pour « bloquer la fraude », il vous demande de valider une opération dans votre application, de lui donner un code reçu par SMS, d'ajouter un bénéficiaire, ou d'installer un logiciel d'assistance à distance (AnyDesk, TeamViewer). En réalité, c'est vous qui autorisez le paiement frauduleux.
 
-### Le scénario type :
-1. 📩 **Étape 1 — Phishing classique**  
-   Un e-mail ou SMS frauduleux vous invite à cliquer sur un lien (faux site de banque, impôts, livraison, etc.). L’objectif : **récupérer vos identifiants ou données personnelles** (numéro de téléphone, nom, adresse, etc.).
+## Pourquoi ça marche
 
-2. 📲 **Étape 2 — Appel téléphonique du “conseiller”**  
-   Quelques minutes ou heures plus tard, **un appel** prétend venir de votre banque, opérateur téléphonique ou un service officiel.  
-   Le faux conseiller évoque une “tentative de fraude détectée” et **gagne votre confiance** en citant précisément les informations que vous avez fournies dans l’étape 1.
+L'urgence (« votre compte va être vidé dans les minutes qui viennent »), l'apparente légitimité (vos données, un ton professionnel, un numéro qui inspire confiance) et l'inversion des rôles : la victime croit protéger son argent au moment où elle le perd. Ce point compte aussi pour la suite, car la banque peut contester le remboursement si c'est le client qui a lui-même validé l'opération.
 
----
+## Comment réagir
 
-## 🎭 Pourquoi ça marche ?
+- Une banque ne demande jamais de valider une opération ou de communiquer un code pour en **annuler** une autre. Si on vous le demande, c'est une arnaque.
+- En cas de doute, raccrochez et rappelez vous-même le numéro habituel de votre conseiller ou celui inscrit au dos de votre carte.
+- Ne cliquez pas sur les liens reçus par SMS : passez par l'application ou le site officiel.
+- Transférez les SMS frauduleux au 33700, signalez l'arnaque sur [cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr/) ou [17cyber.gouv.fr](https://www.17cyber.gouv.fr/), et si de l'argent est parti, prévenez immédiatement votre banque et portez plainte.
 
-### 1. **Le sentiment d’urgence**  
-“Votre compte va être bloqué dans 10 minutes”, “Une fraude est en cours”... La peur pousse à obéir sans réfléchir.
+## Sources
 
-### 2. **La légitimité apparente**  
-- Le numéro affiché est souvent usurpé (spoofing)
-- Le ton est professionnel
-- Ils savent déjà qui vous êtes
-
-### 3. **Le transfert de responsabilité**  
-“Vous devez valider cette transaction pour annuler la fraude” → la victime **croit protéger son compte** alors qu’elle le vide.
-
----
-
-## 🧠 Quels objectifs derrière l'appel ?
-
-- Vol de **codes temporaires** (3DSecure, OTP, validation bancaire)
-- Installation à distance d’un logiciel d’accès (Anydesk, TeamViewer)
-- Incitation à réaliser un **virement immédiat**
-- Récupération de **documents d’identité**
-
----
-
-## 🛑 Comment réagir et se protéger ?
-
-### ✅ 1. **Toujours douter d’un appel non sollicité**
-Même si le numéro semble correct, **ne jamais valider d’opération sensible à distance**.
-
-### ✅ 2. **Ne cliquez pas sur les liens de mails ou SMS suspects**
-Vérifiez toujours les URL, même si l’expéditeur semble légitime.
-
-### ✅ 3. **Raccrochez et rappelez par un canal officiel**
-Utilisez le numéro présent sur votre carte bancaire ou site officiel.
-
-### ✅ 4. **Ne donnez jamais vos codes temporaires**
-Aucun conseiller légitime ne vous demandera un code reçu par SMS ou e-mail.
-
-### ✅ 5. **Signalez l'attaque**
-- Sur **https://www.cybermalveillance.gouv.fr/**  
-- Par SMS au **33700** pour les spams mobiles  
-- Déposez plainte si nécessaire
-
----
-
-## 🔍 Exemples récents
-
-- **Banques en ligne ciblées** : Boursorama, N26, Revolut
-- **Opérateurs mobiles** : Orange, Free, SFR
-- **Faux policiers ou agents ANSSI** : tentative de légitimation via l’autorité
-
-> 📰 En 2024, plus de **40 % des escroqueries bancaires** ont impliqué un contact téléphonique après phishing (source : Observatoire de la sécurité des moyens de paiement).
-
----
-
-## 🧠 En conclusion
-
-Le phishing n’est plus un simple piège par e-mail. Il devient **un point d’entrée vers une attaque bien plus orchestrée**, mêlant psychologie, données personnelles et pressions émotionnelles.
-
-La vigilance ne s’arrête pas à votre boîte mail : elle se poursuit **jusqu’à votre téléphone.**
-
----
-
-## 🧰 Ressources utiles
-
-- [Cybermalveillance.gouv.fr – Guide phishing](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/phishing-hameconnage)
-- [Signal Spam](https://www.signal-spam.fr/)
-- [33700 – Plateforme de lutte contre les spams SMS et appels](https://www.33700.fr/)
-
----
-
+- [Fiche réflexe hameçonnage (Cybermalveillance.gouv.fr)](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing)
+- [33700, signalement des SMS et appels indésirables](https://www.33700.fr/)

@@ -1,43 +1,17 @@
 ---
-title: "📬 Contact"
+title: "Contact"
 draft: false
 showDate: false
 showZenMode: false
 showPagination: false
 ---
-### 🧠 Qui sommes-nous ?
 
-**La Minute Cyber**, c’est un site d’actualité 100 % cybersécurité, publié chaque jour au format court !
-Nos articles sont conçus pour être **rapides à lire**, tout en conservant une **pertinence technique**.
+La Minute Cyber publie de l'actualité cybersécurité au format court : des articles qui se lisent en une ou deux minutes, avec leurs sources, pour les débutants curieux comme pour les gens du métier.
 
-> Que vous soyez **débutant curieux**, **expert confirmé** ou **passionné de veille**,  
-> nos contenus s’adressent à **tous les niveaux d’expertise**.
+## Écrire avec nous
 
----
+Le site est ouvert aux contributions. Si vous voulez proposer un article ou corriger une erreur, tout se passe sur [GitHub](https://github.com/La-Minute-Cyber/laminutecyber) : la charte éditoriale est dans le fichier [CONTRIBUTING.md](https://github.com/La-Minute-Cyber/laminutecyber/blob/main/CONTRIBUTING.md).
 
-### 🎯 Notre approche
+## Nous écrire
 
-Nous sélectionnons chaque sujet avec soin pour **aller à l’essentiel**, sans sacrifier la **qualité de l’analyse**.  
-
-Notre objectif :
-
-> **Fournir une information concise mais exigeante, utile pour comprendre le monde de la cyber sécurité d’aujourd’hui.**
-
----
-
-### ✍️ Envie de collaborer ?
-
-Nous sommes toujours à la recherche de **nouvelles plumes**, d’**idées fraîches** ou d’**analyses éclairantes**.  
-Tu veux écrire un article ? Proposer un format ? Partager ta veille cyber ?
-
-> **Rejoins la team !**  
-> Partage ta vision, ton expertise, ou ton coup de cœur tech.
-
-➡️ Consulte la section [Ajouter un article](#-ajouter-un-article) pour savoir comment faire.
-
----
-
-### 📩 Une question ? Un projet ? Un partenariat ?
-
-Pour toute demande d’information, suggestion ou autre collaboration :  
-📧 **[contact@laminutecyber.fr](mailto:contact@laminutecyber.fr)**
+Pour une question, une suggestion de sujet ou une erreur à signaler : [contact@laminutecyber.fr](mailto:contact@laminutecyber.fr).

@@ -1,71 +1,34 @@
 ---
-title: "🇪🇺 EUVD – L’Europe lance sa propre base de vulnérabilités"
+title: "EUVD : l'Europe ouvre sa propre base de vulnérabilités, en complément du CVE"
+coverTitle: "EUVD"
 date: 2025-06-23
 showHero: True
-tags: ["EUVD", "ENISA", "NIS2", "Cybersécurité"]
-summary: "L’ENISA annonce le lancement de l’EUVD, une base européenne de vulnérabilités pour renforcer la souveraineté numérique face à CVE/MITRE et au contexte géopolitique."
+tags: ["EUVD", "ENISA", "NIS2", "CVE"]
+summary: "Prévue par NIS2, la base européenne de vulnérabilités de l'ENISA est en ligne depuis mai. Elle arrive quelques semaines après la frayeur autour du financement du programme CVE."
 authors:
     - "lucas"
 ---
 
-> Vous avez et vous allez beaucoup voir dans nos articles des références à l’**EUVD**, donc voici une explication de ce qu'est cette base de données.  
-> Parce qu’on est **européens et fiers de l’être**, nous allons souvent prendre ceci en **référence principale** !
+Depuis le 13 mai, l'ENISA, l'agence européenne de cybersécurité, met en ligne la [European Vulnerability Database](https://euvd.enisa.europa.eu/) (EUVD). Le projet était prévu par la directive NIS2, qui charge l'agence de tenir un registre européen des vulnérabilités connues publiquement.
 
----
+## Ce qu'on y trouve
 
-## 🌍 Qu’est-ce que l’EUVD ?
+Pour chaque vulnérabilité, l'EUVD donne un identifiant propre (EUVD-2025-xxxxx) et l'identifiant CVE correspondant quand il existe, le produit et les versions touchés, le score de gravité, l'état d'exploitation et les liens vers les avis des éditeurs et des CSIRT. Elle propose trois vues pratiques : les vulnérabilités critiques, celles activement exploitées, et celles coordonnées par des CSIRT européens.
 
-L’**EUVD (European Vulnerability Database)** est une base de données **européenne centralisée** dédiée aux vulnérabilités affectant les produits et services numériques utilisés sur le territoire de l’UE.  
-Elle est **pilotée par l’ENISA**, dans le cadre de la directive **NIS 2**, et vise à compléter voire surpasser le CVE/MITRE américain.
+En pratique, elle joue un rôle proche de celui de la NVD américaine : elle n'invente pas une nouvelle numérotation concurrente, elle agrège et enrichit des informations publiées ailleurs. L'ENISA est d'ailleurs elle-même autorité de numérotation CVE (CNA).
 
----
+## Pourquoi maintenant
 
-## 🚀 Pourquoi une base européenne maintenant ?
+Le calendrier tient à NIS2, mais le contexte a donné un écho particulier au lancement. Mi-avril, le contrat du gouvernement américain avec MITRE, qui gère le programme CVE, a failli ne pas être renouvelé. La CISA l'a prolongé au dernier moment, pour onze mois. Pendant quelques heures, toute la gestion des vulnérabilités dans le monde, qui repose sur les identifiants CVE, a semblé menacée.
 
-Plusieurs raisons justifient ce lancement stratégique :
+L'ENISA insiste sur la complémentarité avec le CVE, pas la concurrence. Mais disposer d'une base sous contrôle européen réduit la dépendance à un programme financé par un seul gouvernement.
 
-- ⚖️ **Souveraineté numérique** : reprendre le contrôle sur les données critiques de cybersécurité.
-- 🔍 **Contexte géopolitique tendu** : Donald Trump a menacé de couper les financements à **MITRE**, qui gère CVE.
-- 📊 **Amélioration du reporting** : format **CSAF**, enrichissement des données, alertes UE coordonnées.
-- 🔄 **Interopérabilité** : l’EUVD est compatible avec les outils existants via des formats standardisés.
+## Ce que ça change pour vous
 
----
+Pas grand-chose à court terme : les identifiants CVE restent la référence et vos outils continueront de les utiliser. L'EUVD est surtout utile pour sa vue sur les vulnérabilités exploitées et sur les avis des CSIRT européens. Elle prendra plus de poids avec le Cyber Resilience Act, qui obligera les fabricants à signaler à l'ENISA les vulnérabilités activement exploitées dans leurs produits.
 
-## 🛠️ Ce que propose l’EUVD
+## Sources
 
-Contrairement à une base CVE brute, l’EUVD met l’accent sur :
-
-- ✅ **Données enrichies** : statut d’exploitation, niveau de criticité européen, remédiations proposées
-- 🌐 **Coordination UE** : alertes transfrontalières, partagées avec les CERT nationaux
-- 📦 **Interopérabilité** : standard **CSAF (Common Security Advisory Framework)**
-- 🧠 **Orientation pratico-pratique** pour les RSSI, CERTs et éditeurs
-
----
-
-## 🔐 EUVD vs CVE/MITRE
-
-| Critère                      | EUVD (ENISA)                       | CVE (MITRE, USA)                  |
-|-----------------------------|------------------------------------|----------------------------------|
-| Piloté par                  | 🇪🇺 ENISA                          | 🇺🇸 MITRE (USA)                   |
-| Standard utilisé            | CSAF (interopérable, structuré)    | JSON CVE, NVD XML                |
-| Alertes synchronisées       | Oui, au niveau UE                  | Non                              |
-| Contexte géopolitique neutre| Oui                                | Non (soumis CLOUD Act & pression politique) |
-| Objectif principal          | Résilience souveraine              | Index global, neutre techniquement |
-
----
-
-## 🔗 Ressources utiles
-
-- 🌐 [Site officiel EUVD](https://euvd.enisa.europa.eu/)
-- 📜 [Directive NIS 2 – Texte complet](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022L2555)
-- 🧮 [Spécification CSAF (OASIS)](https://docs.oasis-open.org/csaf/csaf/v2.0/csaf-v2.0.html)
-
----
-
-## 🧠 En résumé
-
-💡 L’Union européenne fait un **pas stratégique majeur** vers l’autonomie numérique en cybersécurité.  
-🔒 L’EUVD vient **compléter et sécuriser l’écosystème européen**, face aux incertitudes liées au modèle américain.  
-🛠️ Les **CERTs, éditeurs, RSSI et gouvernements** sont invités à **adopter et intégrer l’EUVD** dans leurs outils.
-
-🎯 Objectif à terme : **un écosystème cyber européen plus robuste, résilient, et souverain.**
+- [Annonce de la Commission européenne](https://digital-strategy.ec.europa.eu/en/news/eu-launches-european-vulnerability-database-boost-its-digital-security)
+- [Annonce de l'ENISA](https://www.enisa.europa.eu/news/consult-the-european-vulnerability-database-to-enhance-your-digital-security)
+- [The Register sur le lancement](https://theregister.com/2025/05/13/eu_security_bug_database)

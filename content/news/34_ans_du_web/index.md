@@ -1,86 +1,31 @@
 ---
-title: "🌐 1er août – Journée mondiale du Web : retour aux origines du monde numérique"
+title: "Le Web a 34 ans : retour sur info.cern.ch, le premier site"
+coverTitle: "34 ans du Web"
 date: 2025-08-01
 showHero: false
-tags: ["World Wide Web", "Tim Berners-Lee", "Internet", "Histoire du Web", "Cybersécurité"]
-summary: "Le 1er août, on célèbre la naissance du World Wide Web, un système souvent confondu avec Internet mais qui a bouleversé l'accès à l'information, la communication et la sécurité numérique. Retour aux origines."
+tags: ["World Wide Web", "Tim Berners-Lee", "Histoire"]
+summary: "Le 1er août est devenu la journée du Web. L'occasion de revenir sur sa naissance au CERN, sur un réseau où la sécurité n'était tout simplement pas un sujet."
 authors:
   - "lucas"
 ---
 
-## 🌍 Web ≠ Internet : faisons la distinction
+Le 1er août, journée mondiale du Web, est une date symbolique, pas un anniversaire précis. Elle renvoie à l'été 1991, quand Tim Berners-Lee annonce publiquement son projet de « World Wide Web » et ouvre le premier site, [info.cern.ch](http://info.cern.ch), aux utilisateurs extérieurs au CERN.
 
-Beaucoup utilisent ces deux mots comme des synonymes, mais en réalité :
+## Un outil pour partager des documents
 
-- **Internet** est l’infrastructure : un réseau mondial d’ordinateurs connectés (câbles, routeurs, protocoles comme TCP/IP).
-- **Le Web** est un service qui fonctionne **au-dessus d’Internet**, permettant d'accéder à des pages via des navigateurs en utilisant le protocole HTTP.
+Tim Berners-Lee, physicien et informaticien britannique au CERN, rédige en mars 1989 une proposition intitulée *Information Management: A Proposal*. Son problème : les chercheurs du laboratoire utilisent des ordinateurs et des systèmes différents, et retrouver un document relève du parcours du combattant.
 
-> 🧱 **Internet = autoroutes**  
-> 🚗 **Web = voitures qui roulent dessus**
+Sa solution tient en trois briques qu'on utilise toujours : le langage HTML pour écrire les pages, le protocole HTTP pour les transférer, et les URL pour les désigner. Il écrit aussi le premier navigateur, *WorldWideWeb*, qui permettait déjà de modifier les pages, pas seulement de les lire.
 
----
+Le premier site expliquait… ce qu'est le Web et comment créer ses propres pages. Le CERN en a restauré une copie, toujours consultable.
 
-## 👨‍🔬 Qui a inventé le Web ?
+## Et la sécurité ?
 
-Le Web a été inventé en **1989** par **Tim Berners-Lee**, ingénieur britannique au **CERN** (Genève).  
-Mais c’est **le 1er août 1991** que le tout premier site est mis en ligne publiquement : [info.cern.ch](http://info.cern.ch)
+Elle n'existait pas. Le Web est né entre chercheurs qui se faisaient confiance : pas de chiffrement, pas d'authentification, tout circule en clair. Le protocole SSL, ancêtre de TLS et donc de HTTPS, n'arrivera qu'en 1995 avec Netscape. Une bonne partie de la sécurité du Web actuel (cookies sécurisés, politiques de sécurité du contenu, CORS) a été ajoutée par-dessus un système qui n'avait pas été pensé pour elle.
 
-🔗 Ce site... expliquait ce qu’était le Web !
+En avril 1993, le CERN place le logiciel du Web dans le domaine public. C'est ce choix, plus que la technique, qui a permis son adoption massive.
 
----
+## Sources
 
-## ❓ Pourquoi le Web a-t-il été créé ?
-
-Le but était de **faciliter le partage de documents scientifiques** entre chercheurs, peu importe leur machine ou leur système d'exploitation.
-
-> Le Web repose sur un système **hypertexte universel**, avec des documents interconnectés par des liens.
-
----
-
-## 📏 Quelle était la taille du Web à l’époque ?
-
-- **1991** : 1 seul site
-- **Fin 1992** : 26 sites
-- **Fin 1993** : environ 200 sites
-- **Aujourd’hui** : plus de **2 milliards** de sites web
-
----
-
-## 🚀 Côté technique ?
-
-- **Connexion** : modem 14.4 ou 56k — une image mettait parfois **plusieurs minutes** à s’afficher.
-- **Langages** : HTML, HTTP, URL.
-- **Navigateur** : *WorldWideWeb*, le tout premier, permettait aussi d’éditer les pages !
-
----
-
-## 🔐 Et la cybersécurité dans tout ça ?
-
-> À l’époque… elle n’existait pas.
-
-- Pas de **HTTPS**, ni d'authentification, ni de gestion d’accès.
-- Le Web naît dans une **culture de confiance**, entre chercheurs et scientifiques.
-
----
-
-## 📎 Anecdote : pourquoi dit-on "Erreur 404" ?
-
-Une légende raconte que "404" viendrait du **bureau 404** du CERN, lieu où un serveur capricieux était souvent relancé. Cette salle aurait donné son nom à l’erreur de page introuvable.
-
-> ❌ C’est faux ! Tim Berners-Lee a **démenti** cette histoire lors d’un **AMA sur Reddit en mars 2014**.
-
----
-
-## 🧠 En conclusion
-
-🎉 Le Web fête aujourd’hui ses **34 ans d’existence publique**.
-
-Parti d’un outil académique, il est devenu **la colonne vertébrale d’Internet** moderne — en constante mutation, notamment dans le domaine de la **cybersécurité**.
-
----
-
-## 🔗 Pour aller plus loin :
-
-- [info.cern.ch – Premier site Web](http://info.cern.ch)
-- [History of the Web – A Timeline](https://webfoundation.org/about/vision/history-of-the-web/)
-- [CERN Web Legacy](https://home.cern/science/computing/birth-web)
+- [La naissance du Web (CERN)](https://home.cern/fr/science/computing/birth-web)
+- [Le premier site restauré](http://info.cern.ch)
