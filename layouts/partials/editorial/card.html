@@ -1,0 +1,52 @@
+{{- $page := .page -}}
+{{- $variant := .variant | default "standard" -}}
+{{- $sectionLabels := dict "news" "News" "vulnerabilités" "Vulnérabilités" "attaques" "Attaques" "histoires" "Histoires" -}}
+{{- $sectionLabel := index $sectionLabels $page.Section | default $page.Section -}}
+{{- $sectionSlug := $page.Section -}}
+{{- if eq $page.Section "vulnerabilités" -}}
+  {{- $sectionSlug = "vulnerabilities" -}}
+{{- end -}}
+<article class="editorial-card editorial-card--{{ $variant }} editorial-card--{{ $sectionSlug }}">
+  <a class="editorial-card__link" href="{{ $page.RelPermalink }}">
+    <div class="editorial-card__media">
+      {{- $images := $page.Resources.ByType "image" -}}
+      {{- $cover := $images.GetMatch "*feature*" -}}
+      {{- if not $cover -}}
+        {{- $cover = $images.GetMatch "{*cover*,*thumbnail*}" -}}
+      {{- end -}}
+      {{- with $cover -}}
+        <img
+          src="{{ .RelPermalink }}"
+          width="1200"
+          height="630"
+          alt=""
+          class="nozoom"
+          decoding="async"
+          {{ if eq $variant "main" }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ end }}
+        />
+      {{- else -}}
+        <div class="editorial-card__cover-fallback" aria-hidden="true">
+          {{ partial "icon.html" "shield" }}
+        </div>
+      {{- end -}}
+    </div>
+    <div class="editorial-card__body">
+      <div class="editorial-card__labels">
+        <span class="editorial-card__category">{{ $sectionLabel }}</span>
+        {{ if eq $variant "main" }}<span class="editorial-card__featured">À la une</span>{{ end }}
+      </div>
+      <h3 class="editorial-card__title">{{ $page.Title | emojify }}</h3>
+      {{ if or (eq $variant "main") (eq $variant "standard") }}
+        <p class="editorial-card__summary">{{ $page.Params.summary | default ($page.Summary | plainify) }}</p>
+      {{ end }}
+      <div class="editorial-card__meta">
+        <span class="editorial-card__date">
+          <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ partial "functions/date.html" $page.Date }}</time>
+        </span>
+        <span class="editorial-card__separator" aria-hidden="true">·</span>
+        <span class="editorial-card__reading">{{ $page.ReadingTime }} min de lecture</span>
+        <span class="editorial-card__arrow" aria-hidden="true">→</span>
+      </div>
+    </div>
+  </a>
+</article>
