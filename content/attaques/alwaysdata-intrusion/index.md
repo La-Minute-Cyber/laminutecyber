@@ -1,5 +1,5 @@
 ---
-title: "alwaysdata : un attaquant dans l'infrastructure de l'hébergeur pendant 30 heures, les secrets des clients extraits"
+title: "alwaysdata : un attaquant 30 heures dans l'infrastructure de l'hébergeur, les secrets des clients extraits"
 coverTitle: "Intrusion chez alwaysdata"
 coverKicker: "Hébergeur · 15 décembre 2026"
 date: 2026-12-18
@@ -10,21 +10,21 @@ authors:
     - "gabin"
 ---
 
-Le 18 décembre, l'hébergeur français alwaysdata a publié un bulletin de sécurité sur une intrusion dans son infrastructure. L'attaquant y est resté environ 30 heures, du 15 décembre à 6 h 55 au 16 décembre vers 13 h 30. Pendant ce temps, écrit l'hébergeur, « il a pu accéder à l'ensemble des données de notre infrastructure, y compris celles de nos clients ». Il a extrait de façon ciblée les secrets qu'il y trouvait.
+Le 18 décembre, l'hébergeur français alwaysdata a publié un bulletin de sécurité sur une intrusion dans son infrastructure. L'attaquant y est resté environ 30 heures, du 15 décembre à 6 h 55 au 16 décembre vers 13 h 30. Pendant ce temps, écrit l'hébergeur, « il a pu accéder à l'ensemble des données de notre infrastructure, y compris celles de nos clients ». Il a extrait de façon ciblée les secrets qu'il y trouvait.
 
 ![Chronologie de l'intrusion chez alwaysdata, du 15 au 18 décembre](chronologie.png)
 
 ## Ce que l'attaquant a pris
 
-D'après le bulletin, il a analysé automatiquement les fichiers des serveurs pour y repérer des mots de passe, des clés SSH et des jetons d'API, puis les a extraits. L'hébergeur précise que « de façon ciblée » désigne le type de données recherché, et non certains clients plus que d'autres.
+D'après le bulletin, il a analysé automatiquement les fichiers des serveurs pour y repérer des mots de passe, des clés SSH et des jetons d'API, puis les a extraits. L'hébergeur précise que « de façon ciblée » désigne le type de données recherché, et non certains clients plus que d'autres.
 
 Les fichiers des sites, les bases de données, les e-mails hébergés et les données de compte (nom, adresses postale et e-mail, téléphone, IBAN, mais aucun numéro de carte) étaient accessibles ; alwaysdata n'a observé aucune récupération de ces données.
 
-Le bulletin ne dit ni comment l'attaquant est entré, ni combien de clients sont concernés. Les déclarations à la CNIL et au CERT-FR et le dépôt de plainte sont « en cours ».
+Le bulletin ne dit ni comment l'attaquant est entré, ni combien de clients sont concernés. Les déclarations à la CNIL et au CERT-FR et le dépôt de plainte sont « en cours ».
 
 ## Ce qu'il faut faire
 
-L'hébergeur demande de « considérer comme compromis tous les secrets présents sur nos serveurs » :
+L'hébergeur demande de « considérer comme compromis tous les secrets présents sur nos serveurs » :
 
 - changer le mot de passe du compte alwaysdata et activer la double authentification ;
 - renouveler les mots de passe des bases de données, des comptes SSH et FTP et des boîtes e-mail ;
