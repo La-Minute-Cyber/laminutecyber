@@ -16,7 +16,7 @@ Le 15 décembre, le Sénat a adopté par 342 voix contre 1 le texte de la commis
 
 ## Qui est concerné
 
-La loi distingue des entités « essentielles » et « importantes », réparties dans 18 secteurs. Le rapport du Sénat estimait le périmètre à 15 000 entités, plus près de 1 500 collectivités et groupements : toutes les régions et tous les départements, environ 300 communes de plus de 30 000 habitants et près de 1 000 communautés de communes. Les entreprises entrent dans le champ à partir de 50 salariés, ou 10 millions d'euros de chiffre d'affaires et de bilan, dans un secteur visé.
+La loi distingue des entités « essentielles » et « importantes », réparties dans 18 secteurs. Le rapport du Sénat estimait le périmètre à 15 000 entités, plus près de 1 500 collectivités et groupements : toutes les régions et tous les départements, environ 300 communes de plus de 30 000 habitants et près de 1 000 communautés de communes. Une entreprise d'un secteur visé y entre dès 50 salariés, ou 10 millions d'euros de chiffre d'affaires et de bilan ; dès 250 salariés, ou 50 millions de chiffre d'affaires et 43 de bilan, elle est essentielle.
 
 ## Ce que la loi impose
 
