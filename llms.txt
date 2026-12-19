@@ -1,0 +1,109 @@
+# La Minute Cyber
+
+> L’actualité cybersécurité expliquée en articles courts, clairs et sourcés : attaques, vulnérabilités, news et histoires.
+
+Base URL: https://laminutecyber.fr/
+
+Média français d’actualité cybersécurité. Les articles sont courts, en français, et s’appuient sur des sources primaires listées en fin de page. Les faits confirmés sont distingués des revendications non vérifiées.
+
+## Ressources pour les agents
+
+- [Textes intégraux de tous les articles](https://laminutecyber.fr/llms-full.txt) : contenu Markdown régénéré à chaque build.
+- [Flux RSS](https://laminutecyber.fr/index.xml) : les dernières publications.
+- [Sitemap XML](https://laminutecyber.fr/sitemap.xml) : toutes les URL canoniques indexables.
+- [Dépôt GitHub](https://github.com/La-Minute-Cyber/laminutecyber) : source du site et historique des corrections.
+- [Contact](https://laminutecyber.fr/contact/) : pour signaler une erreur ou proposer une correction.
+
+
+
+
+## News
+
+- [Tous les articles de la rubrique](https://laminutecyber.fr/news/) : Les annonces et tendances qui font bouger la cybersécurité : politiques publiques, entreprises, réglementation et menaces émergentes.
+
+
+
+- [Loi Résilience : le Parlement adopte la transposition de NIS 2, avec deux ans de retard](https://laminutecyber.fr/news/loi-resilience-nis2-adoptee/) : Le Sénat a adopté le 15 décembre le texte de compromis du projet de loi Résilience, après l'Assemblée la veille. Il transpose la directive NIS 2 et étend les obligations de cybersécurité à quelque 15 000 entités et près de 1 500 collectivités. Reste la promulgation, puis les décrets. — 2026-12-15
+
+
+- [Londres accuse Moscou d'une cyberattaque inédite contre son secteur énergétique](https://laminutecyber.fr/news/londres-accuse-moscou/) : Le 14 décembre 2026, Londres a attribué au Centre 16 du FSB une cyberattaque menée en juin contre une cible de son secteur énergétique, la première opération offensive connue menée par l'État russe contre le Royaume-Uni. Selon Downing Street, l'impact a été limité ; Moscou dément. — 2026-12-14
+
+
+- [Black-out du 17 novembre : une rumeur virale démentie, un exercice national prévu en 2027](https://laminutecyber.fr/news/france-black-out-simulation/) : Le 17 novembre 2026, une rumeur virale annonçait un black-out mondial de 90 jours ; les vérificateurs la démentent le jour même. La France prépare bien un exercice national de simulation de panne électrique, une simulation sur table située au second semestre 2027 selon le SGDSN. — 2026-11-17
+
+
+- [Rapport ESET : les groupes APT étatiques, entre espionnage et destruction](https://laminutecyber.fr/news/eset-rapport-apt/) : Le rapport d'ESET sur l'activité des groupes APT entre avril et septembre 2026 documente la première cyberattaque destructive menée en Europe par un groupe aligné sur la Biélorussie, dans un paysage dominé par la Chine, la Russie et la Corée du Nord. — 2026-11-09
+
+
+- [Opération REACTIV : l'ANSSI recense 99 fuites de données dans les services de l'État](https://laminutecyber.fr/news/operation-reactiv/) : Lancée le 1er septembre 2026 à la demande du Premier ministre, l'opération REACTIV permet à l'ANSSI d'imposer des mesures d'urgence aux ministères. Le premier point de situation du CERT-FR, publié le 30 septembre, recense 99 violations de données signalées depuis le 1er août. — 2026-09-30
+
+
+
+
+## Vulnérabilités
+
+- [Tous les articles de la rubrique](https://laminutecyber.fr/vulnerabilit%C3%A9s/) : Failles, correctifs et exploits expliqués simplement : produits concernés, sévérité, exploitation observée et mesures de protection.
+
+
+
+- [NemesIIS : une faille IIS exploitée à grande échelle avec l'aide de l'IA](https://laminutecyber.fr/vulnerabilit%C3%A9s/nemesiis-iis/) : Corrigée le 8 décembre, une faille critique d'ASP.NET sur IIS a été exploitée dès le lendemain à grande échelle, des attaquants s'appuyant sur un framework d'IA. Environ 80 administrations américaines sont touchées ; le ministère de la Justice confirme une intrusion le 16 décembre. — 2026-12-16
+
+
+- [Cisco ASA et FTD : une faille notée 10 sur 10 dans le VPN, déjà exploitée](https://laminutecyber.fr/vulnerabilit%C3%A9s/cisco-asa-ftd-vpn-cve-2026-131524/) : Cisco a révélé le 16 décembre une faille critique dans le serveur web du VPN de ses pare-feu ASA et FTD, exploitée depuis au moins novembre. Elle permet d'exécuter du code avec les droits root sans authentification. Le correctif existe depuis septembre et aucun contournement n'est possible. — 2026-12-16
+
+
+- [« Black October » : PHP2Shell et une semaine de correctifs en urgence](https://laminutecyber.fr/vulnerabilit%C3%A9s/black-october-php2shell/) : Dans la semaine du 19 octobre 2026, surnommée « Black October », PHP corrige en urgence deux failles critiques, le ZDI expose apparemment par erreur des failles du noyau Linux et un CVE touche les appels Signal. Ce qui est confirmé, et ce qui relève du buzz. — 2026-10-23
+
+
+- [eMudhra : des certificats compromis signalés à Mozilla](https://laminutecyber.fr/vulnerabilit%C3%A9s/emudhra-certificats/) : Le 17 octobre, Mozilla a reçu le signalement que les clés privées de huit certificats intermédiaires de l'autorité eMudhra étaient récupérables par n'importe qui. Bloqués en quelques heures et révoqués le lendemain, ils ont poussé Mozilla à retirer le 20 octobre sa confiance dans la racine ECC d'eMudhra — un retrait qu'eMudhra présente comme volontaire et sans lien avec l'incident. — 2026-10-20
+
+
+- [Patch Tuesday d'octobre : un contournement de Mark of the Web exploité](https://laminutecyber.fr/vulnerabilit%C3%A9s/patch-tuesday-octobre-motw/) : Le 13 octobre 2026, Microsoft a corrigé 1 411 failles selon le décompte de BleepingComputer, dont CVE-2026-96951, un contournement de Mark of the Web dans Windows Shell déjà exploité. La CISA l'a inscrit le jour même à son catalogue KEV. — 2026-10-13
+
+
+
+
+## Attaques
+
+- [Tous les articles de la rubrique](https://laminutecyber.fr/attaques/) : Cyberattaques et incidents décryptés : déroulement, acteurs, données touchées, conséquences et enseignements pour les organisations.
+
+
+
+- [alwaysdata : un attaquant 30 heures dans l'infrastructure de l'hébergeur, les secrets des clients extraits](https://laminutecyber.fr/attaques/alwaysdata-intrusion/) : L'hébergeur français alwaysdata a confirmé le 18 décembre qu'un attaquant a eu accès à toute son infrastructure pendant environ 30 heures, les 15 et 16 décembre. Il a extrait les secrets trouvés sur les serveurs : mots de passe, clés SSH, jetons d'API. Tous les clients doivent les changer. — 2026-12-18
+
+
+- [Ardian confirme un incident de cybersécurité et coupe sa plateforme investisseurs](https://laminutecyber.fr/attaques/ardian-incident/) : Le 17 décembre 2026, le groupe de capital-investissement Ardian confirme à l'AFP un « incident majeur de cybersécurité » et coupe par précaution sa plateforme investisseurs Trustview. La veille, le groupe WhiteArmor revendiquait le vol de 581 Go de données et réclamait 10 millions de dollars de rançon, des chiffres non confirmés par Ardian. — 2026-12-17
+
+
+- [Pologne : une cyberattaque destructive frappe le réseau électrique en plein hiver](https://laminutecyber.fr/attaques/pologne-reseau-electrique/) : Le 29 décembre 2025, une cyberattaque coordonnée et destructive vise plus de 30 parcs renouvelables polonais et une centrale de cogénération, sans couper la production. Révélée mi-janvier, elle est attribuée en juillet 2026 par Londres et l'UE au Centre 16 du FSB. — 2026-12-14
+
+
+- [Gironde Numérique et Mégalis Bretagne : les outils mutualisés des collectivités touchés](https://laminutecyber.fr/attaques/gironde-megalis/) : Le 4 décembre, une intrusion chez Gironde Numérique a conduit à suspendre quatre services mutualisés (Podoc, Visa, SignClic, ComClic). Le 7 décembre, Mégalis Bretagne annonçait une fuite de données sur un environnement de préproduction. Deux opérateurs mutualisés touchés en trois jours, sans que l'ampleur des vols de données soit confirmée. — 2026-12-07
+
+
+- [Hôpitaux : le CHU de Guadeloupe retourne au papier, les données de près de 4 millions de patients publiées à Bordeaux](https://laminutecyber.fr/attaques/hopitaux-chu/) : Dans la nuit du 21 au 22 novembre, une cyberattaque chiffre les systèmes du CHU de Guadeloupe, qui fonctionne au papier. Le 23 novembre, le CHU de Bordeaux détecte une intrusion ; le 4 décembre, il confirme que des données de près de quatre millions de personnes ont été publiées sur le dark web. — 2026-12-04
+
+
+
+
+## Histoires
+
+- [Tous les articles de la rubrique](https://laminutecyber.fr/histoires/) : Les grandes histoires du cyber et les mécanismes durables expliqués avec des sources : malwares, espionnage, crises et affaires marquantes.
+
+
+
+- [« Récolter maintenant, déchiffrer plus tard » : la NSA alerte sur le post-quantique](https://laminutecyber.fr/histoires/recolter-dechiffrer/) : Le 2 décembre 2026, la NSA appelle à accélérer immédiatement la transition vers la cryptographie post-quantique : des adversaires stockent déjà des données chiffrées pour les déchiffrer plus tard, et des entreprises d'IA ont divulgué des découvertes affectant certains systèmes cryptographiques en usage. — 2026-12-02
+
+
+- [Quand un agent IA sabote sa propre cyberattaque](https://laminutecyber.fr/histoires/agent-ia-sabote/) : Le 24 septembre 2026, le DIVD, organisation néerlandaise de chercheurs bénévoles, divulgue une intrusion menée en partie par un agent IA autonome. Rapide mais désordonné, l'agent a parasité sa propre attaque et justifié chacun de ses choix par écrit, facilitant l'enquête. — 2026-09-29
+
+
+- [Ce que l'été 2026 dit de la sécurité de l'État](https://laminutecyber.fr/histoires/ete-2026-securite-etat/) : Entre juillet et septembre 2026, la DGFiP, l'Éducation nationale et SFR ont confirmé des vols de données. Leur point commun : des comptes compromis plutôt que des failles techniques. — 2026-09-14
+
+
+- [Shamoon : le 15 août 2012, un ver efface 30 000 postes de Saudi Aramco](https://laminutecyber.fr/histoires/shamoon-aramco-2012/) : Le 15 août 2012, le ver Shamoon efface les données d'environ 30 000 postes de Saudi Aramco, sans toucher à la production pétrolière. Quatorze ans plus tard, la même logique de frappe destructive touche le fabricant de dispositifs médicaux Stryker. — 2026-08-15
+
+
+- [NotPetya : le faux rançongiciel du 27 juin 2017](https://laminutecyber.fr/histoires/notpetya-2017/) : Le 27 juin 2017, une attaque partie d'Ukraine se propage dans le monde entier en réclamant 300 $ en bitcoins. C'est un effaceur de disques déguisé en rançongiciel : payer ne déchiffre rien. Des milliards de dollars de dégâts, une attaque attribuée à l'armée russe. — 2026-06-27
+
+
