@@ -2,7 +2,7 @@
 title: "axios : la librairie HTTP piégée pendant trois heures"
 coverTitle: "axios piégé"
 coverKicker: "npm · 31 mars 2026"
-date: 2026-03-31
+date: 2026-04-03
 showHero: False
 tags: ["npm", "Supply chain", "JavaScript", "RAT", "Axios"]
 summary: "Le 31 mars 2026, deux versions malveillantes d'axios, la librairie HTTP la plus téléchargée de JavaScript, sont publiées pendant environ trois heures via le compte npm volé de son mainteneur. Chaque installation lançait un cheval de Troie d'accès à distance sur macOS, Windows et Linux."
@@ -16,7 +16,7 @@ Le 31 mars à 00 h 21 UTC, axios 1.14.1 est publié sur npm depuis le compte vol
 
 ## Un compte volé après deux semaines de manipulation
 
-L'attaque vise le mainteneur, pas le code. Pendant deux semaines, l'attaquant s'est fait passer pour le fondateur d'une entreprise — faux Slack, faux profils LinkedIn — jusqu'à une réunion Microsoft Teams où le mainteneur installe une « mise à jour » qui est en réalité un RAT, livrant ses identifiants npm (Datadog). Les versions piégées sortent directement de son compte, sans passer par la publication GitHub Actions habituelle. Le compte était protégé par double authentification ; son contournement reste inexpliqué.
+L'attaque vise le mainteneur, pas le code. Selon Datadog, pendant deux semaines, l'attaquant usurpe le fondateur d'une entreprise — faux Slack, faux profils LinkedIn — puis, lors d'une réunion Microsoft Teams, pousse le mainteneur à installer une « mise à jour » qui est un RAT volant ses identifiants npm. Les versions piégées sortent de son compte, sans passer par GitHub Actions. Le compte était protégé par double authentification ; Datadog ne documente pas comment celle-ci a été contournée.
 
 ## Une dépendance leurre qui efface ses traces
 
@@ -32,7 +32,7 @@ Les premières alertes de la communauté ont été supprimées par l'attaquant ;
 
 ## Sources
 
-- [Post-mortem du mainteneur axios (GitHub)](https://github.com/axios/axios/issues/10636)
-- [Datadog Security Labs : analyse de la chaîne d'attaque](https://securitylabs.datadoghq.com/articles/axios-npm-supply-chain-compromise/)
+- [Post-mortem du mainteneur axios (GitHub), 2 avril 2026](https://github.com/axios/axios/issues/10636)
+- [Datadog Security Labs : analyse de la chaîne d'attaque, 31 mars 2026, mis à jour le 3 avril](https://securitylabs.datadoghq.com/articles/axios-npm-supply-chain-compromise/)
 - [Google Threat Intelligence Group : attribution à UNC1069](https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-actor-targets-axios-npm-package)
 - [StepSecurity : timeline forensique et détection](https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan)
