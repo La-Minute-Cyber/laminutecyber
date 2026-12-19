@@ -1,6 +1,6 @@
 # La Minute Cyber — textes intégraux
 
-> L’actualité cybersécurité expliquée en articles courts, clairs et sourcés : attaques, vulnérabilités, news et histoires.
+> L’actualité cybersécurité expliquée en articles courts et dossiers sourcés : attaques, vulnérabilités, news, histoires et analyses approfondies.
 
 Base URL: https://laminutecyber.fr/
 
