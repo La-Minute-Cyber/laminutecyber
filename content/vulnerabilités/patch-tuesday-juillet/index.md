@@ -18,7 +18,7 @@ Le guide de Microsoft liste 571 CVE publiées ce jour-là, contre 570 dans les d
 
 ## Trois zero-days, dont deux exploitées
 
-Les deux failles exploitées avant la sortie du correctif sont CVE-2026-56155, une élévation de privilèges dans Active Directory Federation Services (AD FS) qui donne des droits administrateur, et CVE-2026-56164, dans SharePoint Server, exploitable à distance sans authentification. Créditées à des chercheurs de Microsoft DART et de Mandiant, elles ont été ajoutées le jour même au catalogue KEV de la CISA, qui fixe au 17 juillet l'échéance pour SharePoint. La troisième, CVE-2026-50661, contourne BitLocker mais exige un accès physique à la machine ; divulguée publiquement, elle n'était pas exploitée selon Microsoft.
+Les deux failles exploitées avant la sortie du correctif sont CVE-2026-56155, une élévation de privilèges dans Active Directory Federation Services (AD FS) qui donne des droits administrateur, et CVE-2026-56164, dans SharePoint Server, exploitable à distance sans authentification. Microsoft crédite son équipe DART pour CVE-2026-56155, et Genwei Jiang (Google Cloud FLARE OTF), Jayson Frost (Mandiant) ainsi qu'un chercheur anonyme pour CVE-2026-56164. Les deux failles ont été ajoutées le jour même au catalogue KEV de la CISA, avec une échéance au 17 juillet pour SharePoint. La troisième, CVE-2026-50661, contourne BitLocker mais exige un accès physique à la machine ; divulguée publiquement, elle n'était pas exploitée selon Microsoft.
 
 ## Microsoft pointe la découverte assistée par IA
 
