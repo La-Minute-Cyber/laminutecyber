@@ -5,7 +5,7 @@ coverKicker: "Bug Mozilla 2083449"
 date: 2026-10-20
 showHero: false
 tags: ["eMudhra", "TLS", "Certificats", "Mozilla", "PKI"]
-summary: "Le 17 octobre, Mozilla a reçu le signalement que les clés privées de huit certificats intermédiaires de l'autorité eMudhra étaient récupérables par n'importe qui. Bloqués en quelques heures et révoqués le lendemain, ils ont coûté à eMudhra le retrait de sa racine ECC le 20 octobre."
+summary: "Le 17 octobre, Mozilla a reçu le signalement que les clés privées de huit certificats intermédiaires de l'autorité eMudhra étaient récupérables par n'importe qui. Bloqués en quelques heures et révoqués le lendemain, ils ont poussé Mozilla à retirer le 20 octobre sa confiance dans la racine ECC d'eMudhra — un retrait qu'eMudhra présente comme volontaire et sans lien avec l'incident."
 authors:
   - "gabin"
 ---
