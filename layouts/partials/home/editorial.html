@@ -1,0 +1,112 @@
+{{ $articles := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+{{ $articles = $articles.ByDate.Reverse }}
+
+<div class="editorial-home">
+  <h1 class="sr-only">{{ .Site.Title }} — L’actualité cybersécurité en articles courts et sourcés</h1>
+
+  {{ with .Content }}
+    <div class="editorial-intro prose dark:prose-invert">{{ . }}</div>
+  {{ end }}
+
+  {{ if gt (len $articles) 0 }}
+    {{ $featuredArticles := where $articles "Params.featured" "eq" true }}
+    {{ $mainArticle := index $articles 0 }}
+    {{ if gt (len $featuredArticles) 0 }}
+      {{ $mainArticle = index $featuredArticles 0 }}
+    {{ end }}
+    {{ $remainingArticles := where $articles "RelPermalink" "ne" $mainArticle.RelPermalink }}
+    {{ $secondaryArticles := first 2 $remainingArticles }}
+    {{ $latestArticles := first 6 (after 2 $remainingArticles) }}
+
+    <section class="editorial-section editorial-section--hero" aria-labelledby="editorial-featured-title">
+      <header class="editorial-section__header">
+        <div>
+          <p class="editorial-section__eyebrow">La sélection de la rédaction</p>
+          <h2 class="editorial-section__title" id="editorial-featured-title">À la une</h2>
+        </div>
+        <p class="editorial-section__note">Les articles à ne pas manquer</p>
+      </header>
+
+      <div class="editorial-hero">
+        {{ partial "editorial/card.html" (dict "page" $mainArticle "variant" "main") }}
+        <div class="editorial-hero__secondary">
+          {{ range $secondaryArticles }}
+            {{ partial "editorial/card.html" (dict "page" . "variant" "secondary") }}
+          {{ end }}
+        </div>
+      </div>
+    </section>
+
+    {{ if gt (len $latestArticles) 0 }}
+      <section class="editorial-section" aria-labelledby="editorial-latest-title">
+        <header class="editorial-section__header">
+          <div>
+            <p class="editorial-section__eyebrow">Fraîchement publiés</p>
+            <h2 class="editorial-section__title" id="editorial-latest-title">Dernières publications</h2>
+          </div>
+          <p class="editorial-section__note">Le fil des derniers articles</p>
+        </header>
+
+        <div class="editorial-latest">
+          {{ range $latestArticles }}
+            {{ partial "editorial/card.html" (dict "page" . "variant" "standard") }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+
+    {{ $sections := slice
+      (dict "section" "news" "slug" "news" "title" "News" "description" "Les annonces et les tendances qui font bouger la cybersécurité.")
+      (dict "section" "vulnerabilités" "slug" "vulnerabilities" "title" "Vulnérabilités" "description" "Failles, correctifs et exploits expliqués simplement.")
+      (dict "section" "attaques" "slug" "attacks" "title" "Attaques" "description" "Incidents, intrusions et rançongiciels décryptés.")
+      (dict "section" "histoires" "slug" "stories" "title" "Histoires" "description" "Les récits marquants et les coulisses du cyber.")
+    }}
+
+    <section class="editorial-section" aria-labelledby="editorial-sections-title">
+      <header class="editorial-section__header">
+        <div>
+          <p class="editorial-section__eyebrow">Parcourir le magazine</p>
+          <h2 class="editorial-section__title" id="editorial-sections-title">Explorer par rubrique</h2>
+        </div>
+        <p class="editorial-section__note">Quatre façons de suivre l’actualité</p>
+      </header>
+
+      <div class="editorial-sections">
+        {{ range $index, $item := $sections }}
+          {{ $sectionArticles := where $articles "Section" "eq" $item.section }}
+          {{ $sectionPage := $.Site.GetPage (printf "/%s" $item.section) }}
+          {{ with $sectionPage }}
+            <a class="editorial-section-card editorial-section-card--{{ $item.slug }}" href="{{ .RelPermalink }}">
+              <span class="editorial-section-card__topline">
+                <span class="editorial-section-card__number">{{ printf "%02d" (add $index 1) }}</span>
+                <span class="editorial-section-card__count">
+                  {{ len $sectionArticles }} {{ if eq (len $sectionArticles) 1 }}article{{ else }}articles{{ end }}
+                </span>
+              </span>
+              <span class="editorial-section-card__title">{{ $item.title }}</span>
+              <span class="editorial-section-card__description">{{ $item.description }}</span>
+              <span class="editorial-section-card__link">Explorer la rubrique <span aria-hidden="true">→</span></span>
+            </a>
+          {{ end }}
+        {{ end }}
+      </div>
+    </section>
+
+    {{ with .OutputFormats.Get "RSS" }}
+      <aside class="editorial-rss" aria-labelledby="editorial-rss-title">
+        <div class="editorial-rss__content">
+          <p class="editorial-section__eyebrow">Rester informé</p>
+          <h2 class="editorial-rss__title" id="editorial-rss-title">L’essentiel cyber, dans votre lecteur RSS.</h2>
+          <p class="editorial-rss__description">Les nouveaux articles, sans algorithme ni réseau social.</p>
+        </div>
+        <a class="editorial-rss__link" href="{{ .RelPermalink }}">
+          {{ partial "icon.html" "rss" }}
+          <span>Suivre le flux RSS</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </aside>
+    {{ end }}
+  {{ else }}
+    <p class="editorial-empty">Les premiers articles seront bientôt publiés.</p>
+  {{ end }}
+</div>

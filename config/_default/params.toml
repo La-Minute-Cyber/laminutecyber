@@ -27,14 +27,7 @@ showAppearanceSwitcher = true
 showScrollToTop = true
 
 [homepage]
-layout = "page"
-showRecent = true
-showRecentItems = 20
-showMoreLink = true
-showMoreLinkDest = ""
-cardView = false
-cardViewScreenWidth = false
-layoutBackgroundBlur = false
+layout = "editorial"
 
 [article]
 showDate = true
