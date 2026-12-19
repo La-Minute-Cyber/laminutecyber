@@ -5,7 +5,7 @@ coverKicker: "Russie · 14 décembre 2026"
 date: 2026-12-14
 showHero: False
 tags: ["Russie", "FSB", "Royaume-Uni", "Énergie", "Sanctions", "Attribution"]
-summary: "Le 14 décembre 2026, Londres a attribué au Centre 16 du FSB une cyberattaque menée en juin contre une cible de son secteur énergétique, la première connue menée par l'État russe contre le Royaume-Uni. Selon Downing Street, l'impact a été limité ; Moscou dément."
+summary: "Le 14 décembre 2026, Londres a attribué au Centre 16 du FSB une cyberattaque menée en juin contre une cible de son secteur énergétique, la première opération offensive connue menée par l'État russe contre le Royaume-Uni. Selon Downing Street, l'impact a été limité ; Moscou dément."
 authors:
     - "gabin"
 ---
@@ -31,7 +31,7 @@ Le Premier ministre Andy Burnham, au sommet du G20 de Miami, a promis une répon
 
 Après l'attaque, le ministère de l'Énergie, le centre national de cybersécurité (NCSC) et le régulateur Ofgem ont briefé les dirigeants du secteur sur la protection de leurs systèmes. L'annonce s'inscrit dans le plan national d'action cyber présenté le 9 décembre, qui compte plus de 40 mesures.
 
-Reste une question ouverte : Downing Street n'a pas dit quand l'intrusion de juin avait été détectée, ni par quels moyens techniques elle avait été conduite.
+Reste une question ouverte : Downing Street n'a pas précisé quand l'intrusion de juin avait été détectée ni par quels moyens.
 
 ## Sources
 
