@@ -2,7 +2,7 @@
 title: "Le site du SGDSN inaccessible plus de quatre heures sous un DDoS"
 coverTitle: "SGDSN sous DDoS"
 coverKicker: "DDoS · 13 octobre 2026"
-date: 2026-10-13
+date: 2026-10-15
 showHero: False
 tags: ["DDoS", "SGDSN", "Déni de service", "Administration"]
 summary: "Le 13 octobre 2026, une attaque par déni de service distribué a rendu le site du SGDSN inaccessible pendant plus de quatre heures. Selon le service, aucune donnée n'a fuité ; l'attaque a été revendiquée sur Telegram par un groupe nommé Cyber Troll team."
@@ -35,4 +35,4 @@ Rendre inaccessible la vitrine en ligne d'une institution au cœur de l'exécuti
 
 - [ANSSI : guide « Comprendre et anticiper les attaques DDoS »](https://messervices.cyber.gouv.fr/documents-guides/NP_Guide_DDoS.pdf)
 - [SGDSN : site officiel](https://www.sgdsn.gouv.fr/)
-- [franceinfo (Radio France) : « Le secrétariat général de la défense et de la sécurité nationale a été la cible d'une attaque informatique ce mardi »](https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-secretariat-general-de-la-defense-et-de-la-securite-nationale-a-ete-la-cible-d-une-attaque-informatique-ce-mardi-aucune-fuite-de-donnees-constatees_8239045.html)
+- [franceinfo (Radio France) : « Le secrétariat général de la défense et de la sécurité nationale a été la cible d'une attaque informatique ce mardi »](https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-secretariat-general-de-la-defense-et-de-la-securite-nationale-a-ete-la-cible-d-une-attaque-informatique-ce-mardi-aucune-fuite-de-donnees-constatees_8239045.html) (15 octobre 2026)
