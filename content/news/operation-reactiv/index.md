@@ -21,13 +21,13 @@ Jusqu'ici, l'ANSSI accompagnait les ministères. Avec REACTIV, elle peut leur fa
 
 ## Un été de fuites dans de nombreux ministères
 
-Le rapport détaille des incidents dans plusieurs ministères : à la DGFiP, les données fiscales d'environ 353 000 particuliers et 252 000 professionnels, et des données cadastrales concernant 434 000 propriétaires ; à l'Éducation nationale, l'exfiltration potentielle des données de 4,35 millions d'enseignants (application GAIA) et d'un million d'élèves de l'académie de Créteil (SIECLE). Le 7 septembre, une fuite revendiquée sur un portail du Service national universel exposerait 275 000 utilisateurs ; les investigations sont en cours.
+Le rapport détaille des incidents dans plusieurs ministères : à la DGFiP, les données fiscales d'environ 353 000 particuliers et 252 000 professionnels, et des données cadastrales concernant 434 000 propriétaires ; à l'Éducation nationale, l'exfiltration potentielle des données de 4,35 millions d'enseignants (application GAIA) et, selon une revendication publique du 17 août, l'exfiltration d'un million d'élèves de l'académie de Créteil (SIECLE). Le 7 septembre, une fuite revendiquée sur un portail du Service national universel exposerait 275 000 utilisateurs ; les investigations sont en cours.
 
 ![Personnes concernées par les principales fuites de l'été 2026](fuites.png)
 
 ## Des vulnérabilités qui reviennent d'un incident à l'autre
 
-Comptes compromis par des infostealers, absence d'authentification multifacteur ou second facteur faible, failles de contrôle d'accès (IDOR) : les vecteurs se répètent. La faille CVE-2026-72898 de Metabase (injection SQL, correctif disponible depuis le 6 août, exploitation massive observée depuis début août) a compromis neuf instances dans des ministères, dont le laboratoire d'innovation de l'ANSSI et deux instances de la DINUM, ces dernières contenant des données déjà publiques.
+Comptes compromis par des infostealers, absence d'authentification multifacteur ou second facteur faible, failles de contrôle d'accès (IDOR) : les vecteurs se répètent. La faille CVE-2026-72898 de Metabase (injection SQL, correctif disponible depuis le 6 août, exploitation massive observée depuis début août) a compromis neuf instances au sein de ministères. Relevant des services du Premier ministre, le laboratoire d'innovation de l'ANSSI et deux instances de la DINUM ont également été compromis, ces dernières contenant des données déjà publiques.
 
 Le CERT-FR prévient que ces chiffres sont susceptibles d'évoluer : les investigations se poursuivent.
 
