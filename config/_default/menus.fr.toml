@@ -33,6 +33,9 @@ pre = "github"
 url = "https://github.com/La-Minute-Cyber/laminutecyber"
 weight = 30
 
+[main.params]
+ariaLabel = "La Minute Cyber sur GitHub (nouvel onglet)"
+
 
 [[footer]]
 none = "none"
