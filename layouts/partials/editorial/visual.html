@@ -1,0 +1,24 @@
+{{- $page := .page -}}
+{{- $class := .class | default "" -}}
+{{- $sectionIcons := dict "news" "globe" "vulnerabilités" "bug" "attaques" "shield" "histoires" "lightbulb" -}}
+{{- $sectionSlugs := dict "vulnerabilités" "vulnerabilities" "attaques" "attacks" "histoires" "stories" -}}
+{{- $sectionSlug := index $sectionSlugs $page.Section | default $page.Section -}}
+{{- $icon := index $sectionIcons $page.Section | default "shield" -}}
+{{- $tagList := $page.Params.tags | default (slice) -}}
+{{- $tags := printf " %s " (lower (delimit $tagList " ")) -}}
+{{- if or (in $tags "rançongiciel") (in $tags "ransomware") (in $tags "rançon") (in $tags "cryptographie") (in $tags "chiffrement") -}}
+  {{- $icon = "lock" -}}
+{{- else if in $tags " cve " -}}
+  {{- $icon = "bug" -}}
+{{- else if or (in $tags " intelligence artificielle ") (in $tags " ia ") -}}
+  {{- $icon = "code" -}}
+{{- else if or (in $tags " wiper ") (in $tags " destructeur ") (in $tags " destructive ") -}}
+  {{- $icon = "fire" -}}
+{{- else if or (in $tags "fuite de données") (in $tags " espionnage ") (in $tags " désinformation ") -}}
+  {{- $icon = "eye" -}}
+{{- end -}}
+<div class="editorial-card__media editorial-card__media--graphic editorial-card__media--{{ $sectionSlug }}{{ with $class }} {{ . }}{{ end }}" data-visual="{{ $icon }}" aria-hidden="true">
+  <div class="editorial-card__graphic">
+    {{ partial "icon.html" $icon }}
+  </div>
+</div>

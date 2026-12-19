@@ -8,28 +8,12 @@
 {{- end -}}
 <article class="editorial-card editorial-card--{{ $variant }} editorial-card--{{ $sectionSlug }}">
   <a class="editorial-card__link" href="{{ $page.RelPermalink }}">
-    <div class="editorial-card__media">
-      {{- $images := $page.Resources.ByType "image" -}}
-      {{- $cover := $images.GetMatch "*feature*" -}}
-      {{- if not $cover -}}
-        {{- $cover = $images.GetMatch "{*cover*,*thumbnail*}" -}}
-      {{- end -}}
-      {{- with $cover -}}
-        <img
-          src="{{ .RelPermalink }}"
-          width="1200"
-          height="630"
-          alt=""
-          class="nozoom"
-          decoding="async"
-          {{ if eq $variant "main" }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ end }}
-        />
-      {{- else -}}
-        <div class="editorial-card__cover-fallback" aria-hidden="true">
-          {{ partial "icon.html" "shield" }}
-        </div>
-      {{- end -}}
-    </div>
+    {{ if eq $variant "secondary" }}
+      {{ partial "editorial/visual.html" (dict "page" $page "class" "editorial-card__media--secondary-graphic") }}
+      {{ partial "editorial/cover.html" (dict "page" $page "variant" $variant "class" "editorial-card__media--secondary-cover") }}
+    {{ else }}
+      {{ partial "editorial/cover.html" (dict "page" $page "variant" $variant) }}
+    {{ end }}
     <div class="editorial-card__body">
       <div class="editorial-card__labels">
         <span class="editorial-card__category">{{ $sectionLabel }}</span>
