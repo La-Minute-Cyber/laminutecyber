@@ -1,127 +1,34 @@
 ---
-title: "🛡️ SharePoint piraté ? Une faille critique déjà exploitée (CVE‑2025‑53770)"
+title: "ToolShell : la faille SharePoint exploitée par des groupes chinois"
+coverTitle: "ToolShell"
+coverKicker: "CVE-2025-53770"
 date: 2025-07-24
 showHero: false
-tags: ["SharePoint", "Microsoft", "ZeroAuth", "Cybersécurité"]
-summary: "Une vulnérabilité critique (CVSS 9.8) dans SharePoint Server permet l'exécution de code à distance sans authentification. Déjà exploitée dans la nature, cette faille menace les infrastructures internes non mises à jour."
+tags: ["SharePoint", "Microsoft", "CVE", "Zero-day"]
+summary: "CVE-2025-53770 permet de prendre la main sur un serveur SharePoint on-premise sans s'authentifier. Exploitée depuis début juillet, elle sert aussi à voler les clés qui permettent de revenir après le correctif."
 authors:
   - "lucas"
 ---
 
-> **CVE‑2025‑53770** | **CVSS 9.8 – Gravité critique**  
-> 🛠️ *Faille d’exécution de code à distance dans Microsoft SharePoint Server*  
-> ⚠️ **Exploit actif depuis mi-juillet 2025 sur des serveurs vulnérables**
+Microsoft a confirmé le 22 juillet que des serveurs SharePoint exposés sur Internet sont attaqués depuis au moins le 7 juillet. Deux groupes étatiques chinois, Linen Typhoon et Violet Typhoon, sont à l'origine d'une partie des attaques, ainsi qu'un troisième groupe basé en Chine, Storm-2603, qui s'en sert pour déployer le rançongiciel Warlock. Seules les versions installées sur site sont touchées : SharePoint Online (Microsoft 365) ne l'est pas.
 
----
+## Ce qui s'est passé
 
-## 💣 Qu’est-ce que la faille SharePoint de juillet 2025 ?
+Le Patch Tuesday de juillet avait corrigé deux failles, CVE-2025-49704 et CVE-2025-49706, qu'on peut enchaîner pour exécuter du code sans authentification (la chaîne « ToolShell »). Les correctifs étaient incomplets. Les attaquants ont trouvé des contournements, enregistrés sous CVE-2025-53770 (désérialisation, notée 9,8) et CVE-2025-53771, avant que de nouveaux correctifs sortent les 20 et 21 juillet.
 
-Microsoft a révélé une **faille critique** dans plusieurs versions de **SharePoint Server on-premises**.  
-Nom de code : **CVE‑2025‑53770**. Score CVSS : **9.8 / 10**. Exploitation active confirmée.
+Une fois sur le serveur, les attaquants déposent un fichier `spinstall0.aspx` qui récupère la `MachineKey` d'ASP.NET. Avec ces clés, ils peuvent fabriquer des requêtes valides et exécuter du code même après l'installation du correctif. C'est pour ça qu'il ne suffit pas de mettre à jour.
 
-☠️ Cette vulnérabilité permet l'exécution de code **sans authentification préalable** via une désérialisation non sécurisée.
+## Ce qu'il faut faire
 
-Une seconde faille, **CVE‑2025‑53771**, permet la traversée de répertoires et l'usurpation réseau (CVSS 7.1).
+1. Installer les correctifs : KB5002768 (Subscription Edition), KB5002754 (2019), KB5002760 (2016). SharePoint 2010 et 2013 ne sont plus supportés et ne seront pas corrigés : ils doivent être coupés d'Internet.
+2. Faire tourner les clés `MachineKey` d'ASP.NET, puis redémarrer IIS.
+3. Activer l'intégration AMSI de SharePoint avec un antivirus, comme le recommande Microsoft.
+4. Chercher des traces de compromission : la présence de `spinstall0.aspx` dans le dossier `LAYOUTS`, des requêtes `POST` vers `/_layouts/15/ToolPane.aspx` dans les logs IIS, ou un processus `w3wp.exe` qui lance `cmd.exe` ou `powershell.exe`.
 
----
+Si un de ces indices est présent, le serveur est à traiter comme compromis : l'attaquant a pu rebondir vers l'Active Directory et les documents hébergés.
 
-## 🧠 Comment ça fonctionne ?
+## Sources
 
-🧩 Un fichier piégé envoyé à SharePoint est interprété comme une commande système.
-
-➡️ L’attaquant peut alors **exécuter du code arbitraire** avec les droits du serveur, **sans login**.
-
----
-
-## 🔥 Pourquoi c’est urgent ?
-
-- 💥 Exploitation en cours par des groupes malveillants
-- ⏳ Patchs publiés tardivement (22 juillet)
-- ⚠️ Certaines versions ne sont plus supportées (aucune protection possible)
-- 🕵️ Traces d'intrusion observables dans les logs
-
----
-
-## 📋 Versions concernées
-
-| Version SharePoint              | Patch disponible ? | État de vulnérabilité |
-|-------------------------------|---------------------|------------------------|
-| SharePoint Server 2010        | ❌                  | Non patchable          |
-| SharePoint Server 2013        | ❌                  | Non patchable          |
-| SharePoint Server 2016        | ✅ (16.0.5513)       | Patch requis           |
-| SharePoint Server 2019        | ✅ (16.0.10417)      | Patch requis           |
-| SharePoint Subscription       | ✅ (16.0.18526)      | Patch requis           |
-| SharePoint Online (M365)      | ✅                  | **Non concerné**       |
-
-📌 Les versions 2010 et 2013 doivent être **migrées immédiatement** : aucun correctif ne sera publié.
-
----
-
-## 🕵️ Comment détecter une compromission ?
-
-Vérifie les **logs IIS** de SharePoint (entre le 7 et le 23 juillet) :
-
-POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx
-
-
-🔍 Surveille également :
-
-Processus : w3wp.exe → powershell.exe ou cmd.exe
-
-
-👀 Ces éléments signalent une possible exécution malveillante à distance.
-
----
-
-## 🛡️ Que faire immédiatement ?
-
-✅ Si ta version est supportée :
-
-- Appliquer les **patchs de sécurité de juillet 2025**
-- Modifier les **clés machineKey ASP.NET** (`web.config`)
-- Redémarrer **IIS**
-
-🔒 Pour renforcer la défense :
-
-- Activer **AMSI en full mode**
-- Intégrer avec **Microsoft Defender Antivirus**
-- Utiliser **Defender for Endpoint** pour l’analyse comportementale
-
-🛑 Si ta version est obsolète :
-
-- Isoler les serveurs de l’accès Internet
-- Restreindre l’accès via **VPN** ou **proxy**
-- Envisager une **migration immédiate**
-
----
-
-## 🧠 Cyber-leçon
-
-> Une faille sur un outil “bureautique” peut devenir une **porte d’entrée réseau**.
-
-SharePoint est souvent lié à :
-- 📁 des documents confidentiels
-- 👥 des identités AD
-- 🔐 l’infrastructure interne
-
-➡️ Cette faille peut servir de **pivot pour des attaques plus larges** : ransomware, vol de données, rebond latéral…
-
----
-
-## 📌 Recommandations
-
-✅ Appliquer les patchs MS de juillet 2025  
-✅ Revoir les logs IIS de mi-juillet  
-✅ Surveiller les comportements anormaux (Defender/EDR)  
-✅ Migrer les versions non supportées (2010/2013)  
-✅ Segmenter les accès réseau à SharePoint
-
----
-
-## 🔗 Sources
-
-- 🔍 [CERT-FR : Alerte CERTFR-2025-ALE-010](https://www.cert.ssi.gouv.fr/alerte/CERTFR-2025-ALE-010/)
-- 🛡️ [Cybermalveillance.gouv.fr – Analyse complète](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-microsoft-sharepoint-202507)
-- 📝 [Microsoft MSRC – CVE‑2025‑53770](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53770)
-
-
+- [Analyse de Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2025/07/22/disrupting-active-exploitation-of-on-premises-sharepoint-vulnerabilities/)
+- [Recommandations de Microsoft (MSRC)](https://www.microsoft.com/msrc/blog/2025/07/customer-guidance-for-sharepoint-vulnerability-cve-2025-53770)
+- [Alerte CERTFR-2025-ALE-010](https://www.cert.ssi.gouv.fr/alerte/CERTFR-2025-ALE-010/)

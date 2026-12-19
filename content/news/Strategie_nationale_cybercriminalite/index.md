@@ -1,74 +1,32 @@
 ---
-title: "🇫🇷 Nouvelle stratégie nationale contre la cybercriminalité"
+title: "Cybercriminalité : l'Intérieur publie sa première stratégie nationale"
+coverTitle: "Stratégie cybercriminalité"
 date: 2025-06-02
-tags: ["Stratégie", "France", "Cybercriminalité", "Cybersécurité"]
-summary: "La France vient de lancer une stratégie nationale contre la cybercriminalité : 4 piliers, 84 actions, cybersécurité renforcée, IA, coopération et recrutement ciblé."
-authors: 
+tags: ["Stratégie", "France", "Cybercriminalité", "COMCYBER-MI"]
+summary: "Le ministère de l'Intérieur fixe ses priorités pour trois ans : 4 piliers, 12 axes et 84 actions pour coordonner police et gendarmerie face à une cybercriminalité en hausse de 40 % en cinq ans."
+authors:
     - "lucas"
 ---
 
-## 🚨 France 2025 : un plan national contre la cybercriminalité
+Le ministère de l'Intérieur a présenté sa première stratégie ministérielle de lutte contre la cybercriminalité, préparée par le COMCYBER-MI, le commandement qui coordonne les unités cyber de la police, de la gendarmerie et de la préfecture de police. Le document couvre les trois prochaines années et s'organise en 4 piliers, 12 axes et 84 actions.
 
-Le ministère de l'intérieur vient de publié ce 2 Juin sa stratégie nationale pour lutter contre la cybercriminalité.
+Le contexte : les atteintes numériques enregistrées ont augmenté d'environ 40 % en cinq ans, et une bonne partie de cette délinquance est désormais liée à la criminalité organisée « classique ».
 
-> +40 % d'infractions en 4 ans → le ministère de l'Intérieur dégaine sa feuille de route.
-> 📊 4 piliers, 12 axes stratégiques, 84 actions concrètes.
+## Les quatre piliers
 
----
+**Anticipation et résilience.** Mieux connaître les groupes criminels, publier chaque année un état de la menace, organiser des exercices de crise entre services et tirer des retours d'expérience, y compris auprès des victimes.
 
-### 🎯 L'objectif : structurer la lutte cyber sur 3 ans
+**Action opérationnelle.** Renforcer les plateformes de signalement existantes (PHAROS pour les contenus illicites, THESEE pour les escroqueries en ligne, PERCEVAL pour les fraudes à la carte bancaire), travailler davantage avec les acteurs privés et s'attaquer au blanchiment, notamment via les crypto-actifs.
 
-Le plan s'appuie sur **4 piliers clés** pour renforcer la réponse publique face à des menaces de plus en plus industrielles, internationales et liées à des groupes structurés.
+**Coopération et pilotage.** Resserrer les liens avec Europol et Interpol, et mettre en place des instances de suivi pour piloter l'ensemble.
 
----
+**Compétences.** Recruter, former et garder les profils cyber. La stratégie prévoit d'ouvrir la formation aux enquêtes numériques au-delà des seules unités spécialisées et cherche à comprendre pourquoi des experts quittent le ministère.
 
-### 🔍 1. Anticipation & résilience
+## Ce qui manque
 
-- Détection proactive des groupes criminels.
-- Production annuelle d'un **état de la menace**.
-- Exos de crise interservices + **retours d'expérience** (victimes incluses).
+Le document liste beaucoup d'intentions mais peu de chiffres : ni budget, ni objectif d'effectifs, ni indicateur de résultat publié. Le volet ressources humaines sera sans doute le plus difficile à tenir : le ministère recrute sur le même marché que les entreprises privées, qui paient mieux.
 
----
+## Sources
 
-### ⚙️ 2. Opérationnel
-
-- 🔗 Plateformes renforcées : [PHAROS](https://www.internet-signalement.gouv.fr/PharosS1/), [THESEE](https://www.service-public.fr/particuliers/vosdroits/R45758), [PERCEVAL](https://www.service-public.fr/particuliers/vosdroits/R46526).
-- 🤝 Coopération avec les acteurs numériques (jeux, e-commerce…).
-- 💸 Lutte contre blanchiment, crypto-actifs, darkweb.
-- 🧠 Lancement du programme **CyberIA** (enquêtes assistées par IA).
-
-
----
-
-### 🌍 3. Coopérations & pilotage
-
-- Accords renforcés avec **Europol, Interpol, ECTEG**.
-- Normes partagées + cadre juridique à venir.
-- Comité de pilotage (COPIL) & stratégique (COSTRAT) pour piloter l'ensemble.
-
----
-
-### 👥 4. Compétences & talents
-
-- Journée mondiale des métiers cyber.
-- Campagnes ciblées pour le recrutement & la reconversion.
-- Passerelles de carrière + meilleures grilles salariales.
-
----
-
-### 🧠 À retenir
-
-> **Un plan musclé, mais lucide sur les défis humains et technos à venir.**
-
-Le ministère place la **cybercriminalité au rang de priorité nationale**, avec une logique claire : coordination, anticipation, montée en compétence.
-
-🔗 Lire le document complet : [interieur.gouv.fr](https://www.interieur.gouv.fr/actualites/actualites-du-ministere/strategie-nationale-pour-lutter-contre-cybercriminalite)
-
----
-
-## 🔎 Analyse
-
-Un **virage stratégique attendu**, au bon moment. La création de CyberIA montre une prise de conscience technologique, mais tout reposera sur **l'efficacité des synergies interservices**.. et la capacité à **attirer des talents** dans un marché en tension ! 
-
-Donc maintenant à vos CV ! 😁
-
+- [Présentation de la stratégie (ministère de l'Intérieur)](https://www.interieur.gouv.fr/actualites/actualites-du-ministere/strategie-nationale-pour-lutter-contre-cybercriminalite)
+- [Analyse de Next](https://next.ink/186848/cybercriminalite-en-hausse-de-40-sur-5-ans-linterieur-devoile-sa-strategie-nationale/)

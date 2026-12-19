@@ -1,108 +1,38 @@
 ---
-title: "🪄 Un compte gratuit pour ChatGPT ? C’est possible !"
+title: "Clés d'API sur GitHub : 23,8 millions de secrets publiés par erreur en 2024"
+coverTitle: "Secrets sur GitHub"
+coverKicker: "23,8 millions en 2024"
 date: 2025-08-04
 showHero: false
-tags: ["ChatGPT", "GitHub", "Secrets", "DevSecOps", "Cybersécurité"]
-summary: "Fuites de tokens, secrets exposés et ChatGPT gratos : GitHub est un eldorado pour pirates… et un cauchemar pour la sécurité. On t'explique comment (et pourquoi) ça se produit — et comment éviter que ça t’arrive."
+tags: ["GitHub", "Secrets", "DevSecOps", "API"]
+summary: "Clés OpenAI, jetons AWS, mots de passe de bases de données : des millions de secrets atterrissent chaque année dans des dépôts publics, où des robots les ramassent en quelques minutes."
 authors:
   - "lucas"
 ---
 
-> 💬 Une clé API ChatGPT Pro gratuite ?  
-> 🧨 Elle traîne peut-être **en clair sur GitHub.**
+Selon le rapport *State of Secrets Sprawl 2025* de GitGuardian, 23,8 millions de nouveaux secrets ont été publiés dans des dépôts GitHub publics en 2024, soit 25 % de plus que l'année précédente. Environ 4,6 % des dépôts publics en contiennent au moins un. Et le plus inquiétant : 70 % des secrets détectés en 2022 étaient toujours valides deux ans plus tard.
 
----
+## Comment ils arrivent là
 
-## 🔍 Le secret le moins bien gardé du web
+Les erreurs sont toujours les mêmes :
 
-Chaque jour, des **milliers de tokens, clés d’API, identifiants, secrets de prod, mots de passe** finissent… sur **GitHub**. En public. Par accident. Et ça, les bots malveillants **le savent très bien.**
+- un fichier `.env` ou `config.yml` oublié dans le `.gitignore` ;
+- une clé collée « temporairement » dans le code pour tester, puis commitée ;
+- un dépôt privé passé en public sans nettoyer l'historique (supprimer le fichier dans un nouveau commit ne suffit pas, il reste dans l'historique) ;
+- un secret copié dans une issue, un log ou une capture d'écran.
 
-Des scripts automatisés scannent GitHub en temps réel, à la recherche de :
-- fichiers `.env` contenant des secrets
-- clés OpenAI, Stripe, Firebase, AWS, etc.
-- configurations sensibles (MongoDB, Redis, Supabase…)
-- commits bavards ou copier-coller imprudents
+## Qui les récupère
 
-🧠 **Résultat ?**
-- Un accès **gratos à des services payants** (comme ChatGPT Plus)
-- Des **attaques ciblées** sur des comptes cloud vulnérables
-- Et parfois… des **milliers d’euros de pertes** pour le propriétaire du compte
+Des robots surveillent en continu les nouveaux commits publics. Une clé d'API de service d'IA est particulièrement recherchée : elle permet d'utiliser des modèles payants aux frais du propriétaire, parfois revendue ou partagée via des proxys. Une clé AWS sert plutôt à lancer des machines de minage ou à fouiller les données du compte. Dans tous les cas, la facture arrive chez celui qui a publié la clé.
 
----
+## Comment s'en protéger
 
-## 🧯 Exemples :
+- **Ne jamais mettre de secret dans le code.** Les variables d'environnement et un gestionnaire de secrets (Vault, AWS Secrets Manager, Doppler…) servent à ça.
+- **Bloquer avant la publication.** GitHub propose la *push protection*, qui refuse un push contenant un secret reconnu. Des outils comme Gitleaks ou TruffleHog peuvent tourner en hook pre-commit et dans la CI.
+- **Révoquer, pas seulement supprimer.** Un secret publié, même quelques minutes, doit être considéré comme compromis : on le révoque et on en génère un nouveau. Réécrire l'historique Git ne sert à rien si la clé a déjà été copiée.
+- **Limiter les dégâts possibles.** Des clés avec des droits minimaux et un plafond de dépenses chez le fournisseur réduisent la casse le jour où une fuite arrive.
 
-- 🔓 **Clés AWS Admin** exposées 48h → scripts de minage et vol de données
-- 💸 **Token OpenAI Pro** : +7 000€ de facture générée en 24h
-- 📦 **Repo rendu public par erreur** contenant `.env` avec identifiants prod + backup
-- 😬 **Clés Firebase exposées** utilisées pour injecter des scripts malveillants dans une app en prod
+## Sources
 
----
-
-## 👾 Pourquoi ça marche aussi bien ?
-
-Parce que **GitHub est une mine d’or**. Et que les développeurs font (souvent) ces erreurs :
-- Commiter par mégarde un fichier `.env` non ignoré
-- Utiliser un IDE mal configuré
-- Publier un projet en privé → puis en public
-- Copier-coller des tokens dans des issues ou des commentaires
-- Révéler des logs ou captures contenant des secrets
-
-Et surtout : **pas de GitGuardian, pas de TruffleHog, pas de détection**… donc personne ne voit rien.  
-Sauf les attaquants.
-
----
-
-## 📦 Et pour ChatGPT alors ?
-
-Sur GitHub, en cherchant quelques minutes à peine (`"sk-" + site:github.com`), tu peux trouver :
-
-- Des **clés d’API OpenAI Pro** (valables pour GPT-4)
-- Des **tokens de compte connectés à ChatGPT Plus**
-- Des scripts tout prêts pour consommer ces API via proxy ou interface web
-
-💸 Certains projets hébergent même des **interfaces "open proxy"** vers GPT-4, avec une clé trouvée sur GitHub.  
-Résultat : des milliers d’utilisateurs qui utilisent **gratuitement** ChatGPT Pro… sur le dos d’un autre.
-
-> ⚠️ Illégal, instable, risqué, mais **ça existe.**
-
----
-
-## 🔐 Comment se protéger (ou protéger ton équipe) ?
-
-Voici **les bases DevSecOps** pour ne jamais te retrouver dans cette situation :
-
-✅ **Ne jamais versionner tes secrets**  
-Ajoute systématiquement `.env`, `config.yml`, `credentials.json`, `*.key` dans ton `.gitignore`.
-
-✅ **Utilise un outil de secret management**  
-Exemples :  
-- [Vault by HashiCorp](https://www.vaultproject.io/)  
-- [Doppler](https://www.doppler.com/)  
-- [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/)
-
-✅ **Scanne automatiquement tes repos**  
-- [GitHub Secret Scanning](https://docs.github.com/en/code-security/secret-scanning/about-secret-scanning) (intégré pour les projets publics)  
-- [Gitleaks](https://github.com/gitleaks/gitleaks)  
-- [TruffleHog](https://github.com/trufflesecurity/trufflehog)  
-- [GitGuardian](https://www.gitguardian.com/)
-
-✅ **Active des alertes dès qu’un secret fuit**
-Et surtout, **révoque immédiatement** une clé si tu la vois apparaître sur GitHub.
-
----
-
-## 🧠 Anecdote : 1 token, 1 million de requêtes
-
-En juin 2025, un token OpenAI Pro a été exposé sur un dépôt étudiant.  
-En moins de 3h, il a été utilisé **dans un outil Discord** qui générait des images GPT-4, causant **plus d’un million de requêtes**... avant d’être bloqué.  
-Résultat : **facture de 5 800 €**, suspendue par OpenAI uniquement grâce à une médiation.
-
----
-
-## 📌 Ce qu’on retient
-
-🎁 Oui, des accès gratuits à ChatGPT (et d'autres services) **traînent vraiment sur GitHub**  
-⚠️ Mais ça cause aussi **des pertes énormes**, des **fuites de données**, et des **incidents critiques**
-
-🛡️ **DevSecOps** est ta meilleure défense : outillage, automatisation, formation, hygiène Git
+- [State of Secrets Sprawl 2025 (GitGuardian)](https://www.gitguardian.com/state-of-secrets-sprawl-report-2025)
+- [Push protection (documentation GitHub)](https://docs.github.com/fr/code-security/secret-scanning/push-protection-for-repositories-and-organizations)
