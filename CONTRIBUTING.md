@@ -36,6 +36,7 @@ Longueur visée : 250 à 350 mots hors front matter.
   Deux champs du front matter servent à la couverture :
   - `coverTitle` (à remplir) : le titre affiché en grand, 2 à 4 mots. Sans lui, le script prend le titre complet de l'article, trop long pour l'image.
   - `coverKicker` (optionnel) : la ligne grise sous le titre, par exemple l'identifiant CVE. Sans lui, c'est la date.
+  Le script garantit que tout le contenu reste dans la zone sûre de l'image (x 200–1000, y 150–480), pour que la couverture s'affiche entière partout (accueil, rubriques, mobile) : s'il affiche un avertissement « tronqué » ou « hors zone sûre » sur stderr, raccourcis `coverTitle` / `coverKicker` et relance-le. Il avertit aussi si les polices Inter Display et DejaVu Sans Mono ne sont pas installées : installe-les avant de générer, sinon cairo les remplace silencieusement par une police par défaut et la couverture sort hors charte.
 - Pas d'image générée par IA, pas de logo de marque.
 - Dans le corps de l'article : captures ou schémas issus de la source (avec un lien vers elle), ou photos sous licence libre avec leur crédit.
 

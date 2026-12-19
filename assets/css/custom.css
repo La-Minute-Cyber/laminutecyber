@@ -126,9 +126,26 @@
 }
 
 
-/* Thumbnail (100% width card) */
+/* Vignette des listes simples (accueil, shortcodes) : ne jamais recadrer la
+   couverture. Sur l'accueil, la hauteur de la vignette suit la hauteur du
+   texte (flex) et avec `cover` l'image 1200x630 était rognée horizontalement
+   d'autant plus que la ligne était haute (mesuré : seules les x[376,824]
+   visibles sur une ligne de 422 px à 900 px de large), ce qui coupait les
+   titres. `contain` + un fond de la couleur des couvertures (#0E0E0F, voir
+   scripts/covers.py) : couverture toujours affichée en entier, centrée, sans
+   bandes visibles.
+   Le `height: auto` ne s'applique qu'à partir de md : en dessous il écrasait
+   le `height: 180px` du thème et rendait la vignette invisible (hauteur 0)
+   sur mobile. */
 .thumbnail {
-    height: auto;
+    background-size: contain;
+    background-color: #0e0e0f;
+}
+
+@media screen and (min-width: 768px) {
+    .thumbnail {
+        height: auto;
+    }
 }
 
 .toc {
