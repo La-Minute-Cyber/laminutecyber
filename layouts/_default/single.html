@@ -24,7 +24,16 @@
       {{ partial "article-meta/basic.html" (dict "context" . "scope" "single") }}
     </div>
 
-    {{ $authorsData := .Site.Data.authors }}
+    {{/* hugo.Data replaced .Site.Data in Hugo 0.156; support both local and CI versions. */}}
+    {{ $authorsData := dict }}
+    {{ $hugoVersion := split hugo.Version "." }}
+    {{ $hugoMajor := int (index $hugoVersion 0) }}
+    {{ $hugoMinor := int (index $hugoVersion 1) }}
+    {{ if or (gt $hugoMajor 0) (ge $hugoMinor 156) }}
+      {{ $authorsData = hugo.Data.authors }}
+    {{ else }}
+      {{ $authorsData = .Site.Data.authors }}
+    {{ end }}
     {{ $taxonomies := .Site.Taxonomies.authors }}
     {{ $baseURL := .Site.BaseURL }}
     {{ $taxonomyLink := 0 }}
