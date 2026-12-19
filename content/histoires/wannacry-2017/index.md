@@ -20,7 +20,7 @@ WannaCry n'a besoin d'aucun clic : c'est un ver. Il exploite EternalBlue, un cod
 
 ## Le nom de domaine qui arrête tout
 
-Avant de chiffrer, le ver tente de joindre un domaine au nom absurde, codé en dur dans son programme : `iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com`. Si la connexion réussit, il s'arrête sans infecter la machine ; si elle échoue, il passe à l'attaque, décrit l'alerte de la CISA. Dans l'après-midi du 12 mai, un chercheur qui signe MalwareTech enregistre ce domaine pour suivre la propagation : du même coup, il bloque les nouvelles infections de cette variante. Le CERT-FR signale d'autres variantes : le domaine ne protégeait que contre celle-ci.
+Avant de chiffrer, le ver tente de joindre un domaine au nom absurde, codé en dur dans son programme : `iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com`. Si la connexion réussit, il s'arrête sans infecter la machine ; si elle échoue, il passe à l'attaque, décrit l'alerte de la CISA. Dans l'après-midi du 12 mai, un chercheur qui signe MalwareTech enregistre ce domaine pour suivre la propagation : du même coup, il bloque les nouvelles infections de cette variante. Le CERT-FR signale que d'autres variantes ont pu être distribuées ; l'enregistrement du domaine ne bloquait que la variante initiale.
 
 ![Paragraphe « Dropper » de l'alerte CISA décrivant le domaine du kill switch](cisa-kill-switch.png)
 *La section « Dropper » de l'[alerte TA17-132A de la CISA](https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware), mise à jour après l'attribution de l'attaque à la Corée du Nord.*
