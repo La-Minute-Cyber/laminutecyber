@@ -1,5 +1,5 @@
 ---
-title: "FICOBA : les données de 1,2 million de comptes bancaires consultées via un compte usurpé"
+title: "FICOBA : les données de 1,2 million de comptes bancaires auraient été consultées via un compte usurpé"
 coverTitle: "FICOBA : accès illégitimes"
 coverKicker: "Comptes bancaires · 18 février 2026"
 date: 2026-02-18
