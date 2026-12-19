@@ -15,8 +15,8 @@
       {{ $mainArticle = index $featuredArticles 0 }}
     {{ end }}
     {{ $remainingArticles := where $articles "RelPermalink" "ne" $mainArticle.RelPermalink }}
-    {{ $secondaryArticles := first 2 $remainingArticles }}
-    {{ $latestArticles := first 6 (after 2 $remainingArticles) }}
+    {{ $secondaryArticles := first 3 $remainingArticles }}
+    {{ $latestArticles := first 6 (after 3 $remainingArticles) }}
 
     <section class="editorial-section editorial-section--hero" aria-labelledby="editorial-featured-title">
       <header class="editorial-section__header">
