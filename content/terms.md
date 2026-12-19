@@ -1,5 +1,6 @@
 ---
 title: "Conditions Générales d'Utilisation"
+summary: "Les conditions d’utilisation de La Minute Cyber : consultation, citation des articles, propriété intellectuelle et règles d’utilisation du site."
 draft: false
 showDate: false
 showZenMode: false

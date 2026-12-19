@@ -1,0 +1,10 @@
+{{- $summary := "" -}}
+{{- $version := split hugo.Version "." -}}
+{{- $major := int (index $version 0) -}}
+{{- $minor := int (index $version 1) -}}
+{{- if or (gt $major 0) (ge $minor 169) -}}
+  {{- $summary = .RawSummary -}}
+{{- else -}}
+  {{- $summary = .Params.summary -}}
+{{- end -}}
+{{- return $summary -}}

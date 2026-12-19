@@ -1,5 +1,6 @@
 ---
 title: "Contact"
+summary: "Contacter la rédaction de La Minute Cyber, proposer un sujet, signaler une erreur ou contribuer à un article cybersécurité sourcé."
 draft: false
 showDate: false
 showZenMode: false

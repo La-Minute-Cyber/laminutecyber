@@ -3,4 +3,5 @@ public/
 gh-pages/
 *.lock
 resources/
+__pycache__/
 .DS_Store

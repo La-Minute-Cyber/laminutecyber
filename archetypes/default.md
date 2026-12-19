@@ -1,9 +1,10 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+coverTitle: ""
 date: {{ .Date }}
 draft: true
 tags: []
-summary: ""
+summary: "L'essentiel en une phrase dense : qui, quoi, quand et pourquoi c'est important."
 authors:
   - ""
 ---

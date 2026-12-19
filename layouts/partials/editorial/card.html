@@ -21,7 +21,8 @@
       </div>
       <h3 class="editorial-card__title">{{ $page.Title | emojify }}</h3>
       {{ if or (eq $variant "main") (eq $variant "standard") }}
-        <p class="editorial-card__summary">{{ $page.Params.summary | default ($page.Summary | plainify) }}</p>
+        {{ $summary := partial "seo/summary.html" $page }}
+        <p class="editorial-card__summary">{{ $summary | default ($page.Summary | plainify) }}</p>
       {{ end }}
       <div class="editorial-card__meta">
         <span class="editorial-card__date">

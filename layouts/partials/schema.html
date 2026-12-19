@@ -1,0 +1,140 @@
+{{- $language := .Site.LanguageCode | default "fr-FR" -}}
+{{- $publisherID := printf "%s#organization" .Site.BaseURL -}}
+{{- $websiteID := printf "%s#website" .Site.BaseURL -}}
+{{- $pageID := printf "%s#webpage" .Permalink -}}
+{{- $siteDescription := .Site.Params.description | plainify | htmlUnescape -}}
+{{- $summary := partial "seo/summary.html" . -}}
+{{- $description := .Params.seoDescription | default $summary | default .Params.description -}}
+{{- $description = $description | plainify | htmlUnescape -}}
+
+{{- $logo := resources.Get "img/logo/icon.png" -}}
+{{- $logoNode := dict
+  "@type" "ImageObject"
+  "url" ($logo.RelPermalink | absURL)
+  "width" $logo.Width
+  "height" $logo.Height
+-}}
+{{- $publisher := dict
+  "@type" "Organization"
+  "@id" $publisherID
+  "name" .Site.Title
+  "url" .Site.BaseURL
+  "logo" $logoNode
+  "sameAs" (slice "https://github.com/La-Minute-Cyber")
+-}}
+{{- $website := dict
+  "@type" "WebSite"
+  "@id" $websiteID
+  "name" .Site.Title
+  "description" $siteDescription
+  "url" .Site.BaseURL
+  "inLanguage" $language
+  "publisher" (dict "@id" $publisherID)
+-}}
+
+{{- $pageType := "WebPage" -}}
+{{- if or .IsHome .IsSection -}}{{ $pageType = "CollectionPage" }}{{- end -}}
+{{- $pageNode := dict
+  "@type" $pageType
+  "@id" $pageID
+  "name" (.Title | default .Site.Title)
+  "url" .Permalink
+  "inLanguage" $language
+  "isPartOf" (dict "@id" $websiteID)
+-}}
+{{- if $description -}}
+  {{- $pageNode = merge $pageNode (dict "description" $description) -}}
+{{- else if .IsHome -}}
+  {{- $pageNode = merge $pageNode (dict "description" $siteDescription) -}}
+{{- end -}}
+{{- $graph := slice $publisher $website $pageNode -}}
+
+{{- if and .IsPage (in .Site.Params.mainSections .Section) -}}
+  {{- $defaultImage := "img/seo/default-og.png" -}}
+  {{- with .Site.Params.images -}}{{ $defaultImage = index . 0 }}{{- end -}}
+  {{- $imageURL := $defaultImage | absURL -}}
+  {{- $imageWidth := 1200 -}}
+  {{- $imageHeight := 630 -}}
+  {{- $images := .Resources.ByType "image" -}}
+  {{- $cover := $images.GetMatch "*feature*" -}}
+  {{- if not $cover -}}{{ $cover = $images.GetMatch "{*cover*,*thumbnail*}" }}{{- end -}}
+  {{- with $cover -}}
+    {{- $imageURL = .RelPermalink | absURL -}}
+    {{- $imageWidth = .Width -}}
+    {{- $imageHeight = .Height -}}
+  {{- end -}}
+  {{- $imageNode := dict
+    "@type" "ImageObject"
+    "url" $imageURL
+    "width" $imageWidth
+    "height" $imageHeight
+  -}}
+
+  {{- $authorsData := dict -}}
+  {{- $hugoVersion := split hugo.Version "." -}}
+  {{- $hugoMajor := int (index $hugoVersion 0) -}}
+  {{- $hugoMinor := int (index $hugoVersion 1) -}}
+  {{- if or (gt $hugoMajor 0) (ge $hugoMinor 156) -}}
+    {{- $authorsData = hugo.Data.authors -}}
+  {{- else -}}
+    {{- $authorsData = .Site.Data.authors -}}
+  {{- end -}}
+  {{- $authorNodes := slice -}}
+  {{- range $authorKey := .Params.authors -}}
+    {{- $authorData := index $authorsData $authorKey -}}
+    {{- if $authorData -}}
+      {{- $sameAs := slice -}}
+      {{- range $social := $authorData.social -}}
+        {{- range $platform, $url := $social -}}
+          {{- if and $url (not (strings.HasPrefix $url "mailto:")) -}}
+            {{- $sameAs = $sameAs | append $url -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $authorURL := printf "%sauthors/%s/" $.Site.BaseURL $authorKey -}}
+      {{- $authorNode := dict
+        "@type" "Person"
+        "@id" (printf "%s#person" $authorURL)
+        "name" $authorData.name
+        "url" $authorURL
+        "sameAs" $sameAs
+      -}}
+      {{- $authorNodes = $authorNodes | append $authorNode -}}
+    {{- else -}}
+      {{- $authorNodes = $authorNodes | append (dict "@type" "Person" "name" (humanize $authorKey)) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $authorNodes -}}
+    {{- $authorNodes = slice (dict "@type" "Organization" "name" .Site.Title "url" .Site.BaseURL) -}}
+  {{- end -}}
+
+  {{- $articleType := "NewsArticle" -}}
+  {{- if eq .Section "histoires" -}}{{ $articleType = "Article" }}{{- end -}}
+  {{- $sectionTitle := humanize .Section -}}
+  {{- with .Site.GetPage (printf "/%s" .Section) -}}{{ $sectionTitle = .Title }}{{- end -}}
+  {{- $tags := .Params.tags | default (slice) -}}
+  {{- $iso8601 := "2006-01-02T15:04:05Z07:00" -}}
+  {{- $article := dict
+    "@type" $articleType
+    "@id" (printf "%s#article" .Permalink)
+    "headline" .Title
+    "description" $description
+    "url" .Permalink
+    "inLanguage" $language
+    "datePublished" (.Date.Format $iso8601)
+    "dateModified" (.Lastmod.Format $iso8601)
+    "author" $authorNodes
+    "publisher" (dict "@id" $publisherID)
+    "image" $imageNode
+    "articleSection" $sectionTitle
+    "keywords" $tags
+    "wordCount" .WordCount
+    "isAccessibleForFree" true
+    "mainEntityOfPage" (dict "@id" $pageID)
+    "isPartOf" (dict "@id" $websiteID)
+  -}}
+  {{- $graph = $graph | append $article -}}
+{{- end -}}
+
+{{- $schema := dict "@context" "https://schema.org" "@graph" $graph -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
