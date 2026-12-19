@@ -1,0 +1,43 @@
+<div class="editorial-dossiers-page">
+  {{ if .Site.Params.list.showHero | default false }}
+    {{ $heroStyle := print "hero/" .Site.Params.list.heroStyle ".html" }}
+    {{ if templates.Exists (printf "partials/%s" $heroStyle) }}
+      {{ partial $heroStyle . }}
+    {{ else }}
+      {{ partial "hero/basic.html" . }}
+    {{ end }}
+  {{ end }}
+
+  <header class="editorial-list-header">
+    {{ if .Params.showBreadcrumbs | default (.Site.Params.list.showBreadcrumbs | default false) }}
+      {{ partial "breadcrumbs.html" . }}
+    {{ end }}
+    <div class="editorial-list-intro">
+      <h1>{{ .Title }}</h1>
+      {{ if not .Content }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}
+    </div>
+  </header>
+
+  {{ with .Content }}
+    <section class="editorial-list-description prose max-w-full dark:prose-invert">{{ . }}</section>
+  {{ end }}
+
+  {{ $articles := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+  {{ $articles = where $articles "Params.format" "eq" "dossier" }}
+  {{ $articles = $articles.ByDate.Reverse }}
+
+  {{ if gt (len $articles) 0 }}
+    <div class="editorial-dossiers-grid">
+      {{ range (.Paginate $articles).Pages }}
+        {{ partial "editorial/card.html" (dict "page" . "variant" "standard") }}
+      {{ end }}
+    </div>
+    {{ partial "pagination.html" . }}
+  {{ else }}
+    <section class="editorial-dossiers-empty">
+      <h2>Les premiers dossiers sont en préparation.</h2>
+      <p>Cette page réunira les analyses longues et sourcées de La Minute Cyber. Les articles courts restent disponibles dans leurs rubriques respectives.</p>
+      <a href="{{ .Site.Home.RelPermalink }}">Retour à l’actualité →</a>
+    </section>
+  {{ end }}
+</div>

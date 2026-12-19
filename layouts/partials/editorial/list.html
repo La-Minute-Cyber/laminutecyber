@@ -1,0 +1,118 @@
+<div class="editorial-list-page">
+  {{ if .Site.Params.list.showHero | default false }}
+    {{ $heroStyle := print "hero/" .Site.Params.list.heroStyle ".html" }}
+    {{ if templates.Exists (printf "partials/%s" $heroStyle) }}
+      {{ partial $heroStyle . }}
+    {{ else }}
+      {{ partial "hero/basic.html" . }}
+    {{ end }}
+  {{ end }}
+
+  {{ $toc := and (.Params.showTableOfContents | default (.Site.Params.list.showTableOfContents | default false)) (in .TableOfContents "<ul") }}
+  <header class="editorial-list-header">
+    {{ if .Params.showBreadcrumbs | default (.Site.Params.list.showBreadcrumbs | default false) }}
+      {{ partial "breadcrumbs.html" . }}
+    {{ end }}
+    <div class="editorial-list-intro">
+      <h1>{{ .Title }}</h1>
+      {{ if not .Content }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}
+    </div>
+    <div class="mt-1 mb-2 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+      {{ partial "article-meta/list.html" (dict "context" . "scope" "single") }}
+    </div>
+    {{ $translations := .AllTranslations }}
+    {{ with .File }}
+      {{ $path := .Path }}
+      {{ range $translations }}
+        {{ $lang := print "." .Lang ".md" }}
+        {{ $path = replace $path $lang ".md" }}
+      {{ end }}
+      <script>
+        var oid = "views_{{ $path }}"
+        var oid_likes = "likes_{{ $path }}"
+      </script>
+      {{ $jsPage := resources.Get "js/page.js" }}
+      {{ $jsPage = $jsPage | resources.Minify | resources.Fingerprint "sha512" }}
+      <script type="text/javascript" src="{{ $jsPage.RelPermalink }}" integrity="{{ $jsPage.Data.Integrity }}"></script>
+    {{ end }}
+  </header>
+
+  {{ with .Content }}
+    <section class="editorial-list-description prose max-w-full dark:prose-invert">{{ . }}</section>
+  {{ end }}
+
+  {{ $articles := .Pages.ByDate.Reverse }}
+  {{ if gt (len $articles) 0 }}
+    {{ $featuredArticles := where $articles "Params.featured" "eq" true }}
+    {{ $featuredArticles = sort $featuredArticles "Params.featuredOrder" "asc" }}
+    {{ $featured := false }}
+    {{ if gt (len $featuredArticles) 0 }}
+      {{ $featured = index $featuredArticles 0 }}
+    {{ end }}
+
+    {{ $listArticles := $articles }}
+    {{ if $featured }}
+      {{ $listArticles = where $articles "RelPermalink" "ne" $featured.RelPermalink }}
+    {{ end }}
+
+    {{ $dossierArticles := where $articles "Params.format" "eq" "dossier" }}
+    {{ $newsArticles := where $articles "Params.format" "ne" "dossier" }}
+    {{ $groupByYear := .Params.groupByYear | default (.Site.Params.list.groupByYear | default false) }}
+    {{ $orderByWeight := .Params.orderByWeight | default (.Site.Params.list.orderByWeight | default false) }}
+    {{ $groupByYear = and (not $orderByWeight) $groupByYear }}
+
+    <div data-editorial-list>
+      <div class="editorial-filters" role="group" aria-label="Filtrer les articles par format">
+        <button type="button" class="editorial-filter" data-editorial-filter="all" aria-pressed="true">
+          Tout <span class="editorial-filter__count">{{ len $articles }}</span>
+        </button>
+        <button type="button" class="editorial-filter" data-editorial-filter="dossier" aria-pressed="false">
+          Dossiers <span class="editorial-filter__count">{{ len $dossierArticles }}</span>
+        </button>
+        <button type="button" class="editorial-filter" data-editorial-filter="news" aria-pressed="false">
+          Actualité <span class="editorial-filter__count">{{ len $newsArticles }}</span>
+        </button>
+      </div>
+      <noscript><p class="editorial-list-noscript">Les filtres nécessitent JavaScript. Tous les articles restent affichés ci-dessous.</p></noscript>
+
+      <div id="editorial-list-content">
+        {{ if $featured }}
+          {{ partial "editorial/card.html" (dict "page" $featured "variant" "feature") }}
+        {{ end }}
+
+        {{ if $orderByWeight }}
+          <section class="editorial-list-year" data-editorial-year>
+            <div class="editorial-list-grid">
+              {{ range (.Paginate ($listArticles.ByWeight)).Pages }}
+                {{ partial "editorial/card.html" (dict "page" . "variant" "list") }}
+              {{ end }}
+            </div>
+          </section>
+        {{ else }}
+          {{ range (.Paginate ($listArticles.GroupByDate "2006")).PageGroups }}
+            <section class="editorial-list-year" data-editorial-year>
+              {{ if $groupByYear }}<h2 class="editorial-list-year__title">{{ .Key }}</h2>{{ end }}
+              <div class="editorial-list-grid">
+                {{ range .Pages }}
+                  {{ partial "editorial/card.html" (dict "page" . "variant" "list") }}
+                {{ end }}
+              </div>
+            </section>
+          {{ end }}
+        {{ end }}
+      </div>
+      <p class="editorial-filter-empty" data-editorial-empty hidden>Aucun article ne correspond à ce filtre pour le moment.</p>
+    </div>
+
+    <p class="editorial-list-note">« Dossier » décrit le format de l’article ; « À la une » décrit le choix éditorial du moment.</p>
+    {{ partial "pagination.html" . }}
+
+    {{ $jsFilters := resources.Get "js/editorial-filters.js" }}
+    {{ $jsFilters = $jsFilters | resources.Minify | resources.Fingerprint "sha512" }}
+    <script defer type="text/javascript" src="{{ $jsFilters.RelPermalink }}" integrity="{{ $jsFilters.Data.Integrity }}"></script>
+  {{ else }}
+    <section class="mt-10 prose dark:prose-invert">
+      <p class="py-8 border-t"><em>{{ i18n "list.no_articles" | emojify }}</em></p>
+    </section>
+  {{ end }}
+</div>

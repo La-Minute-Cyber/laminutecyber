@@ -1,26 +1,42 @@
 {{- $page := .page -}}
 {{- $variant := .variant | default "standard" -}}
-{{- $sectionLabels := dict "news" "News" "vulnerabilités" "Vulnérabilités" "attaques" "Attaques" "histoires" "Histoires" -}}
+{{- $format := $page.Params.format | default "article" -}}
+{{- $isDossier := eq $format "dossier" -}}
+{{- $dataFormat := "news" -}}
+{{- if $isDossier -}}{{ $dataFormat = "dossier" }}{{- end -}}
+{{- $sectionLabels := dict "news" "News" "vulnerabilités" "Vulnérabilités" "attaques" "Attaques" "histoires" "Histoires" "dossiers" "Dossiers" -}}
 {{- $sectionLabel := index $sectionLabels $page.Section | default $page.Section -}}
-{{- $sectionSlug := $page.Section -}}
-{{- if eq $page.Section "vulnerabilités" -}}
-  {{- $sectionSlug = "vulnerabilities" -}}
-{{- end -}}
-<article class="editorial-card editorial-card--{{ $variant }} editorial-card--{{ $sectionSlug }}">
+{{- $sectionSlugs := dict "vulnerabilités" "vulnerabilities" "attaques" "attacks" "histoires" "stories" -}}
+{{- $sectionSlug := index $sectionSlugs $page.Section | default $page.Section -}}
+<article class="editorial-card editorial-card--{{ $variant }} editorial-card--format-{{ $format }} editorial-card--{{ $sectionSlug }}" data-editorial-item data-format="{{ $dataFormat }}">
   <a class="editorial-card__link" href="{{ $page.RelPermalink }}">
     {{ if eq $variant "secondary" }}
       {{ partial "editorial/visual.html" (dict "page" $page "class" "editorial-card__media--secondary-graphic") }}
       {{ partial "editorial/cover.html" (dict "page" $page "variant" $variant "class" "editorial-card__media--secondary-cover") }}
     {{ else }}
-      {{ partial "editorial/cover.html" (dict "page" $page "variant" $variant) }}
+      <div class="editorial-card__visual">
+        {{ partial "editorial/cover.html" (dict "page" $page "variant" $variant) }}
+        {{ if and $isDossier (eq $variant "main") }}
+          <span class="editorial-card__dossier editorial-card__media-badge">Dossier · {{ $page.ReadingTime }} min</span>
+        {{ end }}
+      </div>
     {{ end }}
     <div class="editorial-card__body">
       <div class="editorial-card__labels">
         <span class="editorial-card__category">{{ $sectionLabel }}</span>
-        {{ if eq $variant "main" }}<span class="editorial-card__featured">À la une</span>{{ end }}
+        {{ if and $isDossier (ne $variant "main") }}
+          <span class="editorial-card__dossier">Dossier · {{ $page.ReadingTime }} min</span>
+        {{ end }}
+        {{ if eq $variant "main" }}
+          <span class="editorial-card__featured">À la une</span>
+        {{ else if eq $variant "feature" }}
+          <span class="editorial-card__featured">À la une dans {{ $sectionLabel }}</span>
+        {{ else if and (eq $variant "list") (not $isDossier) }}
+          <span class="editorial-card__news">Actualité</span>
+        {{ end }}
       </div>
       <h3 class="editorial-card__title">{{ $page.Title | emojify }}</h3>
-      {{ if or (eq $variant "main") (eq $variant "standard") }}
+      {{ if or (eq $variant "main") (eq $variant "standard") (eq $variant "feature") (and (eq $variant "list") $isDossier) }}
         {{ $summary := partial "seo/summary.html" $page }}
         <p class="editorial-card__summary">{{ $summary | default ($page.Summary | plainify) }}</p>
       {{ end }}
@@ -30,7 +46,11 @@
         </span>
         <span class="editorial-card__separator" aria-hidden="true">·</span>
         <span class="editorial-card__reading">{{ $page.ReadingTime }} min de lecture</span>
-        <span class="editorial-card__arrow" aria-hidden="true">→</span>
+        {{ if or (eq $variant "main") (eq $variant "feature") }}
+          <span class="editorial-card__cta">{{ if $isDossier }}Lire le dossier{{ else }}Lire l’article{{ end }} <span aria-hidden="true">→</span></span>
+        {{ else }}
+          <span class="editorial-card__arrow" aria-hidden="true">→</span>
+        {{ end }}
       </div>
     </div>
   </a>

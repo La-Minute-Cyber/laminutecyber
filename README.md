@@ -1,13 +1,13 @@
 <div align="center">
   <img src="assets/img/logo/icon.png" width="160"/>
   <h1>La Minute Cyber</h1>
-  <p>L'actualité cybersécurité, en articles courts et sourcés.</p>
+  <p>L'actualité cybersécurité, en articles courts et dossiers sourcés.</p>
   <a href="https://laminutecyber.fr">laminutecyber.fr</a>
 </div>
 
 ## Le projet
 
-[La Minute Cyber](https://laminutecyber.fr) publie des articles courts sur l'actualité de la cybersécurité : vulnérabilités, attaques, réglementation et histoires marquantes. Chaque article se lit en une ou deux minutes et renvoie vers ses sources.
+[La Minute Cyber](https://laminutecyber.fr) publie des articles courts et des dossiers sur l'actualité de la cybersécurité : vulnérabilités, attaques, réglementation et histoires marquantes. Les articles courts vont à l'essentiel ; les dossiers approfondissent les sujets avec des chronologies, des analyses et des sources vérifiables.
 
 Le site est construit avec [Hugo](https://gohugo.io) et le thème [Blowfish](https://blowfish.page/), et publié sur GitHub Pages.
 

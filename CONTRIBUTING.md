@@ -1,6 +1,6 @@
 # Écrire pour La Minute Cyber
 
-Un article se lit en une à deux minutes. Il explique ce qui s'est passé, pourquoi ça compte et quoi faire, à partir de sources qu'on peut vérifier.
+Les articles courts se lisent en une à deux minutes. Les dossiers approfondissent un sujet avec une chronologie, une analyse et des sources vérifiables. Dans les deux formats, on explique ce qui s'est passé, pourquoi ça compte et quoi faire.
 
 ## Le ton
 
@@ -18,7 +18,7 @@ Un article se lit en une à deux minutes. Il explique ce qui s'est passé, pourq
 2. Deux ou trois intertitres concrets (« Ce qui ne va pas », « Qui est concerné », « Ce qu'il faut faire ») plutôt que génériques.
 3. Une section « Sources » avec les sources primaires : CERT-FR, NVD, éditeur, chercheur, document officiel. Un article de presse seulement s'il apporte une information introuvable ailleurs.
 
-Longueur visée : 250 à 350 mots hors front matter.
+Longueur visée : 250 à 350 mots hors front matter pour un article court. Un dossier doit apporter des éléments supplémentaires utiles — chronologie détaillée, mécanismes, impacts ou recul — plutôt que d'allonger artificiellement le texte.
 
 ## Les faits
 
@@ -47,6 +47,9 @@ Longueur visée : 250 à 350 mots hors front matter.
 title: "Titre factuel, sans emoji"
 coverTitle: "Roundcube"
 date: 2025-06-05
+format: "article"              # "article" ou "dossier"
+featured: false                # sélection manuelle pour la une
+featuredOrder: 0               # ordre croissant si featured est actif
 tags: ["Roundcube", "CVE"]
 summary: "Une ou deux phrases qui donnent l'information, pas une accroche."
 coverKicker: "CVE-2025-49113"   # optionnel
@@ -54,6 +57,13 @@ authors:
   - "gabin"
 ---
 ```
+
+### Formats et mise en avant
+
+- `format: "article"` correspond au format court par défaut. Utiliser `format: "dossier"` uniquement pour un long format qui apporte une vraie analyse.
+- `featured: true` sélectionne manuellement un article pour la une. `featuredOrder` détermine l'ordre de sélection : 1 passe avant 2, etc.
+- Les dossiers restent dans leur rubrique (`attaques`, `vulnerabilités`, etc.). La page `/dossiers/` les agrège automatiquement et les listes proposent un filtre par format.
+- Ne pas transformer un article court en dossier uniquement pour obtenir un badge ou une meilleure visibilité.
 
 ## SEO et partage
 
