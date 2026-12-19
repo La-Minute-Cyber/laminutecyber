@@ -5,7 +5,7 @@ coverKicker: "CVE-2014-0160"
 date: 2026-04-13
 showHero: False
 tags: ["OpenSSL", "Heartbleed", "CVE-2014-0160", "TLS", "Histoire"]
-summary: "Divulguée le 7 avril 2014, la faille Heartbleed (CVE-2014-0160) permettait de lire jusqu'à 64 Ko de la mémoire d'un serveur OpenSSL, sans laisser de trace. Douze ans plus tard, elle figure toujours au catalogue des vulnérabilités exploitées connues de la CISA."
+summary: "Divulguée le 7 avril 2014, la faille Heartbleed (CVE-2014-0160) permettait de lire jusqu'à 64 Ko de la mémoire d'un serveur OpenSSL, sans laisser de trace. La CISA l'a ajoutée en 2022 à son catalogue des vulnérabilités exploitées connues."
 authors:
   - "gabin"
 ---
@@ -25,9 +25,9 @@ Dans la nuit du 8 avril, un scan d'Errata Security trouve 615 268 machines vuln�
 ![Extrait de l'alerte du CERT-FR : systèmes affectés et résumé](alerte-certfr.png)
 *L'alerte [CERTFR-2014-ALE-003](https://www.cert.ssi.gouv.fr/alerte/CERTFR-2014-ALE-003/) du CERT-FR, publiée le 8 avril 2014.*
 
-## Douze ans après, toujours au catalogue
+## Douze ans après, les leçons de Heartbleed
 
-Le 29 mai 2014, la Linux Foundation annonce les premiers projets soutenus par sa Core Infrastructure Initiative : OpenSSL, OpenSSH et NTP, avec un audit d'OpenSSL confié à l'Open Crypto Audit Project. Ces efforts sont repris en 2020 au sein de l'Open Source Security Foundation (OpenSSF). Le NVD note la faille à 7,5 sur 10 ; la CISA l'a ajoutée le 4 mai 2022 à son catalogue KEV des vulnérabilités exploitées, où elle figure toujours.
+Le 29 mai 2014, la Linux Foundation annonce les premiers projets soutenus par sa Core Infrastructure Initiative : OpenSSL, OpenSSH et NTP, avec un audit d'OpenSSL confié à l'Open Crypto Audit Project. Ces efforts sont repris en 2020 au sein de l'Open Source Security Foundation (OpenSSF). Le NVD note la faille à 7,5 sur 10 ; la CISA l'a ajoutée le 4 mai 2022 à son catalogue KEV des vulnérabilités exploitées connues.
 
 La leçon n'a pas changé : savoir quelles versions d'OpenSSL tournent encore, serveurs et appliances comprises, et régénérer les clés exposées. Douze ans après, la même question se pose pour chaque faille d'une bibliothèque largement déployée, Log4Shell comprise.
 
