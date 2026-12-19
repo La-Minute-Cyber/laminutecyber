@@ -5,7 +5,7 @@ coverKicker: "ESET · T2–T3 2026"
 date: 2026-11-09
 showHero: true
 tags: ["ESET", "APT", "Espionnage", "Biélorussie"]
-summary: "Le rapport d'ESET sur l'activité des groupes APT entre avril et septembre 2026 documente la première cyberattaque destructive menée par un groupe aligné sur la Biélorussie, dans un paysage dominé par la Chine, la Russie et la Corée du Nord."
+summary: "Le rapport d'ESET sur l'activité des groupes APT entre avril et septembre 2026 documente la première cyberattaque destructive menée en Europe par un groupe aligné sur la Biélorussie, dans un paysage dominé par la Chine, la Russie et la Corée du Nord."
 authors:
   - "gabin"
 ---
