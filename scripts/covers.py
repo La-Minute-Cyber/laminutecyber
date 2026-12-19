@@ -22,17 +22,18 @@ import yaml
 
 W, H = 1200, 630
 MARGIN = 80
-PAPER = (0.957, 0.945, 0.918)
-INK = (0.08, 0.08, 0.09)
-MUTED = (0.42, 0.42, 0.44)
+# Palette tirée du logo : noir, blanc, rouge #E32526
+BG = (0.055, 0.055, 0.06)
+INK = (1.0, 1.0, 1.0)
+MUTED = (0.62, 0.62, 0.64)
 RED = (0.89, 0.145, 0.15)
 
-RUBRIQUES = {k: v for k, v in {
-    "vulnérabilités": ("VULNÉRABILITÉ", RED),
-    "attaques": ("ATTAQUE", (0.80, 0.33, 0.05)),
-    "news": ("ACTU", (0.11, 0.31, 0.85)),
-    "histoires": ("HISTOIRE", (0.06, 0.46, 0.43)),
-}.items()}
+RUBRIQUES = {
+    "vulnérabilités": "VULNÉRABILITÉ",
+    "attaques": "ATTAQUE",
+    "news": "ACTU",
+    "histoires": "HISTOIRE",
+}
 
 
 def sans_accents(s):
@@ -70,7 +71,8 @@ def wrap(ctx, text, size, max_w):
 def draw(bundle: Path):
     fm = front_matter(bundle / "index.md")
     rubrique = sans_accents(bundle.parent.name)
-    label, accent = RUBRIQUES.get(rubrique, (rubrique.upper(), INK))
+    label = RUBRIQUES.get(rubrique, rubrique.upper())
+    accent = RED
     title = str(fm.get("coverTitle") or fm["title"])
     title = "".join(c for c in title if ord(c) < 0x2600).strip()  # pas d'emoji
     date = fm.get("date")
@@ -78,7 +80,7 @@ def draw(bundle: Path):
 
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
     ctx = cairo.Context(surf)
-    ctx.set_source_rgb(*PAPER)
+    ctx.set_source_rgb(*BG)
     ctx.paint()
 
     # Le thème recadre l'image : vignette ~1,3:1 sur l'accueil, bandeau ~3,5:1
@@ -93,15 +95,6 @@ def draw(bundle: Path):
         xb, _, tw, _, _, _ = ctx.text_extents(text)
         ctx.move_to(cx - tw / 2 - xb, y)
         ctx.show_text(text)
-
-    # Fines lignes de grille, pour donner de la texture sans illustration
-    ctx.set_source_rgba(*INK, 0.05)
-    ctx.set_line_width(1)
-    for x in range(0, W, 40):
-        ctx.move_to(x + 0.5, 0); ctx.line_to(x + 0.5, H)
-    for y in range(0, H, 40):
-        ctx.move_to(0, y + 0.5); ctx.line_to(W, y + 0.5)
-    ctx.stroke()
 
     # Rubrique
     centered(label, 200, 24, MONO_FONT, cairo.FONT_WEIGHT_BOLD, accent)
