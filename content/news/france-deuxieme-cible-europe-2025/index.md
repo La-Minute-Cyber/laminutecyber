@@ -22,7 +22,7 @@ Dans les incidents recensés en France, le déni de service distribué représen
 
 ## Gouvernement et hacktivistes en première ligne
 
-Le secteur gouvernemental est le plus visé (22,3 % des incidents), devant les services aux entreprises (18 %) et la distribution (15,2 %) ; au sein de l'État et des infrastructures critiques, le DDoS représente plus de 80 % des incidents. Décembre concentre à lui seul près de 25 % des attaques de l'année. Les groupes les plus actifs sont hacktivistes, selon Check Point : le collectif pro-russe Noname057(16) (+411 % d'activité), Keymous+ (+2 120 %), probablement lié à l'Afrique du Nord, et le rançongiciel Qilin (51 attaques, +750 %).
+Le secteur gouvernemental est le plus visé (22,3 % des incidents), devant les services aux entreprises (18 %) et la distribution (15,2 %) ; au sein de l'État et des infrastructures critiques, le DDoS représente plus de 80 % des incidents. Décembre concentre à lui seul près de 25 % des attaques de l'année. Les groupes les plus actifs sont en grande partie hacktivistes, selon Check Point : le collectif pro-russe Noname057(16) (+411 % d'activité) et Keymous+ (+2 120 %), probablement lié à l'Afrique du Nord ; le rançongiciel Qilin (51 attaques, +750 %), lui, est à motivation financière.
 
 Fin décembre, La Poste et La Banque Postale ont été perturbées par un DDoS revendiqué par Noname057(16), qui a conduit le parquet de Paris à ouvrir une enquête. En avril 2025, la France avait attribué publiquement au GRU russe, via le mode opératoire APT28, plusieurs cyberattaques contre ses intérêts.
 
