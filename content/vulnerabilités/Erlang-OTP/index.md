@@ -1,103 +1,37 @@
 ---
-title: "🚨 CVE-2025-32433 — Vulnérabilité critique RCE sur Erlang/OTP (CVSS 10)"
+title: "Erlang/OTP : la faille SSH notée 10/10 est désormais exploitée"
+coverTitle: "Erlang/OTP SSH"
+coverKicker: "CVE-2025-32433"
 date: 2025-06-10
 showHero: false
-tags: ["CVE", "Erlang", "KEV", "Cybersécurité"]
-summary: "Une vulnérabilité critique dans le serveur SSH d’Erlang/OTP permet une exécution de code à distance sans authentification. Déjà exploitée, elle menace de nombreuses infrastructures distribuées."
+tags: ["CVE", "Erlang", "SSH", "KEV"]
+summary: "CVE-2025-32433 permet d'exécuter du code sur un serveur SSH Erlang/OTP sans s'authentifier. Corrigée en avril, elle vient d'entrer dans le catalogue des failles exploitées de la CISA."
 authors:
   - "lucas"
 ---
 
-> **CVE-2025-32433** | **CVSS 10.0 – Gravité maximale** | **EUVD-2025-11793**  
-> 🛡️ *Exécution de code à distance via SSH intégré d’Erlang/OTP*  
-> ⚠️ *Déjà exploitée — ajoutée au CISA KEV le 9 juin 2025*
+L'agence américaine CISA a ajouté le 9 juin [CVE-2025-32433](https://nvd.nist.gov/vuln/detail/CVE-2025-32433) à son catalogue des vulnérabilités activement exploitées (KEV). La faille touche le serveur SSH fourni avec Erlang/OTP, une plateforme très présente dans les télécoms et les équipements réseau.
 
----
+## Ce qui ne va pas
 
-## 🔍 Contexte
+Des chercheurs de l'université de la Ruhr à Bochum ont découvert en avril que le serveur SSH d'Erlang/OTP accepte des messages du protocole de connexion avant que le client se soit authentifié. Un attaquant qui peut joindre le port SSH peut donc lancer des commandes, avec les droits du démon SSH, sans identifiant.
 
-Le 9 juin 2025, la vulnérabilité **CVE-2025-32433** a été inscrite dans le catalogue [CISA Known Exploited Vulnerabilities (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), signalant une **exploitation active**.
+Plusieurs preuves de concept sont publiques depuis la fin avril, et l'exploitation est simple. Les chercheurs conseillent de considérer comme vulnérable toute application qui utilise la bibliothèque SSH d'Erlang/OTP pour offrir un accès à distance.
 
-Elle affecte le **serveur SSH intégré d’Erlang/OTP**, largement utilisé dans des systèmes distribués critiques : plateformes de messagerie, systèmes IoT, télécoms, bases de données temps réel, etc.
-
-🎯 **Impact** : Exécution de code arbitraire à distance sans authentification (RCE), avec **prise de contrôle totale** possible.
-
----
-
-## 🖥️ Produits vulnérables
-
-| Produit       | Versions vulnérables                |
-|---------------|-------------------------------------|
-| Erlang/OTP 27 | OTP-27.0-rc1 à < OTP-27.3.3         |
-| Erlang/OTP 26 | OTP-26.0-rc1 à < OTP-26.2.5.11      |
-| Erlang/OTP 25 | < OTP-25.3.2.20                     |
-
-✅ **Versions corrigées** :
+## Versions corrigées
 
 - OTP-27.3.3
 - OTP-26.2.5.11
-- OTP-25.3.2.20  
-🔗 [Patchs GitHub officiels](https://github.com/erlang/otp)
+- OTP-25.3.2.20
 
----
+Toutes les versions antérieures de ces branches sont touchées.
 
-## 🎯 Nature de la vulnérabilité
+## Ce qu'il faut faire
 
-- 💥 **Cause** : mauvaise gestion des messages SSH par le serveur intégré.
-- 🚫 **Pas d’authentification requise** pour exploiter la faille.
-- 🧨 **Conséquence** : exécution de code à distance (RCE), **compromission complète du système**.
+Mettre à jour Erlang/OTP, ou le produit qui l'embarque dès que son éditeur publie un correctif (plusieurs équipementiers ont publié leurs propres avis). En attendant, désactiver le serveur SSH intégré s'il n'est pas utilisé, ou le rendre inaccessible depuis Internet par filtrage réseau. La bannière SSH d'un serveur Erlang commence par `SSH-2.0-Erlang/`, ce qui permet de repérer les instances exposées dans un inventaire.
 
-🔒 Aucune mitigation fiable autre que :
+## Sources
 
-- Appliquer les patchs
-- Désactiver le serveur SSH intégré
-- Restreindre l’accès réseau au serveur SSH via firewall
-
----
-
-## 🚨 Exploitation active
-
-- ➕ Présente dans le catalogue CISA KEV
-- 📈 Score EPSS (Exploit Prediction Scoring System) : **51,57 %**
-- 🕵️ Des POC circulent déjà sur **des forums privés** et **le darkweb**
-
----
-
-## 🌍 Menace globale
-
-Cette vulnérabilité est particulièrement dangereuse car :
-
-- **Non authentifiée** et **accessible via le réseau** 
-- Présente dans **de nombreux systèmes critiques** (messageries, télécoms, edge computing, etc.) 
-- Potentiellement **oubliée ou mal configurée** dans des systèmes de production
-
-⚠️ **Risques majeurs** :
-
-- Prise de contrôle du serveur
-- Mouvement latéral dans le SI
-- Déploiement de ransomwares ou botnets
-
----
-
-## 🛡️ Recommandations immédiates
-
-- ✅ **Patch** vers les versions fixes : OTP-27.3.3 / OTP-26.2.5.11 / OTP-25.3.2.20
-- ⛔ **Désactiver temporairement** le serveur SSH intégré si patch non possible
-- 🔥 **Limiter strictement** les flux SSH par segmentation réseau / firewall
-- 🔍 **Auditer vos environnements** à la recherche d’instances OTP exposées
-- 🧠 **Surveillance IDS/IPS** accrue sur les connexions SSH suspectes
-
----
-
-## 🔗 Sources officielles
-
-- [Advisory officiel GitHub](https://github.com/erlang/otp/releases)
-- [Commits de correctif GitHub](https://github.com/erlang/otp/commits/master)
-- [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-- [CVE-2025-32433 sur NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-32433)
-- [Exploit Prediction Scoring System (EPSS)](https://www.first.org/epss/)
-
----
-
-🚨 **Vous utilisez Erlang/OTP ?** Patchez immédiatement ou isolez vos serveurs SSH. L’exploitation est active, la menace réelle.
-
+- [CVE-2025-32433 sur le NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-32433)
+- [Avis de sécurité Erlang/OTP sur GitHub](https://github.com/erlang/otp/security/advisories/GHSA-37cp-fgq5-7wc2)
+- [Catalogue KEV de la CISA](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)

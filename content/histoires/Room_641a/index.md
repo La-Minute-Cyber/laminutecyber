@@ -1,74 +1,38 @@
 ---
-title: "🕵️ Room 641A – La pièce cachée d’AT&T connectée à la NSA"
+title: "Room 641A : la salle d'AT&T qui copiait le trafic Internet pour la NSA"
+coverTitle: "Room 641A"
 date: 2025-06-24
 showHero: True
-tags: ["NSA", "Surveillance", "AT&T", "Room641A", "Cybersécurité"]
-summary: "Retour sur une des premières révélations majeures de surveillance de masse : la Room 641A d’AT&T, révélée en 2006 comme un point de collecte secret pour la NSA."
+tags: ["NSA", "Surveillance", "AT&T", "Histoire"]
+summary: "En 2006, un technicien d'AT&T révèle qu'une salle fermée du bâtiment de San Francisco recevait une copie du trafic Internet pour la NSA. Sept ans avant Snowden."
 authors:
     - "lucas"
 ---
 
-> **Room 641A**, révélée en 2006, est une **salle secrète** implantée au siège d’AT&T à San Francisco.  
-> Son rôle : **dupliquer tout le trafic Internet** via fibre optique pour l’envoyer à la NSA, dans le cadre d’un programme de surveillance de masse.
+Au 611 Folsom Street, à San Francisco, se trouve un grand bâtiment d'AT&T qui sert de nœud pour le trafic Internet et téléphonique. Au sixième étage, une pièce, la Room 641A, n'était accessible qu'à quelques employés ayant une habilitation de la NSA.
 
----
+![La porte de la Room 641A](door.png)
+*La porte de la Room 641A.*
 
-## 🏢 Un immeuble banal… ou presque
+## Ce qu'a révélé Mark Klein
 
-📍 **611 Folsom Street, San Francisco** : un bâtiment administratif sans histoire, siège d’**AT&T**, le plus grand opérateur télécom américain.
+Mark Klein était technicien chez AT&T. En 2006, après son départ, il remet à l'Electronic Frontier Foundation (EFF) des documents internes et témoigne de ce qu'il a vu. Les fibres optiques qui transportaient le trafic Internet échangé avec d'autres opérateurs passaient par des répartiteurs optiques (*splitters*). Ceux-ci copiaient l'intégralité du signal : une copie continuait sa route normalement, l'autre partait vers la salle 641A.
 
-Mais au **6ᵉ étage**, une pièce intrigue : **Room 641A**, totalement **absente des plans**, sans accès pour les techniciens standard.
+Dans la salle se trouvait notamment un équipement Narus, capable d'analyser de gros volumes de trafic en temps réel et de filtrer ce qui intéressait l'agence. Selon Klein, des installations similaires existaient dans d'autres villes.
 
-<img src="door.png" alt="room 641A" style="width: 300px; height: auto; max-width: 100%;">
+## Ce qui a suivi
 
----
+L'EFF s'appuie sur ces documents pour attaquer AT&T en justice (affaire Hepting v. AT&T). Mais en 2008, le Congrès adopte le FISA Amendments Act, qui accorde une immunité rétroactive aux opérateurs ayant collaboré avec le gouvernement. Les poursuites contre AT&T s'arrêtent là.
 
-## 💣 La révélation explosive de Mark Klein
+Le dispositif s'inscrivait dans le programme de surveillance lancé par l'administration Bush après le 11-Septembre, en dehors du contrôle judiciaire habituel. Il ne faut pas le confondre avec PRISM, qui ne débutera qu'en 2007 et repose sur la collecte de données auprès des grandes entreprises du Web. En 2013, les documents d'Edward Snowden confirmeront l'ampleur de la collecte sur les grands axes de fibre, dite « upstream ».
 
-En **2006**, Mark Klein, ancien technicien AT&T, décide de **briser le silence** :
+## Pourquoi on en parle encore
 
-> “J’ai découvert une salle dédiée à la **duplication intégrale du trafic Internet**, connectée à un système de surveillance de la NSA.”
+Room 641A a été l'une des premières preuves matérielles d'une surveillance de masse menée avec l'aide d'un opérateur privé. Elle explique aussi en partie pourquoi le chiffrement de bout en bout (HTTPS partout, messageries chiffrées) s'est généralisé : une copie du trafic chiffré a beaucoup moins de valeur.
 
-🛠️ Il s’agit d’une infrastructure installée secrètement pour :
+Pour aller plus loin, la vidéo de Sylvqin raconte très bien l'histoire : [La salle 641A, le centre d'espionnage de la NSA ?](https://www.youtube.com/watch?v=RXF5sJch378&t=330s)
 
-- **Copier** le trafic Internet entrant et sortant via un **splitter optique**
-- Rediriger une copie vers un **système d’analyse** automatisé (probablement **Narus Insight**)
-- Le tout, **sans mandat judiciaire** spécifique – dans le cadre du programme **PRISM**
+## Sources
 
----
-
-## 🔍 Ce que permettait Room 641A
-
-| Fonction                      | Description                                                                 |
-|------------------------------|-----------------------------------------------------------------------------|
-| Interception                  | Splitter optique installé sur le backbone AT&T                             |
-| Analyse                       | Traitement en temps réel via un dispositif automatisé                      |
-| Destinataire final            | National Security Agency (NSA)                                             |
-| Mandat ?                      | Aucun – collecte de masse sans autorisation nominative                     |
-
----
-
-## 🎯 Pourquoi c’est encore important aujourd’hui
-
-- 📡 **Première preuve concrète** de collaboration entre un opérateur privé et la NSA
-- 🔓 Une **fuite historique** qui a précédé Snowden de plusieurs années
-- 🔍 Désormais, **certains datacenters** sont surveillés **officiellement**
-- 🧠 Ce cas a marqué le début de la **prise de conscience du public** sur la surveillance numérique globale
-
----
-
-## 🎥 À voir pour mieux comprendre
-
-📎 Je vous recommande la vidéo de [Sylqin](https://www.youtube.com/@Sylvqin) qui m'a fait découvert cette histoire incroyable :
-
-[🔗 La salle 641A, le centre d'espionnage de la NSA ?](https://www.youtube.com/watch?v=RXF5sJch378&t=330s)
-
----
-
-## 🧠 En résumé
-
-💡 L’affaire **Room 641A** a montré que la **surveillance de masse à l’échelle mondiale** n’était pas une fiction paranoïaque, mais **une réalité technique et politique**.
-
-🔐 Ce genre de dispositif continue d’exister, **souvent intégré** aux architectures réseau des grands opérateurs.
-
-🧭 Cette affaire rappelle l’importance de la **transparence, du chiffrement** et de la **vigilance collective** dans un monde hyper-connecté.
+- [Le dossier de l'EFF sur Hepting v. AT&T](https://www.eff.org/cases/hepting)
+- [Room 641A sur Wikipédia (en anglais)](https://en.wikipedia.org/wiki/Room_641A)

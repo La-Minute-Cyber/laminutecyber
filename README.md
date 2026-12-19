@@ -1,102 +1,44 @@
 <div align="center">
-  <img src="assets/img/logo/icon.png" width="200"/>
-  <h1>🕒 La Minute Cyber 🧠</h1>
-  <p><strong>Une actu cyber par jour, à lire en moins d'une minute.</strong></p>
-  <a href="https://laminutecyber.fr"><img src="https://img.shields.io/badge/site-en%20ligne-00bfff?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Site en ligne"></a>
-  <a href="https://gohugo.io"><img src="https://img.shields.io/badge/Built%20with-Hugo-ff4088?style=for-the-badge&logo=hugo&logoColor=white" alt="Hugo"></a>
-  <a href="https://blowfish.page/"><img src="https://img.shields.io/badge/Theme-Blowfish-1C2834?style=for-the-badge&logo=hugo&logoColor=white" alt="Blowfish Theme"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-yellow?style=for-the-badge" alt="Licence MIT"></a>
+  <img src="assets/img/logo/icon.png" width="160"/>
+  <h1>La Minute Cyber</h1>
+  <p>L'actualité cybersécurité, en articles courts et sourcés.</p>
+  <a href="https://laminutecyber.fr">laminutecyber.fr</a>
 </div>
 
-## 🚀 À propos
+## Le projet
 
-**[La Minute Cyber](https://laminutecyber.fr)** est un site d'actualités cyber **quotidiennes**, conçu pour être lu **en moins de 60 secondes**.  
-Chaque jour, une nouvelle dose d'information sur :
+[La Minute Cyber](https://laminutecyber.fr) publie des articles courts sur l'actualité de la cybersécurité : vulnérabilités, attaques, réglementation et histoires marquantes. Chaque article se lit en une ou deux minutes et renvoie vers ses sources.
 
-- 🔒 La cybersécurité
-- 🌐 La tech
-- 🧠 La culture numérique
+Le site est construit avec [Hugo](https://gohugo.io) et le thème [Blowfish](https://blowfish.page/), et publié sur GitHub Pages.
 
-> 🎯 L'objectif : rendre l'actu cyber accessible, rapide et engageante.
+## Lancer le site en local
 
-## 🛠️ Stack technique
+```bash
+git clone --recurse-submodules https://github.com/La-Minute-Cyber/laminutecyber.git
+cd laminutecyber
+hugo server -D
+```
 
-| Outil | Description |
-|-------|-------------|
-| **Hugo** | Framework de site statique ultra-rapide |
-| **Blowfish** | Thème Hugo moderne, responsive et optimisé |
-| **Markdown** | Rédaction des articles au format `.md` |
+Il faut la version *extended* de Hugo. Le site est ensuite accessible sur http://localhost:1313.
 
-## 👥 Équipe
+## Écrire un article
 
-Ce projet est développé par :
+Les articles sont rangés par rubrique dans `content/` (`news`, `vulnerabilités`, `attaques`, `histoires`), un dossier par article avec un fichier `index.md` et son image de couverture :
+
+```bash
+hugo new content/news/mon-article/index.md
+python3 scripts/covers.py content/news/mon-article
+```
+
+Avant d'écrire, lisez [CONTRIBUTING.md](CONTRIBUTING.md) : ton, structure, sources et images.
+
+## Équipe
 
 - [Gabin Fouquet](https://github.com/GabinFqt)
 - [Lucas Thietart](https://github.com/LucasThTrT)
 
-Mais c'est aussi un **projet collaboratif**. Vous pouvez **contribuer** à tout moment !
+Les contributions sont bienvenues : corrections, propositions d'articles, améliorations du site. Forkez le dépôt, créez une branche et ouvrez une pull request.
 
-## 💻 Installation locale
+## Licence
 
-Clonez le dépôt et lancez un serveur Hugo en local :
-
-```bash
-git clone https://github.com/<ton-utilisateur>/la-minute-cyber.git
-cd la-minute-cyber
-```
-
-Assurez-vous que Hugo est installé (version étendue).
-
-Puis lancez le serveur :
-
-```bash
-hugo server -D
-```
-
-📍 Le site sera accessible à : http://localhost:1313
-
-## 📝 Ajouter un article
-
-⚠️ Cette section sera prochainement détaillée.
-
-En attendant, créez un fichier dans :
-
-```
-content/posts/ton-article.md
-```
-
-Exemple de front matter :
-
-```yaml
----
-title: "Titre de l'article"
-date: 2025-05-21
-author: "Ton Nom"
-tags: ["cyber", "veille", "analyse"]
----
-```
-
-✏️ L'article doit pouvoir être lu en 1 minute.
-
-## 🤝 Contribuer
-
-Les contributions sont les bienvenues :
-
-- 🔤 Correction de fautes
-- ✍️ Propositions d'articles
-- 🧪 Améliorations techniques
-- 💡 Nouvelles idées de formats
-
-Pour contribuer :
-1. Forkez le repo
-2. Créez une branche (`feature/mon-article`)
-3. Proposez une pull request
-
-## 📄 Licence
-
-Ce projet est sous licence MIT — voir le fichier LICENSE.
-
-<div align="center">
-  <strong>Merci de soutenir La Minute Cyber !</strong><br>
-  🧠💡 Une actu cyber par jour, pour tous.
-</div>
+MIT, voir [LICENSE](LICENSE).

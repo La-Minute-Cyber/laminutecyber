@@ -1,4 +1,5 @@
-* {
+/* Paragraphes justifiés, titres alignés à gauche */
+.prose p, .prose li {
     text-align: justify;
 }
 
