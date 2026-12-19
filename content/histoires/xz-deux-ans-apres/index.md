@@ -43,6 +43,6 @@ xz doit sa découverte au hasard : une demi-seconde de latence. Rien ne garantit
 - [Alerte de la CISA du 29 mars 2024](https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094)
 - [Red Hat : alerte pour Fedora 40 et Rawhide, 29 mars 2024](https://www.redhat.com/en/blog/urgent-security-alert-fedora-41-and-rawhide-users)
 - [Dépôt tukaani-project/xz (historique des commits, fichier AUTHORS de v5.6.1)](https://github.com/tukaani-project/xz)
-- [Avis Aqua Security GHSA-69fq-xp46-6x23 (Trivy, CVE-2026-33634), 24 mars 2026](https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23)
+- [Avis Aqua Security GHSA-69fq-xp46-6x23 (Trivy, CVE-2026-33634), 21 mars 2026](https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23)
 - [Catalogue KEV de la CISA (entrée CVE-2026-33634, ajoutée le 26 mars 2026)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [Google Threat Intelligence Group : compromission d'axios, 31 mars 2026](https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-actor-targets-axios-npm-package)
