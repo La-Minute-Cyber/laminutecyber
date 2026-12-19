@@ -1,0 +1,72 @@
+{{- $page := .page -}}
+{{- $author := .data -}}
+{{- $slug := .slug -}}
+{{- $count := .count -}}
+{{- $profile := eq (.variant | default "card") "profile" -}}
+{{- $base := cond $profile "author-profile" "author-card" -}}
+{{- $image := resources.Get $author.image -}}
+{{- if and (not $image) (strings.HasPrefix $author.image "http") -}}
+  {{- $image = resources.GetRemote $author.image -}}
+{{- end -}}
+{{- if $image -}}
+  {{- $image = $image.Fill "480x480" -}}
+{{- end -}}
+<article class="{{ $base }}" aria-labelledby="author-{{ $slug }}-name">
+  {{- with $image }}
+  <img
+    class="{{ $base }}__portrait"
+    src="{{ .RelPermalink }}"
+    alt="Portrait de {{ $author.name }}"
+    width="{{ if $profile }}180{{ else }}112{{ end }}"
+    height="{{ if $profile }}180{{ else }}112{{ end }}"
+    loading="{{ if $profile }}eager{{ else }}lazy{{ end }}"
+    decoding="async"
+  >
+  {{- end }}
+  <div class="{{ $base }}__content">
+    {{- if $profile }}
+    <p class="authors-eyebrow">Coauteur · La Minute Cyber</p>
+    <h1 id="author-{{ $slug }}-name" class="author-profile__name">{{ $author.name }}</h1>
+    {{- else }}
+    <h2 id="author-{{ $slug }}-name" class="author-card__name">
+      <a href="{{ $page.RelPermalink }}">{{ $author.name }}</a>
+    </h2>
+    {{- end }}
+    {{- with $author.bio }}
+    <div class="{{ $base }}__bio">{{ . | markdownify }}</div>
+    {{- end }}
+    <div class="{{ $base }}__meta">
+      <p class="{{ $base }}__count">
+        {{- $count }} article{{ if ne $count 1 }}s{{ end -}}
+        {{- if $profile }} publié{{ if ne $count 1 }}s{{ end }}{{ end -}}
+      </p>
+      {{- with $author.social }}
+      <div class="{{ $base }}__social" aria-label="Profils publics de {{ $author.name }}">
+        {{- range . }}
+          {{- range $name, $url := . }}
+            {{- $label := $name | title -}}
+            {{- if eq $name "linkedin" -}}{{ $label = "LinkedIn" }}{{- end -}}
+            {{- if eq $name "github" -}}{{ $label = "GitHub" }}{{- end -}}
+            <a
+              class="author-social-link"
+              href="{{ $url | safeURL }}"
+              target="_blank"
+              rel="me noopener noreferrer"
+              aria-label="{{ $label }} de {{ $author.name }} (nouvel onglet)"
+            >
+              <span class="author-social-link__icon" aria-hidden="true">{{ partial "icon.html" $name }}</span>
+              <span>{{ $label }}</span>
+            </a>
+          {{- end }}
+        {{- end }}
+      </div>
+      {{- end }}
+    </div>
+    {{- if not $profile }}
+    <a class="author-card__cta" href="{{ $page.RelPermalink }}">
+      <span>Voir les publications</span>
+      <span aria-hidden="true">→</span>
+    </a>
+    {{- end }}
+  </div>
+</article>

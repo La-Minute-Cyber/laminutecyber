@@ -1,0 +1,10 @@
+{{- $authors := dict -}}
+{{- $hugoVersion := split hugo.Version "." -}}
+{{- $hugoMajor := int (index $hugoVersion 0) -}}
+{{- $hugoMinor := int (index $hugoVersion 1) -}}
+{{- if or (gt $hugoMajor 0) (ge $hugoMinor 156) -}}
+  {{- $authors = hugo.Data.authors -}}
+{{- else -}}
+  {{- $authors = .Site.Data.authors -}}
+{{- end -}}
+{{- return $authors -}}

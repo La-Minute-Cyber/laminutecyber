@@ -1,0 +1,62 @@
+{{ define "main" }}
+{{ .Scratch.Set "scope" "term" }}
+{{ $authors := partial "authors/data.html" . }}
+{{ $slug := .Data.Term }}
+{{ $author := index $authors $slug }}
+<div class="author-term">
+  {{ with .Site.GetPage "/authors" }}
+  <a class="author-term__back" href="{{ .RelPermalink }}">
+    <span aria-hidden="true">←</span>
+    <span>Tous les auteurs</span>
+  </a>
+  {{ end }}
+
+  {{ if $author }}
+    {{ partial "authors/card.html" (dict "page" . "data" $author "slug" $slug "count" (len .Pages) "variant" "profile") }}
+  {{ else }}
+    <header class="author-term__fallback">
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}<div class="prose dark:prose-invert">{{ . }}</div>{{ end }}
+    </header>
+  {{ end }}
+
+  <section class="author-publications" aria-labelledby="author-publications-title">
+    <header class="author-publications__header">
+      <div>
+        <p class="authors-eyebrow">Publications</p>
+        <h2 id="author-publications-title">Les articles de {{ .Title }}</h2>
+      </div>
+      <p class="author-publications__count">{{ len .Pages }} article{{ if ne (len .Pages) 1 }}s{{ end }}</p>
+    </header>
+
+    {{ if gt (len .Pages) 0 }}
+      {{ $paginator := .Paginate (.Pages.GroupByDate "2006") }}
+      {{ range $paginator.PageGroups }}
+      <section class="author-publications__year">
+        <h3>{{ .Key }}</h3>
+        <div class="author-publications__list">
+          {{ range .Pages }}
+          <article class="author-article">
+            <div class="author-article__meta">
+              {{ partial "meta/date.html" .Date }}
+              {{ with .Parent }}
+              <a class="author-article__category" href="{{ .RelPermalink }}">{{ .Title }}</a>
+              {{ end }}
+            </div>
+            <div class="author-article__content">
+              <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+              {{ with .Summary }}<p>{{ . | plainify }}</p>{{ end }}
+            </div>
+          </article>
+          {{ end }}
+        </div>
+      </section>
+      {{ end }}
+      {{ partial "pagination.html" . }}
+    {{ else }}
+      <p class="author-publications__empty">Aucun article publié pour le moment.</p>
+    {{ end }}
+  </section>
+</div>
+{{ if gt (len .Pages) 1 }}{{ partial "scroll-to-top.html" . }}{{ end }}
+{{ end }}
