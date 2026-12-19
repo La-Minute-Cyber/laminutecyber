@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ .Scratch.Set "scope" "list" }}
+<div class="authors-index">
+  <header class="authors-index__header">
+    <p class="authors-eyebrow">L’équipe éditoriale</p>
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="authors-index__content">
+    {{ .Content }}
+  </div>
+</div>
+{{ end }}
