@@ -29,9 +29,9 @@ Le 24 mars, le ministère annonçait un autre incident : un accès frauduleux à
 
 ## Ce qu'il faut faire
 
-Selon le ministère, les comptes déjà activés ne sont pas compromis. Pour les autres, les codes d'accès ont été réinitialisés et les comptes non distribués bloqués ; le ministère a engagé un renforcement de la sécurité d'accès par double authentification. FrenchBreaches recommande de changer son mot de passe en cas de doute, de ne pas le réutiliser ailleurs et de se méfier des e-mails et SMS suspects.
+Selon le ministère, les comptes activés ne sont pas compromis. Les codes des autres ont été réinitialisés, les comptes non distribués bloqués et la double authentification renforcée.
 
-Le ministère n'a confirmé ni les volumes revendiqués par DumpSec ni la présence de bulletins scolaires dans les données exfiltrées : les investigations se poursuivent pour circonscrire le périmètre exact de la fuite.
+Le ministère n'a confirmé ni les volumes revendiqués par DumpSec ni la présence de bulletins scolaires : les investigations se poursuivent pour préciser le périmètre.
 
 ## Sources
 
