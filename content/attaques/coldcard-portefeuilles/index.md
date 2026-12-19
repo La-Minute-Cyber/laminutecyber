@@ -10,7 +10,7 @@ authors:
     - "gabin"
 ---
 
-Le 30 juillet 2026, le fabricant canadien Coinkite révèle une faille dans ses portefeuilles matériels COLDCARD : un bug de firmware vieux de cinq ans a affaibli la génération des graines (seeds) qui dérivent les clés privées. Les appareils n'ont pas été piratés à distance : des attaquants ont régénéré hors ligne les clés des graines faibles et vidé les portefeuilles. Le 5 août, les estimations font état de plus de 100 M$ en bitcoins volés sur plus de 5 000 portefeuilles.
+Le 30 juillet 2026, le fabricant canadien Coinkite révèle une faille dans ses portefeuilles matériels COLDCARD : un bug de firmware vieux de cinq ans a affaibli la génération des graines (seeds) qui dérivent les clés privées. Les appareils n'ont pas été piratés à distance : des attaquants ont régénéré hors ligne les clés des graines faibles et vidé les portefeuilles. Le 5 août, les estimations font état de plus de 100 M$ en bitcoins volés sur près de 5 000 portefeuilles selon Radio-Canada (plus de 5 200 adresses selon TRM Labs).
 
 ![Chronologie de l'incident COLDCARD, de mars 2021 au 5 août 2026](chronologie.png)
 
