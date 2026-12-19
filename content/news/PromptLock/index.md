@@ -1,82 +1,33 @@
 ---
-title: "🚨 PromptLock : le premier ransomware boosté à l’IA"
+title: "PromptLock, le « premier ransomware à IA », était un prototype universitaire"
+coverTitle: "PromptLock"
 date: 2025-09-01
 showHero: False
-tags: ["Ransomware", "IA", "ESET", "Cybersécurité", "Malware"]
-summary: "ESET a découvert PromptLock, un ransomware inédit qui utilise une IA locale pour générer son propre code malveillant. Un tournant : l’IA ne sert plus seulement de support, elle devient le moteur même de l’attaque."
+tags: ["Ransomware", "IA", "ESET", "Malware"]
+summary: "ESET a signalé un ransomware qui génère son code avec un modèle de langage. Il s'agissait en fait d'une preuve de concept de chercheurs de NYU, mais le principe a de quoi intéresser les défenseurs."
 authors:
     - "lucas"
 ---
 
-> ESET a mis la main sur **PromptLock**, le premier ransomware documenté intégrant une **IA générative locale** pour créer du code malveillant.  
-> Plus qu’un simple malware, il inaugure une nouvelle ère où l’IA est au cœur même des cyberattaques.
+Le 26 août, les chercheurs d'ESET ont présenté PromptLock comme « le premier ransomware connu propulsé par l'IA ». Dans la foulée, The Register a révélé que le programme avait été envoyé sur VirusTotal par une équipe de la NYU Tandon School of Engineering, qui l'avait conçu comme une preuve de concept dans le cadre d'une étude baptisée « Ransomware 3.0 », non fonctionnelle en dehors de son laboratoire.
 
----
+## Comment il fonctionne
 
-## 🤖 Une IA embarquée comme moteur
+PromptLock est écrit en Go. Il ne contient pas de modèle d'IA : il se connecte, via l'API d'Ollama, à un serveur qui fait tourner gpt-oss-20b, le modèle ouvert d'OpenAI. Des prompts écrits en dur demandent au modèle de produire des scripts Lua, qui sont ensuite exécutés sur la machine pour :
 
-- Développé en **Golang**, PromptLock embarque le modèle **gpt-oss:20b** tournant via *Ollama*.  
-- Contrairement aux malwares classiques, il ne dépend pas d’un service cloud → **pas de trace côté fournisseur d’IA**.  
-- À partir de *prompts* codés en dur, l’IA génère en temps réel des **scripts Lua polymorphes** adaptés à l’environnement de la victime.  
+- parcourir le système de fichiers et repérer les fichiers intéressants ;
+- exfiltrer une partie des données ;
+- chiffrer les fichiers avec l'algorithme SPECK (128 bits).
 
-👉 Chaque exécution produit un code unique, rendant les **indicateurs de compromission (IoC) quasi impossibles à fixer**.
+Les scripts Lua fonctionnent sous Windows, Linux et macOS. Le prototype prévoit aussi de rédiger une note de rançon adaptée selon qu'il tombe sur un poste personnel, un serveur ou un automate industriel. La destruction de données n'était pas implémentée.
 
----
+## Pourquoi c'est intéressant malgré tout
 
-## 🔎 Comment il s’adapte à sa cible
+Le code malveillant est généré à chaque exécution : deux machines infectées ne verront pas exactement les mêmes scripts. Les indicateurs de compromission classiques (empreintes de fichiers, signatures) deviennent moins utiles, ce qui pousse vers la détection comportementale : un processus qui lit massivement des fichiers puis les réécrit reste suspect, quel que soit le code qui le fait.
 
-PromptLock ne suit pas un plan figé : il **observe son environnement** avant d’agir.
+Le revers pour l'attaquant : il faut un accès à un modèle, donc un serveur joignable depuis la machine infectée. Ce trafic vers une API Ollama est lui-même un signal détectable.
 
-- 📂 Scan des fichiers pour détecter le type de données.  
-- 🖥️ Distinction entre poste utilisateur, serveur critique ou système industriel.  
-- 🛠️ Génération de scripts personnalisés :  
-  - Exfiltration de bases de données.  
-  - Chiffrement de documents bureautiques.  
-  - Ciblage de systèmes industriels.  
+## Sources
 
----
-
-## 💣 Capacités observées (et à venir)
-
-D’après l’analyse d’ESET :  
-
-- 🔐 **Chiffrement** via l’algorithme SPECK 128 bits.  
-- 📤 **Exfiltration** des fichiers sensibles pour double extorsion.  
-- 💥 **Suppression/destruction** de données (fonctionnalité en préparation).  
-- 📝 **Notes de rançon personnalisées**, rédigées par IA, adaptées à la victime et au contexte.  
-
----
-
-## 🧪 Encore un PoC… mais un signal fort
-
-- Les artefacts PromptLock ont été **découverts sur VirusTotal le 25 août 2025 (USA)**.  
-- Pas encore de propagation massive confirmée → considéré comme une **preuve de concept**.  
-- Mais c’est un avertissement : **les cybercriminels savent désormais intégrer l’IA dans leurs ransomwares**.
-
----
-
-## 🌍 Pourquoi c’est un tournant
-
-Jusqu’ici, l’IA servait aux attaquants pour :  
-- améliorer le phishing,  
-- générer du code ponctuel,  
-- automatiser l’ingénierie sociale.  
-
-Avec PromptLock :  
-- L’IA **devient le moteur** du malware, capable de générer des charges adaptatives et polymorphes.  
-- Les conséquences côté défense :  
-  - ❌ Signatures statiques : obsolètes.  
-  - ⚠️ IoC classiques : de moins en moins fiables.  
-  - ✅ Besoin de **détection comportementale avancée** (EDR, sandbox, corrélations réseau/hôte).  
-- Une course **IA vs IA** s’annonce entre attaquants et défenseurs.  
-
----
-
-## 🚨 Conclusion
-
-PromptLock marque un **tournant majeur** :  
-
-👉 Un ransomware qui **se génère lui-même via une IA locale**, qui **s’adapte à son environnement** et qui peut **chiffrer, voler ou détruire des données**.  
-
-L’IA n’est plus un outil secondaire pour les cybercriminels.  
-Elle devient un **composant central des malwares de demain**.
+- [Analyse d'ESET](https://www.welivesecurity.com/en/ransomware/first-known-ai-powered-ransomware-uncovered-eset-research/)
+- [The Register sur l'origine universitaire du prototype](https://www.theregister.com/2025/08/26/first_aipowered_ransomware_spotted_by/)

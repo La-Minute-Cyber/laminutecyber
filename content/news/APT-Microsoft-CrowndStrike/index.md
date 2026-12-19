@@ -1,73 +1,30 @@
 ---
-title: "🔍 Microsoft & CrowdStrike : Un glossaire commun pour clarifier l’attribution des cybermenaces"
+title: "Microsoft et CrowdStrike publient une table de correspondance des noms de groupes APT"
+coverTitle: "Noms de groupes APT"
+coverKicker: "Microsoft × CrowdStrike"
 date: 2025-06-03
-draft: false
-tags: ["threat intelligence", "APT", "Microsoft", "CrowdStrike", Cybersécurité]
-summary: Microsoft et CrowdStrike lancent un glossaire commun pour unifier les noms des groupes APT et faciliter l’analyse des cybermenaces.
+tags: ["Threat intelligence", "APT", "Microsoft", "CrowdStrike"]
+summary: "Un même groupe d'attaquants peut porter dix noms selon l'éditeur qui le suit. Microsoft et CrowdStrike ont commencé à relier leurs nomenclatures, avec plus de 80 groupes déjà mis en correspondance."
 authors:
     - "lucas"
 ---
 
-## 🧭 Microsoft & CrowdStrike unissent leurs forces pour clarifier l’attribution des cybermenaces
+Microsoft et CrowdStrike ont annoncé le 2 juin un travail commun pour faire correspondre les noms qu'ils donnent aux groupes d'attaquants. Plus de 80 groupes ont déjà été rapprochés, et le résultat est publié sous la forme d'une table de correspondance.
 
-🔍 *« Cozy Bear », « APT29 », « Midnight Blizzard »… Et s’il s’agissait en fait du **même groupe** ?*
+## Le problème
 
-L’attribution des cyberattaques est un pilier central de la **cyberdéfense moderne**. Mais depuis des années, la multiplicité des noms donnés aux groupes de hackers – selon les éditeurs, les analystes ou les régions – sème la confusion, ralentit les analyses et nuit à la réactivité.
+Chaque éditeur de threat intelligence a sa propre nomenclature. Le groupe lié au renseignement extérieur russe s'appelle APT29 chez Mandiant, Cozy Bear chez CrowdStrike, Midnight Blizzard chez Microsoft, et porte encore d'autres noms ailleurs. Même chose pour APT28, alias Fancy Bear, Forest Blizzard ou Sofacy.
 
-➡️ **Microsoft** et **CrowdStrike** ont donc décidé de frapper un grand coup en lançant **un glossaire commun des groupes de menaces** (Threat Actor Glossary), pour **aligner leurs taxonomies** et faciliter la vie des analystes, RSSI et équipes SOC.
+Pour une équipe de défense qui lit plusieurs rapports, ça complique tout : il faut d'abord comprendre que deux rapports parlent du même acteur avant de pouvoir croiser leurs indicateurs. Et parfois, deux éditeurs regroupent les activités différemment, si bien qu'un nom chez l'un recouvre deux groupes chez l'autre.
 
----
+## Ce qui change
 
-### 🎯 Objectif : Réduire la cacophonie, accélérer les décisions
+Les deux entreprises gardent leurs noms. Elles ne créent pas de standard commun, mais une table qui dit « notre groupe X correspond à votre groupe Y ». Les rapprochements sont faits par leurs analystes, à partir de leurs données respectives. Google (Mandiant) et Palo Alto Networks (Unit 42) ont indiqué qu'ils contribueraient aussi.
 
-Jusqu’ici, un même groupe pouvait être suivi sous 6, voire 10 noms différents selon les éditeurs. Par exemple :
+Pour un SOC, c'est surtout un gain de temps lors de la lecture des rapports et de la corrélation des sources. La table reste limitée aux groupes que les deux éditeurs suivent en commun. Pour une vision plus large, la page « Groups » de MITRE ATT&CK recense déjà les alias connus de nombreux groupes.
 
-- **APT29** est aussi connu comme : *Cozy Bear*, *Midnight Blizzard*, *BlueBravo*, *Cloaked Ursa*, etc.
-- **APT28** est aussi appelé : *Fancy Bear*, *Forest Blizzard*, *Sofacy*, *Fighting Ursa*, etc.
+## Sources
 
-❌ Résultat : perte de temps, analyses dédoublées, erreurs de priorisation.
-
-✅ Ce nouveau **glossaire croisé**, fruit d’un **travail analytique conjoint**, permet de **"déconflicter"** les noms de plus de **80 groupes connus**, en reliant entre eux les alias utilisés par chaque entreprise.
-
----
-
-### 🧠 Pourquoi ce partenariat est important
-
-🔐 **Comprendre l’attaquant**, c’est mieux se défendre. Mieux nommer, c’est :
-
-- Permettre une **analyse plus rapide et plus précise** des menaces.
-- Éviter les confusions dans les rapports d’incidents.
-- Améliorer la **coordination entre les acteurs de la cybersécurité**.
-- Faciliter la communication entre **équipes internes, partenaires et prestataires**.
-
-> 🗣️ "Ce glossaire agit comme une Pierre de Rosette du cyber. Il traduit les noms entre les éditeurs pour clarifier qui est réellement derrière une attaque."  
-> – Adam Meyers, CrowdStrike
-
----
-
-### 🧱 Comment ça fonctionne ?
-
-- 🧩 **Alignement des taxonomies** : chaque entreprise conserve sa propre nomenclature, mais établit un **pont clair entre les alias**.
-- 🤝 **Collaboration analyste-analyste**, avec vérification croisée des données télémétriques et historiques.
-- 🔄 **Mise à jour continue**, pilotée par Microsoft et CrowdStrike, avec ouverture à d’autres acteurs (ex. : Google/Mandiant, Palo Alto Networks…).
-- ⚙️ **Pas de standard unique imposé**, mais une **cartographie ouverte et partagée** des groupes.
-
----
-
-### 🚀 Et après ?
-
-Ce n’est qu’un début : le glossaire sera **élargi**, **mis à jour** régulièrement, et pourrait devenir un **standard de facto** si d’autres leaders rejoignent l’initiative.
-
-👁️ Pour les SOC, les CERT, les RSSI, cela signifie :
-
-→ Moins de flou  
-→ Plus de réactivité  
-→ Moins de débats sur les noms, plus d’action sur les faits
-
----
-
-### 🔗 Sources à consulter :
-
-- [CrowdStrike – Executive Viewpoint (Adam Meyers)](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-microsoft-unite-to-deconflict-cyber-threat-attribution/)
-- [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2025/06/02/announcing-a-new-strategic-collaboration-to-bring-clarity-to-threat-actor-naming/)
-- [Cartographie MITRE ATT&CK](https://attack.mitre.org/groups/)
+- [Annonce de Microsoft](https://www.microsoft.com/en-us/security/blog/2025/06/02/announcing-a-new-strategic-collaboration-to-bring-clarity-to-threat-actor-naming/)
+- [Annonce de CrowdStrike](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-microsoft-unite-to-deconflict-cyber-threat-attribution/)
+- [Groupes recensés par MITRE ATT&CK](https://attack.mitre.org/groups/)

@@ -1,109 +1,38 @@
 ---
-title: "🧪 Chimera-Sandbox-Extensions : Un package PyPI malveillant vole des données sensibles sur AWS, CI/CD et macOS"
+title: "chimera-sandbox-extensions : un paquet PyPI piégé pour voler les secrets des développeurs"
+coverTitle: "Paquet PyPI piégé"
+coverKicker: "chimera-sandbox-extensions"
 date: 2025-06-16
-tags: ["pypi", "malware", "ci/cd", "Cybersécurité"]
-summary: Le package PyPI \"chimera-sandbox-extensions\" visait les développeurs pour exfiltrer des données sensibles liées à AWS, CI/CD et macOS. Analyse d’une attaque en plusieurs étapes ciblant la chaîne logicielle.
+tags: ["PyPI", "Malware", "Supply chain", "CI/CD"]
+summary: "JFrog a repéré sur PyPI un faux module d'extension pour Chimera Sandbox. Installé 143 fois, il récupérait jetons AWS, variables de CI/CD et configurations d'entreprise."
 authors:
   - "lucas"
 ---
 
-![chimera-sandbox-extensions](pylib.png)
+Les chercheurs de JFrog ont signalé un paquet malveillant sur PyPI, `chimera-sandbox-extensions`. Il se présentait comme un module complémentaire de Chimera Sandbox, un outil open source publié par Grab pour expérimenter des solutions de machine learning. Le paquet a été téléchargé 143 fois avant d'être retiré.
 
-🧪 **Chimera-Sandbox-Extensions** : Un package PyPI malveillant vole des données sensibles sur AWS, CI/CD et macOS
+![Page PyPI du paquet](pylib.png)
+*La page du paquet sur PyPI, sans aucune description. Source : JFrog.*
 
----
+## Comment il fonctionnait
 
-## 📌 Faits essentiels
+À l'installation, le paquet calcule un nom de domaine à partir d'un algorithme (DGA), ce qui évite d'écrire en dur une adresse facile à bloquer. Il contacte ce domaine pour obtenir un jeton, puis s'en sert pour télécharger un second programme en Python, chargé de collecter :
 
-- **Nom du package** : [chimera-sandbox-extensions](https://jfrog.com/blog/chimera-sandbox-extensions-malware-threatens-pypi-users/)
-- **Téléchargements** : 143 avant retrait
-- **Objectif** : Vol de données cloud et de développement via une infection multi-étapes
-- **Cible** : Développeurs utilisant Chimera Sandbox (outil open source publié par Grab)
-- **Impact** : Fuite de tokens AWS, variables CI/CD, configs macOS Jamf, etc.
-- **Plateformes touchées** : macOS, environnements DevOps, pipelines CI/CD
+- les jetons et fichiers de configuration AWS ;
+- les variables d'environnement de CI/CD ;
+- les fichiers de configuration Zscaler et les reçus JAMF (l'outil de gestion des Mac en entreprise) ;
+- les informations Git locales, l'adresse IP publique et des informations sur le système.
 
----
+Les données partent vers le serveur de l'attaquant, qui décide ensuite si la machine vaut la peine d'aller plus loin. JFrog n'a pas pu récupérer la charge finale.
 
-## 🧭 Déroulé de l'attaque
+## Ce que ça dit des cibles
 
-Le package malveillant se faisait passer pour un module complémentaire légitime de *Chimera Sandbox*, un framework de développement d’outils ML. Une fois installé :
+La liste des fichiers recherchés montre que le paquet visait des postes de développeurs en entreprise : des Mac gérés par JAMF, derrière Zscaler, avec un accès à AWS et aux pipelines. Avec ce genre d'accès, l'attaquant peut s'introduire dans l'infrastructure cloud ou dans la chaîne de build d'une organisation.
 
-1. **Connexion initiale via DGA**  
-   Le module exécute un script générant dynamiquement un nom de domaine (DGA), puis s’y connecte pour récupérer un token d’authentification.
+## Ce qu'il faut faire
 
-2. **Téléchargement du payload secondaire**  
-   Le token authentifie une seconde requête HTTP vers le même domaine, retournant un *stealer* Python modulaire.
+Si le paquet a été installé quelque part, considérez les secrets présents sur la machine comme compromis et faites-les tourner (AWS, CI/CD, Git). Plus largement, pour installer un paquet au nom proche d'un outil connu, vérifiez qu'il est publié par le même mainteneur que le projet d'origine. En entreprise, un miroir PyPI interne avec une liste de paquets autorisés limite ce risque.
 
-3. **Collecte des données**  
-   Exfiltration de données sensibles :
-   - JAMF receipts (macOS MDM)
-   - Variables d’environnement CI/CD
-   - Jetons AWS, config Zscaler
-   - Infos Git locales, tokens d’accès
-   - IP publique, infos système et utilisateur
+## Sources
 
-4. **Exfiltration ciblée**  
-   Les données sont envoyées via POST. Le serveur cible ensuite les machines jugées exploitables. Le *payload* final reste inconnu.
-
----
-
-## 🧠 Analyse et portée
-
-Selon JFrog, la campagne est sophistiquée :
-
-- DGA pour contourner les défenses réseau
-- Architecture à plusieurs étapes
-- Ciblage professionnel DevOps
-
-> “Le ciblage sélectif et la sophistication de cette chaîne d’infection sont une alerte forte sur l’évolution des menaces dans la chaîne logicielle open source.”  
-> — *Jonathan Sar Shalom, JFrog*
-
----
-
-## 🔍 Cas similaires sur npm : multi-stages, obfuscation et RATs
-
-Autres packages malveillants repérés :
-
-- `eslint-config-airbnb-compat` (676 téléchargements)
-- `ts-runtime-compat-check` (1,588)
-- `solders`, `@mediawave/lib`
-
-Techniques observées :
-- Scripts post-install dissimulés
-- Obfuscation (Base64, Unicode japonais)
-- DLL injectées dans des PNG (stéganographie)
-- Contournement antivirus + élévation via `FodHelper.exe`
-- Déploiement du RAT *Pulsar* (variante de *Quasar RAT*)
-
----
-
-## ⚠️ Autres tendances associées
-
-### 🪤 Slopsquatting & IA hallucinations
-
-Les outils IA de dev (Claude CLI, Cursor, etc.) hallucinent des packages fictifs, que les attaquants préenregistrent pour les exploiter :
-
-Exemple : `starlette-reverse-proxy` — halluciné par un LLM — aurait pu être piégé dans PyPI.
-
----
-
-## 🛡️ Recommandations de sécurité
-
-### Pour les développeurs
-
-- Vérifier la réputation des dépendances (PyPI/npm, GitHub)
-- Désactiver les scripts `post-install`
-- Surveiller les connexions sortantes après une installation
-
-### Pour les entreprises
-
-- Filtrage DNS/DGA
-- EDR pour comportements post-installation anormaux
-- Politique de allowlist + détection transitive
-
----
-
-## 📚 Sources techniques
-
-- 🔗 [Le rapport de JFrog](https://jfrog.com/blog/chimera-sandbox-extensions-malware-threatens-pypi-users/)
-- 🔗 [Analyse Unicode de Veracode](https://www.veracode.com/blog/down-the-rabbit-hole-of-unicode-obfuscation/)
+- [Analyse de JFrog](https://jfrog.com/blog/chimera-sandbox-extensions-malware-threatens-pypi-users/)
