@@ -2,7 +2,7 @@
 title: "Pologne : une cyberattaque destructive frappe le réseau électrique en plein hiver"
 coverTitle: "Réseau électrique attaqué"
 coverKicker: "Pologne · 29 décembre 2025"
-date: 2026-01-13
+date: 2026-12-14
 showHero: False
 tags: ["Pologne", "Réseau électrique", "Wiper", "FSB", "Infrastructure critique"]
 summary: "Le 29 décembre 2025, une cyberattaque coordonnée et destructive vise plus de 30 parcs renouvelables polonais et une centrale de cogénération, sans couper la production. Révélée mi-janvier, elle est attribuée en juillet 2026 par Londres et l'UE au Centre 16 du FSB."
