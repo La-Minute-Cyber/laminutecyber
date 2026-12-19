@@ -1,0 +1,26 @@
+{{- $pages := .pages -}}
+{{- $home := .home -}}
+{{- $sectionLabels := dict "news" "News" "vulnerabilités" "Vulnérabilités" "attaques" "Attaques" "histoires" "Histoires" "dossiers" "Dossiers" -}}
+<aside class="editorial-news-rail" aria-labelledby="editorial-news-rail-title">
+  <div class="editorial-news-rail__header">
+    <h3 id="editorial-news-rail-title">Dernières news</h3>
+    <span>Le fil court</span>
+  </div>
+  {{ range $pages }}
+    {{ $sectionLabel := index $sectionLabels .Section | default .Section }}
+    <a class="editorial-news-item" href="{{ .RelPermalink }}">
+      <div class="editorial-card__labels">
+        <span class="editorial-card__category">{{ $sectionLabel }}</span>
+      </div>
+      <h4 class="editorial-news-item__title">{{ .Title | emojify }}</h4>
+      <p class="editorial-news-item__meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "functions/date.html" .Date }}</time>
+        <span aria-hidden="true">·</span>
+        <span>{{ .ReadingTime }} min de lecture</span>
+      </p>
+    </a>
+  {{ else }}
+    <p class="editorial-news-rail__empty">Les prochaines actualités apparaîtront ici.</p>
+  {{ end }}
+  <a class="editorial-news-rail__all" href="{{ $home.RelPermalink }}#latest-publications">Toute l’actualité →</a>
+</aside>

@@ -3,6 +3,8 @@ title: "alwaysdata : un attaquant 30 heures dans l'infrastructure de l'hébergeu
 coverTitle: "Intrusion chez alwaysdata"
 coverKicker: "Hébergeur · 15 décembre 2026"
 date: 2026-12-18
+featured: true
+featuredOrder: 1
 showHero: False
 tags: ["alwaysdata", "Hébergement", "Fuite de données", "France", "RGPD"]
 summary: "L'hébergeur français alwaysdata a confirmé le 18 décembre qu'un attaquant a eu accès à toute son infrastructure pendant environ 30 heures, les 15 et 16 décembre. Il a extrait les secrets trouvés sur les serveurs : mots de passe, clés SSH, jetons d'API. Tous les clients doivent les changer."

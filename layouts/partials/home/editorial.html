@@ -1,22 +1,33 @@
 {{ $articles := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
 {{ $articles = $articles.ByDate.Reverse }}
+{{ $dossierArticles := where $articles "Params.format" "eq" "dossier" }}
+{{ $featuredArticles := where $articles "Params.featured" "eq" true }}
+{{ $featuredArticles = sort $featuredArticles "Params.featuredOrder" "asc" }}
 
 <div class="editorial-home">
-  <h1 class="sr-only">{{ .Site.Title }} — L’actualité cybersécurité en articles courts et sourcés</h1>
+  <h1 class="sr-only">{{ .Site.Title }} — L’actualité cybersécurité en articles courts et dossiers sourcés</h1>
 
   {{ with .Content }}
     <div class="editorial-intro prose dark:prose-invert">{{ . }}</div>
   {{ end }}
 
   {{ if gt (len $articles) 0 }}
-    {{ $featuredArticles := where $articles "Params.featured" "eq" true }}
     {{ $mainArticle := index $articles 0 }}
     {{ if gt (len $featuredArticles) 0 }}
       {{ $mainArticle = index $featuredArticles 0 }}
+    {{ else if gt (len $dossierArticles) 0 }}
+      {{ $mainArticle = index $dossierArticles 0 }}
     {{ end }}
+
+    {{ $shortArticles := where $articles "Params.format" "ne" "dossier" }}
+    {{ $shortArticles = where $shortArticles "RelPermalink" "ne" $mainArticle.RelPermalink }}
+    {{ $newsArticles := first 4 $shortArticles }}
+
     {{ $remainingArticles := where $articles "RelPermalink" "ne" $mainArticle.RelPermalink }}
-    {{ $secondaryArticles := first 3 $remainingArticles }}
-    {{ $latestArticles := first 6 (after 3 $remainingArticles) }}
+    {{ range $newsArticles }}
+      {{ $remainingArticles = where $remainingArticles "RelPermalink" "ne" .RelPermalink }}
+    {{ end }}
+    {{ $latestArticles := first 6 $remainingArticles }}
 
     <section class="editorial-section editorial-section--hero" aria-labelledby="editorial-featured-title">
       <header class="editorial-section__header">
@@ -24,21 +35,21 @@
           <p class="editorial-section__eyebrow">La sélection de la rédaction</p>
           <h2 class="editorial-section__title" id="editorial-featured-title">À la une</h2>
         </div>
-        <p class="editorial-section__note">Les articles à ne pas manquer</p>
+        {{ with .Site.GetPage "/dossiers" }}
+          <a class="editorial-section__note editorial-section__link" href="{{ .RelPermalink }}">Tous les dossiers →</a>
+        {{ else }}
+          <p class="editorial-section__note">Les articles à ne pas manquer</p>
+        {{ end }}
       </header>
 
-      <div class="editorial-hero">
+      <div class="editorial-hero editorial-hero--b2">
         {{ partial "editorial/card.html" (dict "page" $mainArticle "variant" "main") }}
-        <div class="editorial-hero__secondary">
-          {{ range $secondaryArticles }}
-            {{ partial "editorial/card.html" (dict "page" . "variant" "secondary") }}
-          {{ end }}
-        </div>
+        {{ partial "editorial/news-rail.html" (dict "pages" $newsArticles "home" .) }}
       </div>
     </section>
 
     {{ if gt (len $latestArticles) 0 }}
-      <section class="editorial-section" aria-labelledby="editorial-latest-title">
+      <section class="editorial-section" id="latest-publications" aria-labelledby="editorial-latest-title">
         <header class="editorial-section__header">
           <div>
             <p class="editorial-section__eyebrow">Fraîchement publiés</p>

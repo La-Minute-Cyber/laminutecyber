@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../../../assets/img/logo/icon.png" type="image/png">
+  <title>Maquette B2 — Mise en avant des dossiers | La Minute Cyber</title>
+  <style>
+    :root {
+      --neutral: #ffffff;
+      --neutral-50: #f8fafc;
+      --neutral-100: #f1f5f9;
+      --neutral-200: #e2e8f0;
+      --neutral-300: #cbd5e1;
+      --neutral-400: #94a3b8;
+      --neutral-500: #64748b;
+      --neutral-600: #475569;
+      --neutral-700: #334155;
+      --neutral-800: #1e293b;
+      --neutral-900: #0f172a;
+      --primary-50: #eff6ff;
+      --primary-100: #dbeafe;
+      --primary-200: #bfdbfe;
+      --primary-400: #60a5fa;
+      --primary-500: #3b82f6;
+      --primary-600: #2563eb;
+      --primary-700: #1d4ed8;
+      --primary-900: #1e3a8a;
+      --secondary-100: #cffafe;
+      --secondary-300: #67e8f9;
+      --secondary-500: #06b6d4;
+      --secondary-700: #0e7490;
+      --secondary-800: #155e75;
+      --shadow: 0 18px 45px rgba(15, 23, 42, .12);
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--neutral-200);
+      color: var(--neutral-800);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input { font: inherit; }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    .mockup-toolbar {
+      padding: 34px 28px 30px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 85% 10%, rgba(6, 182, 212, .22), transparent 32%),
+        linear-gradient(125deg, var(--neutral-900), #172554);
+    }
+    .mockup-toolbar__inner, .mockup-gallery, .mockup-footer {
+      width: min(1540px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+    .mockup-kicker, .site-eyebrow {
+      margin: 0 0 8px;
+      color: var(--secondary-300);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .mockup-toolbar h1 { margin: 0; font-size: clamp(28px, 4vw, 44px); letter-spacing: -.04em; }
+    .mockup-toolbar p { max-width: 760px; margin: 12px 0 0; color: var(--neutral-300); line-height: 1.6; }
+    .mockup-nav { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .mockup-nav a {
+      padding: 9px 13px;
+      border: 1px solid rgba(148, 163, 184, .35);
+      border-radius: 999px;
+      color: var(--neutral-100);
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .mockup-nav a:hover, .mockup-nav a:focus-visible { border-color: var(--secondary-300); color: var(--secondary-300); }
+    .mockup-gallery { padding-block: 34px 12px; }
+    .mockup-section { margin-bottom: 42px; scroll-margin-top: 20px; }
+    .shot-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 14px; }
+    .shot-heading h2 { margin: 0; color: var(--neutral-900); font-size: 23px; letter-spacing: -.025em; }
+    .shot-heading p { max-width: 720px; margin: 5px 0 0; color: var(--neutral-600); font-size: 14px; line-height: 1.5; }
+    .shot-number { color: var(--primary-700); font-size: 12px; font-weight: 800; letter-spacing: .12em; }
+    .shot-scroll { overflow-x: auto; padding: 4px 4px 20px; }
+    .mockup-footer { padding: 0 0 34px; color: var(--neutral-600); font-size: 13px; line-height: 1.6; }
+
+    .site-canvas { overflow: hidden; background: var(--neutral); box-shadow: var(--shadow); }
+    .desktop-canvas { width: 1280px; border: 1px solid var(--neutral-300); border-radius: 18px; }
+    .mobile-frame {
+      width: 414px;
+      margin-inline: auto;
+      padding: 12px;
+      border-radius: 38px;
+      background: var(--neutral-700);
+      box-shadow: var(--shadow);
+    }
+    .mobile-canvas { width: 390px; min-height: 844px; border-radius: 27px; }
+    .site-header {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 15px 44px;
+      border-bottom: 1px solid var(--neutral-200);
+      background: rgba(255, 255, 255, .97);
+    }
+    .site-logo { width: 238px; height: auto; }
+    .site-nav { display: flex; align-items: center; gap: 25px; }
+    .site-nav a { color: var(--neutral-600); font-size: 13px; font-weight: 650; text-decoration: none; }
+    .site-nav a:hover { color: var(--primary-600); }
+    .site-nav .nav-active { color: var(--primary-700); }
+    .site-main { padding: 32px 44px 44px; }
+    .site-section + .site-section { margin-top: 38px; }
+    .site-section-header { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 17px; padding-bottom: 12px; border-bottom: 1px solid var(--neutral-200); }
+    .site-section-header h2 { margin: 0; color: var(--neutral-900); font-size: 27px; letter-spacing: -.03em; }
+    .site-section-header .site-eyebrow { color: var(--primary-600); }
+    .site-section-link { flex: none; color: var(--primary-700); font-size: 13px; font-weight: 750; text-decoration: none; }
+    .site-section-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .hero-b2 { display: grid; grid-template-columns: minmax(0, 1.72fr) minmax(300px, .88fr); gap: 22px; align-items: stretch; }
+    .hero-dossier { overflow: hidden; border: 1px solid var(--neutral-200); border-radius: 17px; background: #fff; box-shadow: 0 8px 24px rgba(15, 23, 42, .07); }
+    .hero-media { position: relative; overflow: hidden; aspect-ratio: 1200 / 630; background: #0e0e0f; border-bottom: 1px solid var(--neutral-200); }
+    .hero-media img { width: 100%; height: 100%; object-fit: contain; }
+    .media-badge { position: absolute; top: 15px; left: 15px; box-shadow: 0 4px 14px rgba(15, 23, 42, .18); }
+    .hero-body { padding: 23px 25px 21px; }
+    .labels { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 12px; }
+    .badge { display: inline-flex; align-items: center; width: fit-content; padding: 5px 9px; border-radius: 999px; font-size: 10px; font-weight: 800; letter-spacing: .055em; line-height: 1.2; text-transform: uppercase; white-space: nowrap; }
+    .badge-category { color: var(--primary-700); background: var(--primary-50); }
+    .badge-featured { color: var(--primary-700); background: var(--primary-100); }
+    .badge-dossier { color: var(--secondary-800); background: var(--secondary-100); }
+    .badge-news { color: var(--neutral-600); background: var(--neutral-100); }
+    .hero-title { margin: 0; color: var(--neutral-900); font-size: 31px; line-height: 1.16; letter-spacing: -.035em; }
+    .hero-summary { margin: 13px 0 0; color: var(--neutral-600); font-size: 15px; line-height: 1.62; }
+    .hero-meta { display: flex; align-items: center; gap: 8px; margin-top: 19px; color: var(--neutral-500); font-size: 12px; }
+    .hero-cta { margin-left: auto; color: var(--primary-700); font-weight: 800; text-decoration: none; }
+    .hero-cta:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .news-rail { display: flex; flex-direction: column; padding: 20px 21px 16px; border: 1px solid var(--neutral-200); border-radius: 17px; background: var(--neutral-50); }
+    .news-rail__header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 2px solid var(--neutral-900); }
+    .news-rail__header h3 { margin: 0; color: var(--neutral-900); font-size: 19px; letter-spacing: -.02em; }
+    .news-rail__header span { color: var(--neutral-500); font-size: 11px; }
+    .news-item { display: block; padding: 16px 0 15px; border-bottom: 1px solid var(--neutral-200); text-decoration: none; }
+    .news-item:hover h4 { color: var(--primary-700); }
+    .news-item .labels { margin-bottom: 7px; }
+    .news-item h4 { margin: 0; color: var(--neutral-800); font-size: 15px; line-height: 1.38; letter-spacing: -.015em; transition: color .15s ease; }
+    .news-item p { margin: 8px 0 0; color: var(--neutral-500); font-size: 11px; }
+    .news-all { margin-top: auto; padding-top: 16px; color: var(--primary-700); font-size: 12px; font-weight: 800; text-decoration: none; }
+
+    .latest-grid, .list-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .content-card { min-width: 0; overflow: hidden; border: 1px solid var(--neutral-200); border-radius: 14px; background: #fff; }
+    .content-card:hover { border-color: var(--primary-400); box-shadow: 0 10px 25px rgba(15, 23, 42, .08); }
+    .card-media { overflow: hidden; aspect-ratio: 1200 / 630; background: #0e0e0f; border-bottom: 1px solid var(--neutral-200); }
+    .card-media img { width: 100%; height: 100%; object-fit: contain; }
+    .card-body { padding: 16px 17px 15px; }
+    .card-body .labels { margin-bottom: 9px; }
+    .card-title { margin: 0; color: var(--neutral-800); font-size: 16px; line-height: 1.38; letter-spacing: -.018em; }
+    .card-summary { margin: 9px 0 0; color: var(--neutral-500); font-size: 12px; line-height: 1.55; }
+    .card-meta { display: flex; align-items: center; gap: 7px; margin-top: 13px; color: var(--neutral-500); font-size: 11px; }
+    .card-arrow { margin-left: auto; color: var(--primary-600); font-size: 15px; }
+    .rubric-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .rubric-link { display: flex; align-items: center; justify-content: space-between; padding: 15px 17px; border: 1px solid var(--neutral-200); border-radius: 12px; color: var(--neutral-700); background: var(--neutral-50); font-size: 13px; font-weight: 750; text-decoration: none; }
+    .rubric-link span { color: var(--primary-600); }
+
+    .list-intro { max-width: 800px; padding: 6px 0 4px; }
+    .list-intro h1 { margin: 0; color: var(--neutral-900); font-size: 38px; letter-spacing: -.04em; }
+    .list-intro p { margin: 10px 0 0; color: var(--neutral-600); font-size: 14px; line-height: 1.6; }
+    .filter-bar { display: flex; gap: 8px; margin: 23px 0 20px; }
+    .filter-button { padding: 9px 15px; border: 1px solid var(--neutral-300); border-radius: 999px; color: var(--neutral-600); background: #fff; font-size: 12px; font-weight: 750; cursor: pointer; }
+    .filter-button:hover { border-color: var(--primary-400); color: var(--primary-700); }
+    .filter-button[aria-pressed="true"] { border-color: var(--primary-600); color: #fff; background: var(--primary-600); }
+    .filter-count { margin-left: 5px; opacity: .75; font-size: 10px; }
+    .list-feature { display: grid; grid-template-columns: 1.06fr 1fr; overflow: hidden; margin-bottom: 28px; border: 1px solid var(--secondary-500); border-radius: 16px; background: linear-gradient(125deg, #fff, #ecfeff); box-shadow: 0 10px 26px rgba(8, 145, 178, .09); }
+    .list-feature .feature-media { min-height: 310px; overflow: hidden; background: #0e0e0f; border-right: 1px solid var(--neutral-200); }
+    .list-feature .feature-media img { width: 100%; height: 100%; object-fit: contain; }
+    .feature-body { display: flex; flex-direction: column; justify-content: center; padding: 27px 29px; }
+    .feature-body h2 { margin: 0; color: var(--neutral-900); font-size: 27px; line-height: 1.2; letter-spacing: -.03em; }
+    .feature-body p { margin: 12px 0 0; color: var(--neutral-600); font-size: 14px; line-height: 1.6; }
+    .feature-body .hero-meta { margin-top: 20px; }
+    .year-title { margin: 0 0 14px; color: var(--neutral-700); font-size: 22px; letter-spacing: -.02em; }
+    .year-group + .year-group { margin-top: 30px; }
+    .list-grid .content-card[data-format="dossier"] { grid-column: span 2; display: grid; grid-template-columns: .92fr 1.08fr; border-color: var(--secondary-300); }
+    .list-grid .content-card[data-format="dossier"] .card-media { height: 100%; min-height: 245px; aspect-ratio: auto; border-right: 1px solid var(--neutral-200); border-bottom: 0; }
+    .list-grid .content-card[data-format="dossier"] .card-body { display: flex; flex-direction: column; justify-content: center; padding: 21px; }
+    .list-grid .content-card[data-format="dossier"] .card-title { font-size: 20px; line-height: 1.28; }
+    .list-grid .content-card[data-format="dossier"] .card-meta { margin-top: auto; padding-top: 16px; }
+    .list-note { margin: 22px 0 0; padding: 13px 15px; border-left: 3px solid var(--secondary-500); color: var(--neutral-500); background: var(--neutral-50); font-size: 12px; line-height: 1.55; }
+
+    .mobile-canvas .site-header { min-height: 66px; padding: 12px 17px; }
+    .mobile-canvas .site-logo { width: 176px; }
+    .mobile-canvas .site-nav { display: none; }
+    .mobile-menu { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--neutral-200); border-radius: 9px; color: var(--neutral-700); font-size: 19px; }
+    .mobile-canvas .site-main { padding: 23px 16px 30px; }
+    .mobile-canvas .site-section + .site-section { margin-top: 30px; }
+    .mobile-canvas .site-section-header { align-items: start; margin-bottom: 14px; }
+    .mobile-canvas .site-section-header h2 { font-size: 23px; }
+    .mobile-canvas .site-section-link { padding-top: 5px; font-size: 11px; }
+    .mobile-canvas .hero-b2 { display: block; }
+    .mobile-canvas .hero-title { font-size: 25px; }
+    .mobile-canvas .hero-body { padding: 18px; }
+    .mobile-canvas .hero-summary { font-size: 14px; }
+    .mobile-canvas .hero-meta { flex-wrap: wrap; }
+    .mobile-canvas .hero-cta { width: 100%; margin: 5px 0 0; }
+    .mobile-canvas .news-rail { margin-top: 17px; }
+    .mobile-canvas .latest-grid, .mobile-canvas .list-grid { grid-template-columns: 1fr; }
+    .mobile-canvas .rubric-row { grid-template-columns: repeat(2, 1fr); }
+    .mobile-canvas .list-intro h1 { font-size: 32px; }
+    .mobile-canvas .list-intro p { font-size: 13px; }
+    .mobile-canvas .filter-bar { overflow-x: auto; flex-wrap: nowrap; margin-inline: -16px; padding-inline: 16px; scrollbar-width: none; }
+    .mobile-canvas .filter-button { flex: none; }
+    .mobile-canvas .list-feature { display: block; }
+    .mobile-canvas .list-feature .feature-media { min-height: 0; aspect-ratio: 1200 / 630; border-right: 0; border-bottom: 1px solid var(--neutral-200); }
+    .mobile-canvas .feature-body { padding: 20px; }
+    .mobile-canvas .feature-body h2 { font-size: 23px; }
+    .mobile-canvas .list-grid .content-card[data-format="dossier"] { grid-column: auto; display: block; }
+    .mobile-canvas .list-grid .content-card[data-format="dossier"] .card-media { height: auto; min-height: 0; aspect-ratio: 1200 / 630; border-right: 0; border-bottom: 1px solid var(--neutral-200); }
+    .mobile-canvas .list-grid .content-card[data-format="dossier"] .card-body { display: block; padding: 17px; }
+    .mobile-canvas .list-grid .content-card[data-format="dossier"] .card-title { font-size: 18px; }
+
+    body.is-shot { background: #fff; }
+    .is-single-view .mockup-toolbar, .is-single-view .shot-heading, .is-single-view .mockup-footer { display: none; }
+    .is-single-view .mockup-gallery { width: 100%; margin: 0; padding: 0; }
+    .is-single-view .mockup-section { margin: 0; }
+    .is-single-view .shot-scroll { overflow: visible; padding: 0; }
+    .is-shot .site-canvas { border: 0; border-radius: 0; box-shadow: none; }
+    .is-shot .mobile-frame { width: 390px; margin: 0; padding: 0; border-radius: 0; background: #fff; box-shadow: none; }
+    .is-shot .mobile-canvas { border-radius: 0; box-shadow: none; }
+
+    @media (max-width: 700px) {
+      .mockup-toolbar__inner, .mockup-gallery, .mockup-footer { width: min(100% - 28px, 1540px); }
+      .mockup-toolbar { padding-inline: 14px; }
+      .shot-heading { align-items: start; flex-direction: column; gap: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="mockup-toolbar">
+    <div class="mockup-toolbar__inner">
+      <p class="mockup-kicker">Proposition B2 · Document de travail hors production</p>
+      <h1>Mettre les dossiers en avant sans masquer l’actualité</h1>
+      <p>Un grand dossier éditorial à gauche, le fil des dernières news à droite. Les listes gagnent des filtres, une carte « À la une » et des cartes longues plus lisibles.</p>
+      <nav class="mockup-nav" aria-label="Vues de la maquette">
+        <a href="#landing-desktop">01 · Landing desktop</a>
+        <a href="#landing-mobile">02 · Landing mobile</a>
+        <a href="#list-desktop">03 · Liste desktop</a>
+        <a href="#list-mobile">04 · Liste mobile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mockup-gallery">
+    <section class="mockup-section" id="landing-desktop" data-view="landing-desktop">
+      <div class="shot-heading">
+        <div><span class="shot-number">01 / 04</span><h2>Landing desktop — B2</h2><p>Le dossier occupe l’espace principal ; les news courtes restent visibles immédiatement à droite.</p></div>
+      </div>
+      <div class="shot-scroll">
+        <div class="site-canvas desktop-canvas">
+          <header class="site-header">
+            <img class="site-logo" src="../../../assets/img/logo/light_mode.png" alt="La Minute Cyber">
+            <nav class="site-nav" aria-label="Navigation de démonstration"><a href="#">News</a><a href="#">Vulnérabilités</a><a class="nav-active" href="#">Attaques</a><a href="#">Histoires</a><a href="#">Dossiers</a></nav>
+          </header>
+          <div class="site-main">
+            <section class="site-section">
+              <div class="site-section-header"><div><p class="site-eyebrow">La sélection de la rédaction</p><h2>À la une</h2></div><a class="site-section-link" href="#">Tous les dossiers →</a></div>
+              <div class="hero-b2">
+                <article class="hero-dossier">
+                  <div class="hero-media"><img src="../../../content/attaques/alwaysdata-intrusion/featured.png" alt="Couverture alwaysdata"><span class="badge badge-dossier media-badge">Dossier · 15 min</span></div>
+                  <div class="hero-body">
+                    <div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-featured">À la une</span></div>
+                    <h3 class="hero-title">alwaysdata : 30 heures dans l’infrastructure, les secrets des clients extraits</h3>
+                    <p class="hero-summary">Chronologie complète de l’intrusion, mécanisme d’extraction des secrets et conséquences pour les clients de l’hébergeur.</p>
+                    <div class="hero-meta"><time>18 décembre 2026</time><span>·</span><span>15 min de lecture</span><a class="hero-cta" href="#">Lire le dossier →</a></div>
+                  </div>
+                </article>
+                <aside class="news-rail" aria-label="Dernières news">
+                  <div class="news-rail__header"><h3>Dernières news</h3><span>Le fil court</span></div>
+                  <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">Attaques</span></div><h4>Ardian confirme un incident et coupe sa plateforme investisseurs</h4><p>17 déc. 2026 · 2 min de lecture</p></a>
+                  <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">Vulnérabilités</span></div><h4>NemesIIS : une faille IIS exploitée à grande échelle</h4><p>16 déc. 2026 · 3 min de lecture</p></a>
+                  <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">News</span></div><h4>Loi Résilience : le Parlement adopte la transposition de NIS 2</h4><p>15 déc. 2026 · 4 min de lecture</p></a>
+                  <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">Attaques</span></div><h4>Pologne : une cyberattaque destructive frappe le réseau électrique</h4><p>14 déc. 2026 · 2 min de lecture</p></a>
+                  <a class="news-all" href="#">Toute l’actualité →</a>
+                </aside>
+              </div>
+            </section>
+
+            <section class="site-section">
+              <div class="site-section-header"><div><p class="site-eyebrow">Fraîchement publiés</p><h2>Dernières publications</h2></div><a class="site-section-link" href="#">Voir le fil complet →</a></div>
+              <div class="latest-grid">
+                <article class="content-card"><div class="card-media"><img src="../../../content/vulnerabilités/cisco-asa-ftd-vpn-cve-2026-131524/featured.png" alt="Couverture Cisco"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Vulnérabilités</span></div><h3 class="card-title">Cisco ASA et FTD : une faille notée 10 sur 10 dans le VPN, déjà exploitée</h3><div class="card-meta"><span>16 déc.</span><span>·</span><span>3 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card"><div class="card-media"><img src="../../../content/attaques/pologne-reseau-electrique/featured.png" alt="Couverture réseau électrique polonais"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span></div><h3 class="card-title">Pologne : une cyberattaque destructive frappe le réseau électrique en plein hiver</h3><div class="card-meta"><span>14 déc.</span><span>·</span><span>2 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card"><div class="card-media"><img src="../../../content/attaques/hopitaux-chu/featured.png" alt="Couverture des hôpitaux"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 12 min</span></div><h3 class="card-title">Hôpitaux : retour au papier et données de près de 4 millions de patients publiées</h3><div class="card-meta"><span>4 déc.</span><span>·</span><span>12 min</span><span class="card-arrow">→</span></div></div></article>
+              </div>
+            </section>
+
+            <section class="site-section">
+              <div class="site-section-header"><div><p class="site-eyebrow">Parcourir le magazine</p><h2>Explorer par rubrique</h2></div></div>
+              <div class="rubric-row"><a class="rubric-link" href="#">News <span>→</span></a><a class="rubric-link" href="#">Vulnérabilités <span>→</span></a><a class="rubric-link" href="#">Attaques <span>→</span></a><a class="rubric-link" href="#">Histoires <span>→</span></a></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mockup-section" id="landing-mobile" data-view="landing-mobile">
+      <div class="shot-heading"><div><span class="shot-number">02 / 04</span><h2>Landing mobile — B2</h2><p>Le dossier passe en premier, puis les news ; aucune colonne latérale ni carte compressée.</p></div></div>
+      <div class="shot-scroll">
+        <div class="mobile-frame">
+          <div class="site-canvas mobile-canvas">
+            <header class="site-header"><img class="site-logo" src="../../../assets/img/logo/light_mode.png" alt="La Minute Cyber"><span class="mobile-menu" aria-hidden="true">☰</span></header>
+            <div class="site-main">
+              <section class="site-section">
+                <div class="site-section-header"><div><p class="site-eyebrow">La sélection de la rédaction</p><h2>À la une</h2></div><a class="site-section-link" href="#">Dossiers →</a></div>
+                <div class="hero-b2">
+                  <article class="hero-dossier">
+                    <div class="hero-media"><img src="../../../content/attaques/alwaysdata-intrusion/featured.png" alt="Couverture alwaysdata"><span class="badge badge-dossier media-badge">Dossier · 15 min</span></div>
+                    <div class="hero-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-featured">À la une</span></div><h3 class="hero-title">alwaysdata : 30 heures dans l’infrastructure, les secrets des clients extraits</h3><p class="hero-summary">Chronologie complète de l’intrusion, mécanisme d’extraction des secrets et conséquences pour les clients.</p><div class="hero-meta"><time>18 décembre 2026</time><span>·</span><span>15 min</span><a class="hero-cta" href="#">Lire le dossier →</a></div></div>
+                  </article>
+                  <aside class="news-rail"><div class="news-rail__header"><h3>Dernières news</h3><span>Le fil court</span></div>
+                    <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">Attaques</span></div><h4>Ardian confirme un incident et coupe sa plateforme investisseurs</h4><p>17 déc. 2026 · 2 min</p></a>
+                    <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">Vulnérabilités</span></div><h4>NemesIIS : une faille IIS exploitée à grande échelle</h4><p>16 déc. 2026 · 3 min</p></a>
+                    <a class="news-item" href="#"><div class="labels"><span class="badge badge-category">News</span></div><h4>Loi Résilience : le Parlement adopte la transposition de NIS 2</h4><p>15 déc. 2026 · 4 min</p></a>
+                    <a class="news-all" href="#">Toute l’actualité →</a>
+                  </aside>
+                </div>
+              </section>
+              <section class="site-section"><div class="site-section-header"><div><p class="site-eyebrow">Fraîchement publiés</p><h2>Dernières publications</h2></div></div><div class="latest-grid">
+                <article class="content-card"><div class="card-media"><img src="../../../content/vulnerabilités/cisco-asa-ftd-vpn-cve-2026-131524/featured.png" alt="Couverture Cisco"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Vulnérabilités</span></div><h3 class="card-title">Cisco ASA et FTD : une faille notée 10 sur 10 dans le VPN</h3><div class="card-meta"><span>16 déc.</span><span>·</span><span>3 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card"><div class="card-media"><img src="../../../content/attaques/hopitaux-chu/featured.png" alt="Couverture des hôpitaux"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 12 min</span></div><h3 class="card-title">Hôpitaux : retour au papier et données de près de 4 millions de patients publiées</h3><div class="card-meta"><span>4 déc.</span><span>·</span><span>12 min</span><span class="card-arrow">→</span></div></div></article>
+              </div></section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mockup-section" id="list-desktop" data-view="list-desktop">
+      <div class="shot-heading"><div><span class="shot-number">03 / 04</span><h2>Liste desktop — filtres et formats</h2><p>Les filtres sont cliquables. La carte épinglée reste au-dessus des années ; les dossiers occupent deux colonnes.</p></div></div>
+      <div class="shot-scroll">
+        <div class="site-canvas desktop-canvas">
+          <header class="site-header"><img class="site-logo" src="../../../assets/img/logo/light_mode.png" alt="La Minute Cyber"><nav class="site-nav" aria-label="Navigation de démonstration"><a href="#">News</a><a href="#">Vulnérabilités</a><a class="nav-active" href="#">Attaques</a><a href="#">Histoires</a><a href="#">Dossiers</a></nav></header>
+          <div class="site-main">
+            <div class="list-intro"><h1>Attaques</h1><p>Cyberattaques et incidents décryptés : déroulement, acteurs, données touchées, conséquences et enseignements pour les organisations.</p></div>
+            <div class="filter-bar" data-target="list-desktop-content" aria-label="Filtrer les articles"><button class="filter-button" data-filter="all" aria-pressed="true">Tout <span class="filter-count">7</span></button><button class="filter-button" data-filter="dossier" aria-pressed="false">Dossiers <span class="filter-count">4</span></button><button class="filter-button" data-filter="news" aria-pressed="false">Actualité <span class="filter-count">3</span></button></div>
+            <div id="list-desktop-content">
+              <article class="list-feature" data-format="dossier"><div class="feature-media"><img src="../../../content/attaques/alwaysdata-intrusion/featured.png" alt="Couverture alwaysdata"></div><div class="feature-body"><div class="labels"><span class="badge badge-featured">À la une dans Attaques</span><span class="badge badge-dossier">Dossier · 15 min</span></div><h2>alwaysdata : 30 heures dans l’infrastructure, les secrets des clients extraits</h2><p>Une chronologie détaillée, les mécanismes techniques et les conséquences pour l’hébergeur comme pour ses clients.</p><div class="hero-meta"><span>18 décembre 2026</span><span>·</span><span>15 min de lecture</span><a class="hero-cta" href="#">Lire le dossier →</a></div></div></article>
+              <section class="year-group"><h2 class="year-title">2026</h2><div class="list-grid">
+                <article class="content-card" data-format="dossier"><div class="card-media"><img src="../../../content/attaques/hopitaux-chu/featured.png" alt="Couverture des hôpitaux"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 12 min</span></div><h3 class="card-title">Hôpitaux : retour au papier et données de près de 4 millions de patients publiées</h3><p class="card-summary">Deux incidents, leurs conséquences opérationnelles et les enseignements pour le secteur santé.</p><div class="card-meta"><span>4 déc.</span><span>·</span><span>12 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card" data-format="news"><div class="card-media"><img src="../../../content/attaques/afp-forum-intrusion/featured.png" alt="Couverture AFP Forum"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-news">Actualité</span></div><h3 class="card-title">AFP Forum mis hors ligne après une intrusion</h3><div class="card-meta"><span>26 nov.</span><span>·</span><span>2 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card" data-format="news"><div class="card-media"><img src="../../../content/attaques/ipsos-cyberattaque/featured.png" alt="Couverture Ipsos"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-news">Actualité</span></div><h3 class="card-title">Ipsos révèle une cyberattaque sur un système interne</h3><div class="card-meta"><span>16 nov.</span><span>·</span><span>2 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card" data-format="dossier"><div class="card-media"><img src="../../../content/attaques/ardian-incident/featured.png" alt="Couverture Ardian"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 10 min</span></div><h3 class="card-title">Ardian : anatomie d’un incident sur une plateforme investisseurs</h3><p class="card-summary">Ce qui est confirmé, ce qui relève des revendications et les risques pour les investisseurs.</p><div class="card-meta"><span>17 déc.</span><span>·</span><span>10 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card" data-format="dossier"><div class="card-media"><img src="../../../content/attaques/frigos-supermarches-vague2/featured.png" alt="Couverture des frigos de supermarchés"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 11 min</span></div><h3 class="card-title">Frigos de supermarchés : deux vagues d’attaques contre la chaîne du froid</h3><p class="card-summary">Des équipements connectés aux pertes concrètes : mécanisme, propagation et moyens de protection.</p><div class="card-meta"><span>4 nov.</span><span>·</span><span>11 min</span><span class="card-arrow">→</span></div></div></article>
+                <article class="content-card" data-format="news"><div class="card-media"><img src="../../../content/attaques/gironde-megalis/featured.png" alt="Couverture Gironde Numérique"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-news">Actualité</span></div><h3 class="card-title">Gironde Numérique et Mégalis Bretagne touchés</h3><div class="card-meta"><span>7 déc.</span><span>·</span><span>3 min</span><span class="card-arrow">→</span></div></div></article>
+              </div></section>
+            </div>
+            <p class="list-note">Dans cette maquette, « Dossier » décrit le format ; « À la une » décrit le choix éditorial du moment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mockup-section" id="list-mobile" data-view="list-mobile">
+      <div class="shot-heading"><div><span class="shot-number">04 / 04</span><h2>Liste mobile — filtres et formats</h2><p>Les filtres défilent horizontalement ; les cartes longues redeviennent des cartes verticales pleine largeur.</p></div></div>
+      <div class="shot-scroll">
+        <div class="mobile-frame">
+          <div class="site-canvas mobile-canvas">
+            <header class="site-header"><img class="site-logo" src="../../../assets/img/logo/light_mode.png" alt="La Minute Cyber"><span class="mobile-menu" aria-hidden="true">☰</span></header>
+            <div class="site-main">
+              <div class="list-intro"><h1>Attaques</h1><p>Cyberattaques et incidents décryptés : déroulement, acteurs, données touchées et conséquences.</p></div>
+              <div class="filter-bar" data-target="list-mobile-content" aria-label="Filtrer les articles"><button class="filter-button" data-filter="all" aria-pressed="true">Tout <span class="filter-count">6</span></button><button class="filter-button" data-filter="dossier" aria-pressed="false">Dossiers <span class="filter-count">4</span></button><button class="filter-button" data-filter="news" aria-pressed="false">Actualité <span class="filter-count">2</span></button></div>
+              <div id="list-mobile-content">
+                <article class="list-feature" data-format="dossier"><div class="feature-media"><img src="../../../content/attaques/alwaysdata-intrusion/featured.png" alt="Couverture alwaysdata"></div><div class="feature-body"><div class="labels"><span class="badge badge-featured">À la une</span><span class="badge badge-dossier">Dossier · 15 min</span></div><h2>alwaysdata : 30 heures dans l’infrastructure, les secrets des clients extraits</h2><p>Une chronologie détaillée et les conséquences pour l’hébergeur comme pour ses clients.</p><div class="hero-meta"><span>18 déc. 2026</span><span>·</span><span>15 min</span><a class="hero-cta" href="#">Lire le dossier →</a></div></div></article>
+                <section class="year-group"><h2 class="year-title">2026</h2><div class="list-grid">
+                  <article class="content-card" data-format="dossier"><div class="card-media"><img src="../../../content/attaques/hopitaux-chu/featured.png" alt="Couverture des hôpitaux"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 12 min</span></div><h3 class="card-title">Hôpitaux : retour au papier et données de près de 4 millions de patients publiées</h3><div class="card-meta"><span>4 déc.</span><span>·</span><span>12 min</span><span class="card-arrow">→</span></div></div></article>
+                  <article class="content-card" data-format="news"><div class="card-media"><img src="../../../content/attaques/afp-forum-intrusion/featured.png" alt="Couverture AFP Forum"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-news">Actualité</span></div><h3 class="card-title">AFP Forum mis hors ligne après une intrusion</h3><div class="card-meta"><span>26 nov.</span><span>·</span><span>2 min</span><span class="card-arrow">→</span></div></div></article>
+                  <article class="content-card" data-format="dossier"><div class="card-media"><img src="../../../content/attaques/ardian-incident/featured.png" alt="Couverture Ardian"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 10 min</span></div><h3 class="card-title">Ardian : anatomie d’un incident sur une plateforme investisseurs</h3><div class="card-meta"><span>17 déc.</span><span>·</span><span>10 min</span><span class="card-arrow">→</span></div></div></article>
+                  <article class="content-card" data-format="dossier"><div class="card-media"><img src="../../../content/attaques/frigos-supermarches-vague2/featured.png" alt="Couverture des frigos de supermarchés"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-dossier">Dossier · 11 min</span></div><h3 class="card-title">Frigos de supermarchés : deux vagues d’attaques contre la chaîne du froid</h3><div class="card-meta"><span>4 nov.</span><span>·</span><span>11 min</span><span class="card-arrow">→</span></div></div></article>
+                  <article class="content-card" data-format="news"><div class="card-media"><img src="../../../content/attaques/gironde-megalis/featured.png" alt="Couverture Gironde Numérique"></div><div class="card-body"><div class="labels"><span class="badge badge-category">Attaques</span><span class="badge badge-news">Actualité</span></div><h3 class="card-title">Gironde Numérique et Mégalis Bretagne touchés</h3><div class="card-meta"><span>7 déc.</span><span>·</span><span>3 min</span><span class="card-arrow">→</span></div></div></article>
+                </div></section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mockup-footer">Maquette statique B2 — les contenus et couvertures sont repris du site à titre de démonstration. Les durées de lecture longues, les filtres et les sélections éditoriales sont fictifs. Aucun template de production n’est modifié.</footer>
+
+  <script>
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const view = params.get('view');
+      if (view) {
+        document.body.classList.add('is-single-view');
+        document.querySelectorAll('[data-view]').forEach(section => {
+          section.hidden = section.dataset.view !== view;
+        });
+      }
+      if (params.has('shot')) document.body.classList.add('is-shot');
+
+      document.querySelectorAll('a[href="#"]').forEach(link => {
+        link.addEventListener('click', event => event.preventDefault());
+      });
+
+      document.querySelectorAll('.filter-bar').forEach(bar => {
+        const scope = document.getElementById(bar.dataset.target);
+        if (!scope) return;
+        bar.addEventListener('click', event => {
+          const button = event.target.closest('button[data-filter]');
+          if (!button) return;
+          const filter = button.dataset.filter;
+          bar.querySelectorAll('button[data-filter]').forEach(item => {
+            item.setAttribute('aria-pressed', String(item === button));
+          });
+          scope.querySelectorAll('[data-format]').forEach(card => {
+            card.hidden = filter !== 'all' && card.dataset.format !== filter;
+          });
+          scope.querySelectorAll('.year-group').forEach(group => {
+            const visibleCards = Array.from(group.querySelectorAll('[data-format]')).some(card => !card.hidden);
+            group.hidden = !visibleCards;
+          });
+        });
+      });
+
+      const initialFilter = params.get('filter');
+      if (initialFilter) {
+        document.querySelectorAll('.filter-bar').forEach(bar => {
+          const button = Array.from(bar.querySelectorAll('button[data-filter]')).find(item => item.dataset.filter === initialFilter);
+          if (button) button.click();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

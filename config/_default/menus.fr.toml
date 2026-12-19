@@ -23,10 +23,15 @@ name = "Histoires"
 pageRef = "histoires"
 weight = 5
 
+[[main]]
+name = "Dossiers"
+pageRef = "dossiers"
+weight = 6
+
 # [[main]]
 # name = "Recaps"
 # pageRef = "recaps"
-# weight = 6
+# weight = 7
 
 [[main]]
 pre = "github"
