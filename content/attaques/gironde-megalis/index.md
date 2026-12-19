@@ -16,7 +16,7 @@ Le vendredi 4 décembre à 11 h 40, Gironde Numérique, le syndicat mixte qui fo
 
 ## Un point de défaillance commun
 
-Gironde Numérique met en commun une quarantaine de services pour 734 collectivités adhérentes et 17 500 comptes d'agents, selon les chiffres affichés par le syndicat. Un document déposé par une mairie sur Podoc y est hébergé sans que l'habitant possède de compte auprès du syndicat : la mutualisation mutualise aussi le risque, une intrusion chez l'opérateur touchant toutes les collectivités utilisatrices. Samedi 5 décembre, le syndicat a confirmé un vol de données, selon La Clé Publique, sans préciser les données ni les collectivités concernées ; il annonçait la faille maîtrisée et des utilisateurs contactés individuellement.
+Gironde Numérique met en commun une quarantaine de services pour 734 collectivités adhérentes et 17 500 comptes d'agents, selon les chiffres affichés par le syndicat. Un document déposé par une mairie sur Podoc y est hébergé sans que l'habitant possède de compte auprès du syndicat : la mutualisation mutualise aussi le risque, une intrusion chez l'opérateur touchant toutes les collectivités utilisatrices. Samedi 5 décembre, le syndicat a confirmé un vol de données, selon La Clé Publique, sans préciser les données ni les collectivités ; il annonçait la faille maîtrisée et que chaque utilisateur concerné serait contacté.
 
 ## Des volumes revendiqués, non confirmés
 
