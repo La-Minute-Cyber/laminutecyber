@@ -54,3 +54,10 @@ authors:
   - "gabin"
 ---
 ```
+
+## SEO et partage
+
+- Viser un `title` factuel de 110 caractères maximum. Le titre est repris dans les résultats de recherche et les données structurées.
+- `summary` sert à la fois de résumé visible et de meta description : placer l’information essentielle dans les 160 premiers caractères, sans sacrifier la précision pour respecter une limite arbitraire.
+- `featured.png` alimente automatiquement Open Graph, Twitter et le schema `Article`. Les pages sans couverture utilisent la carte sociale par défaut.
+- `llms.txt`, `llms-full.txt`, le sitemap et les schemas sont générés par Hugo : ne pas modifier les fichiers de `public/` à la main.

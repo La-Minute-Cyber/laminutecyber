@@ -9,6 +9,7 @@ defaultContentLanguage = "fr"
 # pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
 
 enableRobotsTXT = true
+enableGitInfo = true
 summaryLength = 0
 
 buildDrafts = false
@@ -32,12 +33,24 @@ mainSections= ["articles", "news", "vulnerabilités", "attaques", "histoires", "
   author = "authors"
 
 [sitemap]
-  changefreq = 'daily'
+  changefreq = ''
   filename = 'sitemap.xml'
-  priority = 0.5
+  priority = -1.0
+
+[outputFormats.LLMS]
+  mediaType = 'text/plain'
+  baseName = 'llms'
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMSFULL]
+  mediaType = 'text/plain'
+  baseName = 'llms-full'
+  isPlainText = true
+  notAlternative = true
 
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "LLMS", "LLMSFULL"]
 
 [related]
   threshold = 0

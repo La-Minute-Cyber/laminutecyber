@@ -1,5 +1,6 @@
 ---
 title: "Politique de Confidentialité"
+summary: "La politique de confidentialité de La Minute Cyber : données mesurées avec Google Analytics, finalités, conservation et choix des visiteurs."
 draft: false
 showDate: false
 showZenMode: false

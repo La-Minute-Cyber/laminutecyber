@@ -1,5 +1,5 @@
 disabled = false
-languageCode = "fr"
+languageCode = "fr-FR"
 languageName = "Français"
 weight = 1
 
@@ -10,6 +10,3 @@ rtl = false
 dateFormat = "2 January 2006"
 logo = "img/logo/light_mode.png"
 secondaryLogo = "img/logo/dark_mode.png"
-
-["params.author"]
-name = "La Minute Cyber"

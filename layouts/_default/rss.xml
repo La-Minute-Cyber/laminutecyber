@@ -1,0 +1,46 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+{{- $pages := .Data.Pages -}}
+{{- if .IsHome -}}
+  {{- $pages = where .Site.RegularPages "Type" "in" .Site.Params.mainSections -}}
+{{- end -}}
+{{- $pages = $pages.ByDate.Reverse -}}
+{{- $channelTitle := printf "%s · %s" .Title .Site.Title -}}
+{{- if .IsHome -}}{{ $channelTitle = .Site.Title }}{{- end -}}
+{{- $channelSummary := partial "seo/summary.html" . -}}
+{{- $channelDescription := .Params.seoDescription | default $channelSummary | default .Params.description -}}
+{{- if not $channelDescription -}}
+  {{- if .IsHome -}}
+    {{- $channelDescription = .Site.Params.description -}}
+  {{- else -}}
+    {{- $channelDescription = printf "Les articles liés à « %s » sur %s." .Title .Site.Title -}}
+  {{- end -}}
+{{- end -}}
+{{- $lastBuild := now -}}
+{{- if gt (len $pages) 0 -}}
+  {{- $lastBuild = (index $pages 0).Date -}}
+  {{- if $lastBuild.IsZero -}}{{ $lastBuild = now }}{{- end -}}
+{{- end -}}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ $channelTitle }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ $channelDescription | plainify | htmlUnescape }}</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>{{ .Site.LanguageCode }}</language>
+    <copyright>© {{ now.Year }} {{ .Site.Title }}</copyright>
+    <lastBuildDate>{{ $lastBuild.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+    <atom:link href="{{ printf "%sindex.xml" .Permalink }}" rel="self" type="application/rss+xml" />
+    {{ range $pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <guid isPermaLink="true">{{ .Permalink }}</guid>
+      {{ if not .Date.IsZero }}<pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>{{ end }}
+      {{ $summary := partial "seo/summary.html" . }}
+      {{ if not $summary }}{{ $summary = .Summary | plainify | htmlUnescape }}{{ end }}
+      {{ with $summary }}<description>{{ . | plainify | htmlUnescape }}</description>{{ end }}
+      {{ range .Params.tags }}<category>{{ . }}</category>{{ end }}
+    </item>
+    {{ end }}
+  </channel>
+</rss>

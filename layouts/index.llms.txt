@@ -1,0 +1,32 @@
+{{- $articles := where .Site.RegularPages "Type" "in" .Site.Params.mainSections -}}
+{{- $articles = $articles.ByDate.Reverse -}}
+{{- $sections := where .Site.Sections "Weight" "gt" 0 -}}
+{{- $sections = $sections.ByWeight -}}
+# {{ .Site.Title }}
+
+> {{ .Site.Params.description }}
+
+Base URL: {{ .Site.BaseURL }}
+
+Média français d’actualité cybersécurité. Les articles sont courts, en français, et s’appuient sur des sources primaires listées en fin de page. Les faits confirmés sont distingués des revendications non vérifiées.
+
+## Ressources pour les agents
+
+- [Textes intégraux de tous les articles]({{ "llms-full.txt" | absURL }}) : contenu Markdown régénéré à chaque build.
+- [Flux RSS]({{ "index.xml" | absURL }}) : les dernières publications.
+- [Sitemap XML]({{ "sitemap.xml" | absURL }}) : toutes les URL canoniques indexables.
+- [Dépôt GitHub](https://github.com/La-Minute-Cyber/laminutecyber) : source du site et historique des corrections.
+- [Contact]({{ "contact/" | absURL }}) : pour signaler une erreur ou proposer une correction.
+
+{{ range $sections }}
+{{ $sectionName := .Section }}
+{{ $sectionSummary := partial "seo/summary.html" . }}
+## {{ .Title }}
+
+- [Tous les articles de la rubrique]({{ .Permalink }}) : {{ $sectionSummary | plainify | htmlUnescape }}
+{{ $sectionArticles := where $articles "Section" "eq" $sectionName }}
+{{ range first 5 $sectionArticles }}
+{{ $summary := partial "seo/summary.html" . }}
+- [{{ .Title | plainify | htmlUnescape }}]({{ .Permalink }}) : {{ $summary | plainify | htmlUnescape }} — {{ .Date.Format "2006-01-02" }}
+{{ end }}
+{{ end }}

@@ -1,0 +1,29 @@
+{{- $articles := where .Site.RegularPages "Type" "in" .Site.Params.mainSections -}}
+{{- $articles = $articles.ByDate.Reverse -}}
+# {{ .Site.Title }} — textes intégraux
+
+> {{ .Site.Params.description }}
+
+Base URL: {{ .Site.BaseURL }}
+
+Ce fichier contient le Markdown source de tous les articles publiés, du plus récent au plus ancien. L’URL canonique de chaque article sert de référence pour résoudre ses images et liens relatifs. Les sources externes sont listées en fin d’article.
+
+{{ range $articles }}
+## {{ .Title | plainify | htmlUnescape }}
+
+- URL canonique : <{{ .Permalink }}>
+- Date de publication : {{ .Date.Format "2006-01-02" }}
+- Dernière modification : {{ .Lastmod.Format "2006-01-02" }}
+- Rubrique : {{ .Section }}
+{{ with .Params.tags }}- Mots-clés : {{ delimit . ", " }}
+{{ end }}
+{{ $summary := partial "seo/summary.html" . }}
+{{ $summary | plainify | htmlUnescape }}
+
+{{ $content := .RawContent }}
+{{ $content = replaceRE "(?m)^(#{1,5}) " "#${1} " $content }}
+{{ $content }}
+
+---
+
+{{ end }}
