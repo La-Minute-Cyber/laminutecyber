@@ -1,0 +1,5 @@
+- fichier: communique-eurojust.png
+  url: https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat
+  texte: "Targeted action against Akira"
+  jusqua: "The criminal group behind Akira"
+  masquer: ["#cookie-consent-banner", ".ecl-cookie-consent", "#cck_here", ".wt-cck--container"]
