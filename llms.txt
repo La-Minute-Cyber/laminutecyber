@@ -69,6 +69,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [GESBAC : intrusion chez l'hébergeur d'un logiciel de gestion des déchets, 49 collectivités concernées](https://laminutecyber.fr/attaques/gesbac-dechets/) : Les 10 et 11 décembre, des attaquants ont accédé aux serveurs de GESBAC, qui héberge le logiciel de gestion des déchets de 49 collectivités. Identités, coordonnées, passages en déchèterie et plaques d'immatriculation ont pu être consultés ; aucun vol n'est constaté à ce stade. — 2026-12-18
+
+
 - [alwaysdata : un attaquant 30 heures dans l'infrastructure de l'hébergeur, les secrets des clients extraits](https://laminutecyber.fr/attaques/alwaysdata-intrusion/) : L'hébergeur français alwaysdata a confirmé le 18 décembre qu'un attaquant a eu accès à toute son infrastructure pendant environ 30 heures, les 15 et 16 décembre. Il a extrait les secrets trouvés sur les serveurs : mots de passe, clés SSH, jetons d'API. Tous les clients doivent les changer. — 2026-12-18
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Gironde Numérique et Mégalis Bretagne : les outils mutualisés des collectivités touchés](https://laminutecyber.fr/attaques/gironde-megalis/) : Le 4 décembre, une intrusion chez Gironde Numérique a conduit à suspendre quatre services mutualisés (Podoc, Visa, SignClic, ComClic). Le 7 décembre, Mégalis Bretagne annonçait une fuite de données sur un environnement de préproduction. Deux opérateurs mutualisés touchés en trois jours, sans que l'ampleur des vols de données soit confirmée. — 2026-12-07
-
-
-- [Hôpitaux : le CHU de Guadeloupe retourne au papier, les données de près de 4 millions de patients publiées à Bordeaux](https://laminutecyber.fr/attaques/hopitaux-chu/) : Dans la nuit du 21 au 22 novembre, une cyberattaque chiffre les systèmes du CHU de Guadeloupe, qui fonctionne au papier. Le 23 novembre, le CHU de Bordeaux détecte une intrusion ; le 4 décembre, il confirme que des données de près de quatre millions de personnes ont été publiées sur le dark web. — 2026-12-04
 
 
 

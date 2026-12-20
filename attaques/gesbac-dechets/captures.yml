@@ -1,0 +1,5 @@
+- fichier: communique-interco.png
+  url: https://www.normandiesudeure.fr/actualites/communique/
+  texte: "Communiqué : cyberattaque"
+  jusqua: "Comment avons-nous réagi"
+  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[class*='consent' i]", "[role='dialog']", "[class*='breadcrumb' i]", "[class*='ariane' i]", "nav[aria-label]", "header"]
