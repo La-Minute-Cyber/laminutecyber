@@ -1,11 +1,11 @@
 ---
-title: "Akira : 300 serveurs saisis ou perturbés et une arrestation, mais le rançongiciel reste actif"
+title: "Akira : 300 serveurs et domaines saisis ou perturbés et une arrestation, mais le rançongiciel reste actif"
 coverTitle: "Akira visé"
 coverKicker: "Europol et Eurojust · 9 décembre 2026"
 date: 2026-12-14
 showHero: False
 tags: ["Rançongiciel", "Akira", "Europol", "Eurojust", "Police", "OFAC"]
-summary: "Le 9 décembre, douze pays dont la France ont agi contre l'infrastructure du rançongiciel Akira : un hébergeur présumé arrêté en Roumanie, plus de 300 serveurs et domaines saisis ou perturbés, 3 millions d'euros saisis. Le groupe, lié à plus de 12 000 victimes, continue pourtant de publier."
+summary: "Le 9 décembre, douze pays dont la France ont agi contre l'infrastructure du rançongiciel Akira : un hébergeur présumé arrêté en Roumanie, plus de 300 serveurs et domaines saisis ou perturbés, 3 millions d'euros saisis. Le groupe, lié à plus de 12 000 victimes, gardait pourtant son site de fuite en ligne après l'opération."
 authors:
   - "gabin"
 ---
@@ -27,7 +27,7 @@ Côté français, le parquet de Paris (section J3, chargée de la cybercriminali
 
 Le groupe n'a pas disparu : selon BleepingComputer, Akira continue d'opérer et son site de fuite de données reste en ligne. Les 3 millions saisis pèsent peu face aux 224 millions d'euros de rançons qu'Eurojust estime encaissés depuis septembre 2025.
 
-Ces enquêtes reposent sur les plaintes, et elles restent rares : selon The Record, moins de 20 % des victimes d'Akira ont signalé l'attaque à la police. Une organisation touchée, même après avoir payé, peut porter plainte et obtenir de l'aide sur cybermalveillance.gouv.fr.
+Ces enquêtes reposent sur les plaintes, et elles restent rares : selon les enquêteurs cités par The Record, moins de 20 % des victimes d'Akira ont signalé l'attaque à la police. Eurojust donne le même ordre de grandeur pour l'ensemble des rançongiciels. Une organisation touchée, même après avoir payé, peut porter plainte et obtenir de l'aide sur cybermalveillance.gouv.fr.
 
 ## Sources
 
