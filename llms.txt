@@ -29,13 +29,13 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [Londres accuse Moscou d'une cyberattaque inédite contre son secteur énergétique](https://laminutecyber.fr/news/londres-accuse-moscou/) : Le 14 décembre 2026, Londres a attribué au Centre 16 du FSB une cyberattaque menée en juin contre une cible de son secteur énergétique, la première opération offensive connue menée par l'État russe contre le Royaume-Uni. Selon Downing Street, l'impact a été limité ; Moscou dément. — 2026-12-14
 
 
+- [Akira : 300 serveurs et domaines saisis ou perturbés et une arrestation, mais le rançongiciel reste actif](https://laminutecyber.fr/news/akira-operation-europol/) : Le 9 décembre, douze pays dont la France ont agi contre l'infrastructure du rançongiciel Akira : un hébergeur présumé arrêté en Roumanie, plus de 300 serveurs et domaines saisis ou perturbés, 3 millions d'euros saisis. Le groupe, lié à plus de 12 000 victimes, gardait pourtant son site de fuite en ligne après l'opération. — 2026-12-14
+
+
 - [Black-out du 17 novembre : une rumeur virale démentie, un exercice national prévu en 2027](https://laminutecyber.fr/news/france-black-out-simulation/) : Le 17 novembre 2026, une rumeur virale annonçait un black-out mondial de 90 jours ; les vérificateurs la démentent le jour même. La France prépare bien un exercice national de simulation de panne électrique, une simulation sur table située au second semestre 2027 selon le SGDSN. — 2026-11-17
 
 
 - [Rapport ESET : les groupes APT étatiques, entre espionnage et destruction](https://laminutecyber.fr/news/eset-rapport-apt/) : Le rapport d'ESET sur l'activité des groupes APT entre avril et septembre 2026 documente la première cyberattaque destructive menée en Europe par un groupe aligné sur la Biélorussie, dans un paysage dominé par la Chine, la Russie et la Corée du Nord. — 2026-11-09
-
-
-- [Opération REACTIV : l'ANSSI recense 99 fuites de données dans les services de l'État](https://laminutecyber.fr/news/operation-reactiv/) : Lancée le 1er septembre 2026 à la demande du Premier ministre, l'opération REACTIV permet à l'ANSSI d'imposer des mesures d'urgence aux ministères. Le premier point de situation du CERT-FR, publié le 30 septembre, recense 99 violations de données signalées depuis le 1er août. — 2026-09-30
 
 
 
@@ -44,6 +44,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 - [Tous les articles de la rubrique](https://laminutecyber.fr/vulnerabilit%C3%A9s/) : Failles, correctifs et exploits expliqués simplement : produits concernés, sévérité, exploitation observée et mesures de protection.
 
+
+
+- [Noyau Linux : Project Zero déclenche la faille TCP CVE-2026-98432 sans MPTCP](https://laminutecyber.fr/vulnerabilit%C3%A9s/linux-tcp-cve-2026-98432/) : Jann Horn, de Google Project Zero, montre qu'une connexion TCP ordinaire et des fragments IP suffisent à atteindre la faille critique CVE-2026-98432 du noyau Linux. Désactiver Multipath TCP ne protège donc pas : seul le noyau corrigé règle le problème. — 2026-12-18
 
 
 - [NemesIIS : une faille IIS exploitée à grande échelle avec l'aide de l'IA](https://laminutecyber.fr/vulnerabilit%C3%A9s/nemesiis-iis/) : Corrigée le 8 décembre, une faille critique d'ASP.NET sur IIS a été exploitée dès le lendemain à grande échelle, des attaquants s'appuyant sur un framework d'IA. Environ 80 administrations américaines sont touchées ; le ministère de la Justice confirme une intrusion le 16 décembre. — 2026-12-16
@@ -56,9 +59,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [eMudhra : des certificats compromis signalés à Mozilla](https://laminutecyber.fr/vulnerabilit%C3%A9s/emudhra-certificats/) : Le 17 octobre, Mozilla a reçu le signalement que les clés privées de huit certificats intermédiaires de l'autorité eMudhra étaient récupérables par n'importe qui. Bloqués en quelques heures et révoqués le lendemain, ils ont poussé Mozilla à retirer le 20 octobre sa confiance dans la racine ECC d'eMudhra — un retrait qu'eMudhra présente comme volontaire et sans lien avec l'incident. — 2026-10-20
-
-
-- [Patch Tuesday d'octobre : un contournement de Mark of the Web exploité](https://laminutecyber.fr/vulnerabilit%C3%A9s/patch-tuesday-octobre-motw/) : Le 13 octobre 2026, Microsoft a corrigé 1 411 failles selon le décompte de BleepingComputer, dont CVE-2026-96951, un contournement de Mark of the Web dans Windows Shell déjà exploité. La CISA l'a inscrit le jour même à son catalogue KEV. — 2026-10-13
 
 
 
