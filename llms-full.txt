@@ -21,7 +21,7 @@ Jann Horn, de Google Project Zero, montre qu'une connexion TCP ordinaire et des 
 
 
 
-Le 18 décembre, Jann Horn, chercheur de Google Project Zero, a publié une nouvelle manière de déclencher CVE-2026-98432, une faille critique du code réseau IPv4 du noyau Linux rendue publique fin octobre. Jusqu'ici, la méthode connue passait par Multipath TCP (MPTCP), une extension de TCP désactivée par défaut sur certaines distributions, dont RHEL. La sienne n'utilise qu'une connexion TCP ordinaire et la fragmentation IP.
+Le 18 décembre, Jann Horn, chercheur de Google Project Zero, a publié une nouvelle manière de déclencher CVE-2026-98432, une faille critique du code réseau IPv4 du noyau Linux rendue publique à la mi-octobre. Jusqu'ici, la méthode connue passait par Multipath TCP (MPTCP), une extension de TCP désactivée par défaut sur certaines distributions, dont RHEL. La sienne n'utilise qu'une connexion TCP ordinaire et la fragmentation IP.
 
 ### Ce qui ne va pas
 
@@ -42,11 +42,14 @@ Installer le noyau corrigé de sa distribution et redémarrer. Red Hat a publié
 
 Les serveurs sur lesquels on s'est contenté de désactiver MPTCP restent donc exposés tant que le noyau n'est pas mis à jour. Jann Horn conclut que la concurrence entre cœurs doit entrer dans l'évaluation de la gravité des failles réseau du noyau.
 
+*Mise à jour du 20/12 : la CVE a été publiée le 15 octobre par l'équipe CVE du noyau, selon Akamai, et non fin octobre comme écrit initialement.*
+
 ### Sources
 
 - [Project Zero : « Concurrency in the Linux IP stack using RSS and IP fragmentation »](https://projectzero.google/2026/12/linux-ip-concurrency.html)
 - [Bulletin RHSB-2026-016 de Red Hat](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016)
 - [The Hacker News : score CVSS et correctifs, 3 novembre 2026](https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html)
+- [Akamai : chronologie de CVE-2026-98432, 2 novembre 2026](https://www.akamai.com/blog/security-research/cve-2026-98432-remote-uaf-linux-kernels-tcp-stack)
 
 
 ---
