@@ -1,5 +1,5 @@
 ---
-title: "GESBAC : intrusion chez l'éditeur d'un logiciel de gestion des déchets, 49 collectivités concernées"
+title: "GESBAC : intrusion chez l'hébergeur d'un logiciel de gestion des déchets, 49 collectivités concernées"
 coverTitle: "Intrusion chez GESBAC"
 coverKicker: "Déchèteries · 10-11 décembre 2026"
 date: 2026-12-18
@@ -10,7 +10,7 @@ authors:
   - "gabin"
 ---
 
-Les 10 et 11 décembre, une intrusion a touché les serveurs de GESBAC, une société qui édite et héberge un logiciel de gestion de la collecte des déchets et des déchèteries. Dans un communiqué publié le 16 décembre, l'Interco Normandie Sud Eure indique que 49 collectivités françaises utilisatrices du logiciel sont concernées. Aucun vol de données n'a été constaté, mais il « ne peut cependant pas être totalement exclu que des données aient été consultées ».
+Les 10 et 11 décembre, une intrusion a touché les serveurs de GESBAC, une société qui héberge un logiciel de gestion de la collecte des déchets et des déchèteries. Dans un communiqué publié le 16 décembre, l'Interco Normandie Sud Eure indique que 49 collectivités françaises utilisatrices du logiciel sont concernées. Aucun vol de données n'a été constaté, mais il « ne peut cependant pas être totalement exclu que des données aient été consultées ».
 
 ![Les données d'un usager conservées dans le logiciel, de l'inscription à la facturation](donnees-usager.png)
 
@@ -21,18 +21,18 @@ Pour gérer les bacs, les tournées et l'accès aux déchèteries, le logiciel c
 ![Extrait du communiqué de l'Interco Normandie Sud Eure](communique-interco.png)
 *Le [communiqué de l'Interco Normandie Sud Eure](https://www.normandiesudeure.fr/actualites/communique/), publié le 16 décembre 2026.*
 
-Le communiqué évoque une faille dans un logiciel de Microsoft, rendue publique début décembre et exploitée dans le monde entier, qui a touché « plusieurs milliers d'organismes ». Il ne nomme ni le logiciel ni la faille. GESBAC a fermé l'accès des attaquants, corrigé la faille, changé tous les mots de passe et prévoit de reconstruire entièrement ses serveurs d'ici le 12 janvier 2027. L'éditeur et l'Interco ont déclaré l'incident à la CNIL.
+Le communiqué évoque une faille dans un logiciel de Microsoft, rendue publique début décembre et exploitée dans le monde entier, qui a touché « plusieurs milliers d'organismes ». Il ne nomme ni le logiciel ni la faille. GESBAC a fermé l'accès des attaquants, corrigé la faille, changé tous les mots de passe et prévoit de reconstruire entièrement ses serveurs d'ici le 12 janvier 2027. GESBAC et l'Interco ont déclaré l'incident à la CNIL.
 
-La liste des 49 collectivités n'est pas publiée. Dieppe-Maritime et le Grand Albigeois ont aussi prévenu leurs usagers. Selon FrenchBreaches, qui cite le communiqué du Grand Albigeois, les investigations ont surtout relevé, sur deux serveurs, du minage de cryptomonnaie et la récupération de mots de passe techniques.
+La liste des 49 collectivités n'est pas publiée. Le Grand Albigeois, qui a aussi prévenu ses usagers, précise que deux serveurs ont été touchés et que les attaques visaient surtout à miner de la cryptomonnaie ou à récupérer des mots de passe techniques. Dieppe-Maritime a fait de même, selon la presse.
 
 ## Ce qu'il faut faire
 
 Si votre collectivité vous a écrit, le risque principal est l'hameçonnage : un faux message qui cite votre adresse ou votre badge de déchèterie paraîtra crédible. L'Interco rappelle qu'elle ne demande jamais de coordonnées bancaires ni de mot de passe par e-mail, SMS ou téléphone. Un SMS suspect se transfère gratuitement au 33 700, et cybermalveillance.gouv.fr aide les victimes.
 
-Chaque collectivité reste responsable des données de ses usagers, même hébergées chez l'éditeur. Après Gironde Numérique et Mégalis Bretagne début décembre, c'est un nouveau prestataire commun à de nombreuses collectivités qui est touché ce mois-ci.
+Sans message de votre collectivité, rien ne permet pour l'instant de savoir si elle fait partie des 49.
 
 ## Sources
 
 - [Communiqué de l'Interco Normandie Sud Eure](https://www.normandiesudeure.fr/actualites/communique/)
-- [FrenchBreaches : le Grand Albigeois touché via GESBAC](https://frenchbreaches.com/en/alertes/grand-albigeois-cyberattack-gesbac-data-leak-mxtsv0txh52u20mzvag)
-- [LeMagIT : Cyberhebdo du 18 décembre 2026 (Dieppe-Maritime)](https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026)
+- [Communiqué de la Communauté d'agglomération de l'Albigeois](https://www.grand-albigeois.fr/actualite/information-concernant-la-securite-de-vos-donnees-personnelles/)
+- [FrenchBreaches : l'Interco Normandie Sud Eure alerte ses habitants (Dieppe-Maritime)](https://frenchbreaches.com/alertes/interco-normandie-sud-eure-cyberattaque-gesbac-mxs64l1zsuba6or85t)
