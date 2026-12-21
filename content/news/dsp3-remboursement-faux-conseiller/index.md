@@ -1,6 +1,6 @@
 ---
-title: "Faux conseiller bancaire : le Parlement européen adopte le remboursement des victimes, applicable fin 2028"
-coverTitle: "Faux conseiller remboursé"
+title: "Faux conseiller bancaire : le Parlement européen adopte le remboursement des victimes, pas avant fin 2028"
+coverTitle: "Fraude au faux conseiller"
 coverKicker: "Règlement sur les paiements · 15 décembre 2026"
 date: 2026-12-15
 showHero: False
@@ -26,11 +26,11 @@ Les plateformes en ligne prévenues d'un contenu frauduleux qui ne le retirent p
 
 Le règlement entrera en vigueur 20 jours après sa publication au Journal officiel de l'UE et s'appliquera 21 mois plus tard : pas avant fin 2028 ou début 2029, selon Stibbe. Les autres escroqueries où la victime paie elle-même, comme les faux placements, ne sont pas couvertes.
 
-D'ici là, le réflexe reste le même : une banque n'a jamais besoin de vous faire valider une opération pour en annuler une autre, rappelle le président de l'Observatoire, Denis Beau. Raccrochez et rappelez le numéro inscrit au dos de votre carte. Notre article sur [l'arnaque au faux conseiller](/histoires/fraude-conseiller/) détaille le scénario.
+D'ici là, le réflexe reste le même. Comme le rappelle l'Observatoire, une banque n'a jamais besoin de demander à son client quelque manœuvre que ce soit pour arrêter un paiement suspecté d'être frauduleux. Raccrochez et rappelez le numéro inscrit au dos de votre carte. Notre article sur [l'arnaque au faux conseiller](/histoires/fraude-conseiller/) détaille le scénario.
 
 ## Sources
 
-- [Parlement européen : communiqué du 15 décembre 2026](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/new-eu-payment-rules-for-better-protection-against-fraud-and-hidden-fees)
+- [Parlement européen : communiqué du 15 décembre 2026, repris par Mondo Visione](https://mondovisione.com/media-and-resources/news/new-eu-payment-rules-for-better-protection-against-fraud-and-hidden-fees-20261215/)
 - [Parlement européen : accord sur les services de paiement (novembre 2025)](https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees)
 - [Banque de France : rapport 2025 de l'OSMP](https://www.banque-france.fr/system/files/2026-09/Rapport_2025_de_l_OSMP.pdf) et [communiqué de presse](https://www.banque-france.fr/system/files/2026-09/Communique_de_presse_du_rapport_2025.pdf)
-- [Stibbe : ce qui change après l'adoption de la DSP3 et du règlement](https://www.stibbe.com/publications-and-insights/what-changes-now-that-parliament-has-adopted-psd3-and-the-psr)
+- [Stibbe : ce qui change après l'adoption de la DSP3 et du règlement](https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the)
