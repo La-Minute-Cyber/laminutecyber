@@ -20,7 +20,7 @@ Le 10 décembre 2026, Yotpo, qui fournit les avis clients et les programmes de f
 
 Ailleurs, le revendeur japonais Dospara chiffre l'exposition à 907 217 adresses e-mail, pour des commandes passées entre 2015 et novembre 2026. Au Royaume-Uni, Liverpool FC et Wimbledon figurent parmi les organisations touchées, selon SC Media.
 
-![Extrait de l'avis de Yotpo](avis-yotpo.png)
+![Premier paragraphe de l'avis de Yotpo : le 10 décembre 2026, l'entreprise a prévenu ses clients d'affirmations d'un tiers sur un accès à ses données](avis-yotpo.png)
 *L'[avis de sécurité de Yotpo](https://www.yotpo.com/blog/notice-of-security-incident/), mis à jour le 14 décembre 2026.*
 
 ## Ce qu'il faut faire
