@@ -1,5 +1,5 @@
 - fichier: communique-pe.png
-  url: https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/new-eu-payment-rules-for-better-protection-against-fraud-and-hidden-fees
-  texte: "better protection against fraud and hidden fees"
-  hauteur: 460
-  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[class*='consent' i]", "[role='dialog']", "#cookie-policy"]
+  url: https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees
+  texte: "where a scammer pretends to be a PSP employee"
+  hauteur: 300
+  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[class*='consent' i]", "[role='dialog']"]
