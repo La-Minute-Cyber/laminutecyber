@@ -1,8 +1,8 @@
 ---
 title: "Yotpo : l'intrusion chez le prestataire d'avis clients touche Ledger, Darjeeling et d'autres marques"
 coverTitle: "Intrusion chez Yotpo"
-coverKicker: "Avis clients · 10-17 décembre 2026"
-date: 2026-12-17
+coverKicker: "Avis clients · 10-18 décembre 2026"
+date: 2026-12-18
 showHero: False
 tags: ["Yotpo", "Ledger", "Fuite de données", "Sous-traitant", "E-commerce", "Hameçonnage"]
 summary: "Un tiers a eu accès aux données de Yotpo, prestataire d'avis clients et de fidélité pour les boutiques en ligne. Noms, e-mails et détails de commandes de clients de plusieurs marques, dont Ledger et Darjeeling, sont concernés ; le nombre total de personnes n'est pas connu."
