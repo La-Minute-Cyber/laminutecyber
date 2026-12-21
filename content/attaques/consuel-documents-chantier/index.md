@@ -14,7 +14,7 @@ Le CONSUEL, l'organisme qui vise les attestations de conformité des installatio
 
 ## Ce qui a été copié
 
-Les documents contiennent l'adresse du logement ou du chantier, le numéro de point de livraison (PDL) et le numéro de raccordement, ainsi que le nom, le prénom et les coordonnées du client et/ou de l'installateur. À ce stade de ses investigations, le CONSUEL estime que les documents n'ont été ni modifiés ni supprimés , et il n'y a identifié aucune donnée bancaire, pièce d'identité ou mot de passe.
+Les documents contiennent l'adresse du logement ou du chantier, le numéro de point de livraison (PDL) et le numéro de raccordement, ainsi que le nom, le prénom et les coordonnées du client et/ou de l'installateur. À ce stade de ses investigations, le CONSUEL estime que les documents n'ont été ni modifiés ni supprimés, et il n'y a identifié aucune donnée bancaire, pièce d'identité ou mot de passe.
 
 ![Schéma en quatre étapes : le dossier déposé par l'installateur, la copie des documents, le rôle du numéro de PDL, puis les démarchages frauduleux possibles](mecanisme.png)
 
