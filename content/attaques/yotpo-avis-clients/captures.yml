@@ -1,0 +1,5 @@
+- fichier: avis-yotpo.png
+  url: https://www.yotpo.com/blog/notice-of-security-incident/
+  texte: "third-party claims"
+  hauteur: 360
+  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[id*='onetrust' i]", "[class*='consent' i]", "[role='dialog']", "a[href*='demo' i]", "div:has(> a[href*='demo' i])", "div:has(> div > a[href*='demo' i])", "[class*='sticky-cta' i]", "[class*='bottom-bar' i]"]
