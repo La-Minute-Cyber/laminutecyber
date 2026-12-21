@@ -20,9 +20,6 @@ Selon l'Observatoire de la sécurité des moyens de paiement, la fraude par mani
 
 Dans ce type d'arnaque, l'escroc pousse le client à autoriser lui-même le paiement, décrit le Parlement. Avec le nouveau règlement, si un fraudeur se fait passer pour le prestataire de paiement du client, ce prestataire doit rembourser la totalité du montant, à deux conditions : le client a prévenu rapidement son prestataire et signalé la fraude à la police. Selon Stibbe, la banque a 15 jours ouvrables pour rembourser ou justifier son refus, et c'est à elle de prouver une fraude ou une négligence grave du client.
 
-![Extrait du communiqué du Parlement européen du 15 décembre 2026](communique-pe.png)
-*Le [communiqué du Parlement européen](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/new-eu-payment-rules-for-better-protection-against-fraud-and-hidden-fees) du 15 décembre 2026.*
-
 Les plateformes en ligne prévenues d'un contenu frauduleux qui ne le retirent pas devront indemniser les prestataires qui ont remboursé leurs clients. Les frais devront aussi être affichés avant chaque paiement.
 
 ## Ce qui ne change pas encore

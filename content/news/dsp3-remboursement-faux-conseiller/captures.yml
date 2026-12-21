@@ -1,5 +1,0 @@
-- fichier: communique-pe.png
-  url: https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees
-  texte: "where a scammer pretends to be a PSP employee"
-  hauteur: 300
-  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[class*='consent' i]", "[role='dialog']"]
