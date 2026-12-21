@@ -26,6 +26,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [Loi Résilience : le Parlement adopte la transposition de NIS 2, avec deux ans de retard](https://laminutecyber.fr/news/loi-resilience-nis2-adoptee/) : Le Sénat a adopté le 15 décembre le texte de compromis du projet de loi Résilience, après l'Assemblée la veille. Il transpose la directive NIS 2 et étend les obligations de cybersécurité à quelque 15 000 entités et près de 1 500 collectivités. Reste la promulgation, puis les décrets. — 2026-12-15
 
 
+- [Faux conseiller bancaire : le Parlement européen adopte le remboursement des victimes, pas avant fin 2028](https://laminutecyber.fr/news/dsp3-remboursement-faux-conseiller/) : Le 15 décembre, le Parlement européen a approuvé le règlement sur les services de paiement et la DSP3. Quand un escroc se fait passer pour la banque, celle-ci devra rembourser la victime qui a prévenu sa banque et porté plainte. Les règles ne s'appliqueront pas avant fin 2028. — 2026-12-15
+
+
 - [Londres accuse Moscou d'une cyberattaque inédite contre son secteur énergétique](https://laminutecyber.fr/news/londres-accuse-moscou/) : Le 14 décembre 2026, Londres a attribué au Centre 16 du FSB une cyberattaque menée en juin contre une cible de son secteur énergétique, la première opération offensive connue menée par l'État russe contre le Royaume-Uni. Selon Downing Street, l'impact a été limité ; Moscou dément. — 2026-12-14
 
 
@@ -33,9 +36,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Black-out du 17 novembre : une rumeur virale démentie, un exercice national prévu en 2027](https://laminutecyber.fr/news/france-black-out-simulation/) : Le 17 novembre 2026, une rumeur virale annonçait un black-out mondial de 90 jours ; les vérificateurs la démentent le jour même. La France prépare bien un exercice national de simulation de panne électrique, une simulation sur table située au second semestre 2027 selon le SGDSN. — 2026-11-17
-
-
-- [Rapport ESET : les groupes APT étatiques, entre espionnage et destruction](https://laminutecyber.fr/news/eset-rapport-apt/) : Le rapport d'ESET sur l'activité des groupes APT entre avril et septembre 2026 documente la première cyberattaque destructive menée en Europe par un groupe aligné sur la Biélorussie, dans un paysage dominé par la Chine, la Russie et la Corée du Nord. — 2026-11-09
 
 
 
@@ -72,6 +72,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [CONSUEL : des documents de chantier de cinq ans d'installations électriques copiés par un tiers](https://laminutecyber.fr/attaques/consuel-documents-chantier/) : Le CONSUEL, qui vise l'attestation de conformité des installations électriques, a détecté le 16 décembre un accès non autorisé à son espace en ligne. Des documents de chantier déposés entre octobre 2021 et décembre 2026 ont été copiés : adresses, numéros de compteur, noms et coordonnées. — 2026-12-19
 
 
+- [Yotpo : l'intrusion chez le prestataire d'avis clients touche Ledger, Darjeeling et d'autres marques](https://laminutecyber.fr/attaques/yotpo-avis-clients/) : Un tiers a eu accès aux données de Yotpo, prestataire d'avis clients et de fidélité pour les boutiques en ligne. Noms, e-mails et détails de commandes de clients de plusieurs marques, dont Ledger et Darjeeling, sont concernés ; le nombre total de personnes n'est pas connu. — 2026-12-18
+
+
 - [GESBAC : intrusion chez l'hébergeur d'un logiciel de gestion des déchets, 49 collectivités concernées](https://laminutecyber.fr/attaques/gesbac-dechets/) : Les 10 et 11 décembre, des attaquants ont accédé aux serveurs de GESBAC, qui héberge le logiciel de gestion des déchets de 49 collectivités. Identités, coordonnées, passages en déchèterie et plaques d'immatriculation ont pu être consultés ; aucun vol n'est constaté à ce stade. — 2026-12-18
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Ardian confirme un incident de cybersécurité et coupe sa plateforme investisseurs](https://laminutecyber.fr/attaques/ardian-incident/) : Le 17 décembre 2026, le groupe de capital-investissement Ardian confirme à l'AFP un « incident majeur de cybersécurité » et coupe par précaution sa plateforme investisseurs Trustview. La veille, le groupe WhiteArmor revendiquait le vol de 581 Go de données et réclamait 10 millions de dollars de rançon, des chiffres non confirmés par Ardian. — 2026-12-17
-
-
-- [Pologne : une cyberattaque destructive frappe le réseau électrique en plein hiver](https://laminutecyber.fr/attaques/pologne-reseau-electrique/) : Le 29 décembre 2025, une cyberattaque coordonnée et destructive vise plus de 30 parcs renouvelables polonais et une centrale de cogénération, sans couper la production. Révélée mi-janvier, elle est attribuée en juillet 2026 par Londres et l'UE au Centre 16 du FSB. — 2026-12-14
 
 
 

@@ -53,6 +53,52 @@ Les installateurs sont aussi exposés : selon l'avis, leurs coordonnées peuvent
 ---
 
 
+## Yotpo : l'intrusion chez le prestataire d'avis clients touche Ledger, Darjeeling et d'autres marques
+
+- URL canonique : <https://laminutecyber.fr/attaques/yotpo-avis-clients/>
+- Date de publication : 2026-12-18
+- Dernière modification : 2026-12-21
+- Rubrique : attaques
+- Mots-clés : Yotpo, Ledger, Fuite de données, Sous-traitant, E-commerce, Hameçonnage
+
+
+Un tiers a eu accès aux données de Yotpo, prestataire d'avis clients et de fidélité pour les boutiques en ligne. Noms, e-mails et détails de commandes de clients de plusieurs marques, dont Ledger et Darjeeling, sont concernés ; le nombre total de personnes n'est pas connu.
+
+
+
+
+Le 10 décembre 2026, Yotpo, qui fournit les avis clients et les programmes de fidélité de boutiques en ligne, a prévenu ses clients qu'un tiers affirmait avoir eu accès à ses données. Dans un avis signé de son PDG, l'entreprise confirme un accès non autorisé et indique que, selon la boutique, il porte sur les noms, adresses e-mail, numéros de téléphone et détails des commandes et des produits. Le 14 décembre, Yotpo annonce que l'accès est contenu. Ni le nombre de boutiques touchées ni celui des personnes n'est publié.
+
+![Schéma en quatre étapes : Yotpo, l'intrusion, les marques qui préviennent leurs clients, puis le risque de messages frauduleux](cascade.png)
+
+### Une intrusion, des alertes en cascade
+
+À partir du 12 décembre, Yotpo a envoyé à chaque boutique concernée un rapport sur ses propres clients. Ledger, le fabricant français de portefeuilles de cryptomonnaies, indique à ses clients, selon Decrypt, que leur nom, leur e-mail et des données de commande (date, numéro, produit) peuvent être concernés, sans données de paiement. Toujours selon la presse spécialisée, Ledger a suspendu son intégration avec Yotpo et notifié la CNIL. La marque de lingerie Darjeeling a aussi prévenu ses clientes, selon la presse juridique.
+
+Ailleurs, le revendeur japonais Dospara chiffre l'exposition à 907 217 adresses e-mail, pour des commandes passées entre 2015 et novembre 2026. Au Royaume-Uni, Liverpool FC et Wimbledon figurent parmi les organisations touchées, selon SC Media.
+
+![Premier paragraphe de l'avis de Yotpo : le 10 décembre 2026, l'entreprise a prévenu ses clients d'affirmations d'un tiers sur un accès à ses données](avis-yotpo.png)
+*L'[avis de sécurité de Yotpo](https://www.yotpo.com/blog/notice-of-security-incident/), mis à jour le 14 décembre 2026.*
+
+### Ce qu'il faut faire
+
+Un e-mail qui cite le bon produit et la bonne date de commande inspire confiance : c'est le risque principal. Ne cliquez pas sur un lien de « mise à jour » ou de « vérification » reçu par e-mail, allez sur le site de la marque en tapant son adresse. Pour les clients de Ledger : ni l'appareil ni la phrase de récupération ne sont en cause, et Ledger ne demande jamais cette phrase, ni par e-mail ni par téléphone.
+
+Côté boutiques, Yotpo recommande de renouveler les clés API utilisées avec son service. La liste des marques concernées en France, elle, ne se reconstitue pour l'instant qu'au fil des e-mails reçus par leurs clients.
+
+### Sources
+
+- [Yotpo : Notice of Security Incident](https://www.yotpo.com/blog/notice-of-security-incident/)
+- [Thirdwave (Dospara) : avis du 16 décembre 2026](https://www.dospara.co.jp/event/info-261216.html)
+- [Decrypt : e-mail de Ledger à ses clients](https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach)
+- [Crypto Briefing : Ledger suspend son intégration Yotpo](https://cryptobriefing.com/ledger-suspends-yotpo-integration-data-breach/)
+- [Leto : Darjeeling et les marques françaises concernées](https://www.leto.legal/news/yotpo-cyberattaque-avis-clients-donnees-commandes-marques-darjeeling-2026)
+- [SC Media : Liverpool FC et Wimbledon touchés](https://www.scworld.com/brief/liverpool-fc-and-wimbledon-among-entities-impacted-by-yotpo-data-breach)
+
+
+---
+
+
 ## Noyau Linux : Project Zero déclenche la faille TCP CVE-2026-98432 sans MPTCP
 
 - URL canonique : <https://laminutecyber.fr/vulnerabilit%C3%A9s/linux-tcp-cve-2026-98432/>
@@ -379,6 +425,49 @@ La loi doit encore être promulguée, après une éventuelle saisine du Conseil 
 - [Sénat : scrutin n° 263 du 15 décembre 2026](https://www.senat.fr/scrutin-public/2026/scr2026-263.html)
 - [Sénat : synthèse du rapport n° 393 (périmètre)](https://www.senat.fr/rap/l24-393/l24-393-syn.pdf)
 - [IT-Connect : ce que contient le texte adopté](https://www.it-connect.fr/nis-2-loi-resilience-adoptee/)
+
+
+---
+
+
+## Faux conseiller bancaire : le Parlement européen adopte le remboursement des victimes, pas avant fin 2028
+
+- URL canonique : <https://laminutecyber.fr/news/dsp3-remboursement-faux-conseiller/>
+- Date de publication : 2026-12-15
+- Dernière modification : 2026-12-21
+- Rubrique : news
+- Mots-clés : Fraude bancaire, Faux conseiller, Union européenne, DSP3, Paiements, Réglementation
+
+
+Le 15 décembre, le Parlement européen a approuvé le règlement sur les services de paiement et la DSP3. Quand un escroc se fait passer pour la banque, celle-ci devra rembourser la victime qui a prévenu sa banque et porté plainte. Les règles ne s'appliqueront pas avant fin 2028.
+
+
+
+
+Le mardi 15 décembre 2026, le Parlement européen a approuvé le règlement sur les services de paiement et la troisième directive sur les services de paiement (DSP3). Le Conseil avait arrêté sa position en octobre : selon le cabinet d'avocats Stibbe, ce vote achève l'adoption des deux textes. Une mesure vise directement l'arnaque au faux conseiller bancaire : quand l'escroc se fait passer pour la banque, celle-ci devra rembourser la victime.
+
+![Graphique en barres : fraude par manipulation en France, de 269 millions d'euros en 2021 à 516 millions en 2025](fraude-manipulation.png)
+
+Selon l'Observatoire de la sécurité des moyens de paiement, la fraude par manipulation, dont le faux conseiller est la forme la plus fréquente, a atteint 516 millions d'euros en 2025, soit 41,6 % de la fraude aux paiements.
+
+### Ce qui change
+
+Dans ce type d'arnaque, l'escroc pousse le client à autoriser lui-même le paiement, décrit le Parlement. Avec le nouveau règlement, si un fraudeur se fait passer pour le prestataire de paiement du client, ce prestataire doit rembourser la totalité du montant, à deux conditions : le client a prévenu rapidement son prestataire et signalé la fraude à la police. Selon Stibbe, la banque a 15 jours ouvrables pour rembourser ou justifier son refus, et c'est à elle de prouver une fraude ou une négligence grave du client.
+
+Les plateformes en ligne prévenues d'un contenu frauduleux qui ne le retirent pas devront indemniser les prestataires qui ont remboursé leurs clients. Les frais devront aussi être affichés avant chaque paiement.
+
+### Ce qui ne change pas encore
+
+Le règlement entrera en vigueur 20 jours après sa publication au Journal officiel de l'UE et s'appliquera 21 mois plus tard : pas avant fin 2028 ou début 2029, selon Stibbe. Les autres escroqueries où la victime paie elle-même, comme les faux placements, ne sont pas couvertes.
+
+D'ici là, le réflexe reste le même. Comme le rappelle l'Observatoire, une banque n'a jamais besoin de demander à son client quelque manœuvre que ce soit pour arrêter un paiement suspecté d'être frauduleux. Raccrochez et rappelez le numéro inscrit au dos de votre carte. Notre article sur [l'arnaque au faux conseiller](/histoires/fraude-conseiller/) détaille le scénario.
+
+### Sources
+
+- [Parlement européen : communiqué du 15 décembre 2026, repris par Mondo Visione](https://mondovisione.com/media-and-resources/news/new-eu-payment-rules-for-better-protection-against-fraud-and-hidden-fees-20261215/)
+- [Parlement européen : accord sur les services de paiement (novembre 2025)](https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees)
+- [Banque de France : rapport 2025 de l'OSMP](https://www.banque-france.fr/system/files/2026-09/Rapport_2025_de_l_OSMP.pdf) et [communiqué de presse](https://www.banque-france.fr/system/files/2026-09/Communique_de_presse_du_rapport_2025.pdf)
+- [Stibbe : ce qui change après l'adoption de la DSP3 et du règlement](https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the)
 
 
 ---
