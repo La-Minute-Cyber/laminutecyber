@@ -69,6 +69,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [CONSUEL : des documents de chantier de cinq ans d'installations électriques copiés par un tiers](https://laminutecyber.fr/attaques/consuel-documents-chantier/) : Le CONSUEL, qui vise l'attestation de conformité des installations électriques, a détecté le 16 décembre un accès non autorisé à son espace en ligne. Des documents de chantier déposés entre octobre 2021 et décembre 2026 ont été copiés : adresses, numéros de compteur, noms et coordonnées. — 2026-12-19
+
+
 - [GESBAC : intrusion chez l'hébergeur d'un logiciel de gestion des déchets, 49 collectivités concernées](https://laminutecyber.fr/attaques/gesbac-dechets/) : Les 10 et 11 décembre, des attaquants ont accédé aux serveurs de GESBAC, qui héberge le logiciel de gestion des déchets de 49 collectivités. Identités, coordonnées, passages en déchèterie et plaques d'immatriculation ont pu être consultés ; aucun vol n'est constaté à ce stade. — 2026-12-18
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Pologne : une cyberattaque destructive frappe le réseau électrique en plein hiver](https://laminutecyber.fr/attaques/pologne-reseau-electrique/) : Le 29 décembre 2025, une cyberattaque coordonnée et destructive vise plus de 30 parcs renouvelables polonais et une centrale de cogénération, sans couper la production. Révélée mi-janvier, elle est attribuée en juillet 2026 par Londres et l'UE au Centre 16 du FSB. — 2026-12-14
-
-
-- [Gironde Numérique et Mégalis Bretagne : les outils mutualisés des collectivités touchés](https://laminutecyber.fr/attaques/gironde-megalis/) : Le 4 décembre, une intrusion chez Gironde Numérique a conduit à suspendre quatre services mutualisés (Podoc, Visa, SignClic, ComClic). Le 7 décembre, Mégalis Bretagne annonçait une fuite de données sur un environnement de préproduction. Deux opérateurs mutualisés touchés en trois jours, sans que l'ampleur des vols de données soit confirmée. — 2026-12-07
 
 
 
