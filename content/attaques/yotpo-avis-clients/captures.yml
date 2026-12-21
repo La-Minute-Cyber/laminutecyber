@@ -2,4 +2,4 @@
   url: https://www.yotpo.com/blog/notice-of-security-incident/
   texte: "Notice of Security Incident"
   hauteur: 560
-  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[id*='onetrust' i]", "[class*='consent' i]", "[role='dialog']", "header", "nav", "[class*='sticky' i]", "[class*='cta' i]", "[class*='demo' i]"]
+  masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[id*='onetrust' i]", "[class*='consent' i]", "[role='dialog']", "[class*='sticky' i]", "[class*='cta' i]", "[class*='demo' i]"]
