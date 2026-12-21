@@ -27,9 +27,9 @@ Le CONSUEL ne dit pas combien de personnes sont concernées. Pour l'ordre de gra
 
 Le numéro de PDL, à 14 chiffres, identifie le compteur et sert à souscrire un contrat ou à changer de fournisseur. Avec l'adresse et le nom, il rend crédible un faux technicien à la porte ou un faux conseiller en énergie : ce sont les risques que cite le CONSUEL.
 
-Le CONSUEL ne demande jamais de coordonnées bancaires ni d'identifiants par e-mail, SMS ou téléphone. En cas de visite ou d'appel douteux, rappelez vous-même votre installateur ou le CONSUEL, au numéro que vous connaissez. Un SMS suspect se transfère au 33 700, et cybermalveillance.gouv.fr aide les victimes. Les questions sur vos données vont à dpo@consuel.com.
+Le CONSUEL ne demande jamais de coordonnées bancaires ni d'identifiants par e-mail, SMS ou téléphone. En cas de visite ou d'appel douteux, rappelez vous-même votre installateur ou le CONSUEL, au numéro que vous connaissez. Un SMS suspect se transfère au 33700, et cybermalveillance.gouv.fr aide les victimes. Les questions sur vos données vont à dpo@consuel.com.
 
-Les installateurs sont aussi concernés : leurs coordonnées figurent dans les documents copiés. Ils peuvent relayer ces consignes aux clients dont ils ont déposé le dossier depuis octobre 2021.
+Les installateurs sont aussi exposés : selon l'avis, leurs coordonnées peuvent figurer dans les documents copiés. Ils peuvent relayer ces consignes aux clients dont ils ont déposé le dossier depuis octobre 2021.
 
 ## Sources
 
