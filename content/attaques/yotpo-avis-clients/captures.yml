@@ -1,5 +1,4 @@
 - fichier: avis-yotpo.png
   url: https://www.yotpo.com/blog/notice-of-security-incident/
   texte: "What happened"
-  jusqua: "What we have done"
   masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[id*='onetrust' i]", "[class*='consent' i]", "[role='dialog']", "header", "nav"]
