@@ -1,5 +1,5 @@
 - fichier: avis-consuel.png
   url: https://www.consuel.com/incident-de-securite/
   texte: "Que s'est-il passé ?"
-  jusqua: "Quels sont les risques ?"
+  jusqua: "Quelles sont les données concernées ?"
   masquer: ["[class*='cookie' i]", "[id*='cookie' i]", "[class*='consent' i]", "[id*='axeptio' i]", "[id*='tarteaucitron' i]", "[role='dialog']"]
