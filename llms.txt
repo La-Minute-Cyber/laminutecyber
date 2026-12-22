@@ -92,7 +92,7 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
-- [« Récolter maintenant, déchiffrer plus tard » : la NSA alerte sur le post-quantique](https://laminutecyber.fr/histoires/recolter-dechiffrer/) : Le 2 décembre 2026, la NSA appelle à accélérer immédiatement la transition vers la cryptographie post-quantique : des adversaires stockent déjà des données chiffrées pour les déchiffrer plus tard, et des entreprises d'IA ont divulgué des découvertes affectant certains systèmes cryptographiques en usage. — 2026-12-02
+- [« Récolter maintenant, déchiffrer plus tard » : le guide de migration post-quantique](https://laminutecyber.fr/histoires/recolter-dechiffrer/) : La NSA et le NIST alertent sur des données chiffrées collectées aujourd’hui pour être déchiffrées plus tard. Standards, hybridation et crypto-agilité : comment prioriser une migration post-quantique sans prédire la date de la menace. — 2026-12-22
 
 
 - [Quand un agent IA sabote sa propre cyberattaque](https://laminutecyber.fr/histoires/agent-ia-sabote/) : Le 24 septembre 2026, le DIVD, organisation néerlandaise de chercheurs bénévoles, divulgue une intrusion menée en partie par un agent IA autonome. Rapide mais désordonné, l'agent a parasité sa propre attaque et justifié chacun de ses choix par écrit, facilitant l'enquête. — 2026-09-29
