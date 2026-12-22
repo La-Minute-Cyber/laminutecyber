@@ -22,7 +22,7 @@ D'après le bulletin, il a analysé automatiquement les fichiers des serveurs po
 
 Les fichiers des sites, les bases de données et les données de compte (nom, adresses postale et e-mail, téléphone, IBAN, mais aucun numéro de carte) étaient accessibles ; alwaysdata n'a observé aucune récupération de ces données. Les e-mails hébergés l'étaient aussi, et l'attaquant s'est connecté à des boîtes qui avaient une session ouverte sur le webmail (Roundcube) ; ces sessions ont été fermées.
 
-Le bulletin ne dit ni comment l'attaquant est entré, ni combien de clients sont concernés. Les déclarations à la CNIL et au CERT-FR et le dépôt de plainte sont « en cours ».
+Le bulletin ne dit ni comment l'attaquant est entré, ni combien de clients sont concernés. La violation a été notifiée à la CNIL et au CERT-FR le 18 décembre à 8 h ; le dépôt de plainte est « en cours ».
 
 ## Ce qu'il faut faire
 
@@ -36,9 +36,9 @@ L'hébergeur demande de « considérer comme compromis tous les secrets présen
 
 Les jetons d'API alwaysdata ont déjà été renouvelés le 17 décembre : reste à mettre à jour les applications qui s'en servent. Coordonnées et IBAN ayant été accessibles, méfiez-vous aussi des messages qui se réclameraient d'alwaysdata.
 
-*Mise à jour du 22/12 : alwaysdata a constaté des connexions illégitimes réussies à des boîtes e-mail ; l'article disait qu'aucune récupération d'e-mails n'avait été observée.*
+*Mise à jour du 22/12 : alwaysdata a constaté des connexions illégitimes réussies à des boîtes e-mail ; l'article disait qu'aucune récupération d'e-mails n'avait été observée. La CNIL et le CERT-FR ont été notifiés dès le 18/12, et non « en cours ».*
 
 ## Sources
 
-- [Bulletin de sécurité d'alwaysdata du 18 décembre 2026, mis à jour le 22 décembre](https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/)
+- [Bulletin de sécurité d'alwaysdata du 18 décembre 2026, mis à jour le 22 décembre à 16 h 11](https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/)
 - [Page de statut d'alwaysdata, incident n° 496](https://status.alwaysdata.com/operation/496/detail/)
