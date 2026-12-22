@@ -69,6 +69,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [Ivanti suspend son service ITSM dans le cloud : des secrets d'intégration volés utilisés contre Microsoft 365](https://laminutecyber.fr/attaques/ivanti-itsm-cloud-suspendu/) : Ivanti a suspendu le 21 décembre son service de gestion des services informatiques dans le cloud. Une base de secrets confiés par ses clients a été consultée, et ces secrets ont servi à se connecter à des environnements Microsoft 365. — 2026-12-21
+
+
 - [CONSUEL : des documents de chantier de cinq ans d'installations électriques copiés par un tiers](https://laminutecyber.fr/attaques/consuel-documents-chantier/) : Le CONSUEL, qui vise l'attestation de conformité des installations électriques, a détecté le 16 décembre un accès non autorisé à son espace en ligne. Des documents de chantier déposés entre octobre 2021 et décembre 2026 ont été copiés : adresses, numéros de compteur, noms et coordonnées. — 2026-12-19
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [alwaysdata : un attaquant 30 heures dans l'infrastructure de l'hébergeur, les secrets des clients extraits](https://laminutecyber.fr/attaques/alwaysdata-intrusion/) : L'hébergeur français alwaysdata a confirmé le 18 décembre qu'un attaquant a eu accès à toute son infrastructure pendant environ 30 heures, les 15 et 16 décembre. Il a extrait les secrets trouvés sur les serveurs : mots de passe, clés SSH, jetons d'API. Tous les clients doivent les changer. — 2026-12-18
-
-
-- [HashiCorp HCP Terraform : anatomie d’une alerte supply chain](https://laminutecyber.fr/attaques/hashicorp-hcp-terraform/) : HashiCorp a suspendu HCP Terraform après une activité malveillante sur sa CI et un usage suspect de jetons clients. Au 17 décembre, l’entreprise ne trouve aucune preuve d’accès aux données clientes par compromission de la plateforme ; les clients notifiés sont invités à mener leurs investigations. — 2026-12-17
 
 
 
