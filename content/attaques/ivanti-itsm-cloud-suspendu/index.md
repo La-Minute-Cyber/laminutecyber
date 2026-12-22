@@ -11,15 +11,15 @@ authors:
     - "gabin"
 ---
 
-Le 21 décembre à 3 h 22 UTC, Ivanti a suspendu son service IT Service Management (ITSM) hébergé dans le cloud, un outil de service desk utilisé par des directions informatiques, « pour contenir un incident de sécurité ». Selon l'avis client de l'éditeur, cité par la société de sécurité Nomios, une base de données contenant les identifiants que les clients avaient confiés au service a été consultée, et certains ont été utilisés contre un nombre limité d'environnements clients. Aucune date de reprise n'est annoncée.
+Le 21 décembre à 3 h 22 UTC, Ivanti a suspendu son outil de service desk IT Service Management (ITSM) hébergé dans le cloud, « pour contenir un incident de sécurité ». Selon l'avis client de l'éditeur, cité par la société de sécurité Nomios, une base de données contenant les identifiants que les clients avaient confiés au service a été consultée, et certains ont été utilisés contre un nombre limité d'environnements clients. Aucune date de reprise n'est annoncée.
 
 ![Chronologie de l'incident Ivanti ITSM du 17 au 21 décembre 2026](chronologie.png)
 
 ## Des connexions sans mot de passe ni MFA
 
-Ces identifiants sont ceux des intégrations : les liens qui permettent au service desk de lire une boîte mail ou d'interroger l'annuaire de l'entreprise. Une intégration se connecte comme une application, avec son propre secret. Celui qui détient ce secret s'authentifie donc sans mot de passe d'utilisateur ni double authentification, avec tous les droits accordés à l'application.
+Ces identifiants sont ceux des intégrations, qui permettent au service desk de lire une boîte mail ou d'interroger l'annuaire de l'entreprise. Une intégration se connecte comme une application, avec son propre secret. Qui détient ce secret s'authentifie donc sans mot de passe d'utilisateur ni double authentification, avec tous les droits accordés à l'application.
 
-C'est ce que Nomios a observé à partir du 20 décembre vers 1 h 38 UTC : des tentatives, puis des connexions réussies, sur des applications Microsoft Entra liées à Ivanti, suivies de requêtes Microsoft Graph sur l'annuaire et les ressources accessibles. Selon Nomios, Ivanti attribue l'attaque à des outils automatisés à base d'IA, dont un nommé ARTEX, qui détournent des fonctions légitimes du produit, et ne croit pas à l'exploitation d'une faille inconnue. Ivanti a publié treize adresses IP liées à l'activité.
+C'est ce que Nomios a observé à partir du 20 décembre vers 1 h 38 UTC : des tentatives échouées et des connexions réussies sur des applications Microsoft Entra liées à Ivanti, suivies de requêtes Microsoft Graph sur l'annuaire et les ressources accessibles. Selon Nomios, Ivanti attribue l'attaque à des outils automatisés à base d'IA, dont un nommé ARTEX, qui détournent des fonctions légitimes du produit, et ne croit pas à l'exploitation d'une faille inconnue. Ivanti a publié treize adresses IP liées à l'activité.
 
 ![Page de statut d'Ivanti Cloud annonçant la suspension du service ITSM](statut-ivanti.png)
 *La [page de statut d'Ivanti Cloud](https://status.ivanticloud.com/incidents/7s1snlgcr914), incident ouvert le 21 décembre 2026.*
