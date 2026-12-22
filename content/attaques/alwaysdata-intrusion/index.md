@@ -20,7 +20,7 @@ Le 18 décembre, l'hébergeur français alwaysdata a publié un bulletin de séc
 
 D'après le bulletin, il a analysé automatiquement les fichiers des serveurs pour y repérer des mots de passe, des clés SSH et des jetons d'API, puis les a extraits. L'hébergeur précise que « de façon ciblée » désigne le type de données recherché, et non certains clients plus que d'autres.
 
-Les fichiers des sites, les bases de données, les e-mails hébergés et les données de compte (nom, adresses postale et e-mail, téléphone, IBAN, mais aucun numéro de carte) étaient accessibles ; alwaysdata n'a observé aucune récupération de ces données.
+Les fichiers des sites, les bases de données et les données de compte (nom, adresses postale et e-mail, téléphone, IBAN, mais aucun numéro de carte) étaient accessibles ; alwaysdata n'a observé aucune récupération de ces données. Les e-mails hébergés l'étaient aussi, et l'attaquant s'est connecté à des boîtes qui avaient une session ouverte sur le webmail (Roundcube) ; ces sessions ont été fermées.
 
 Le bulletin ne dit ni comment l'attaquant est entré, ni combien de clients sont concernés. Les déclarations à la CNIL et au CERT-FR et le dépôt de plainte sont « en cours ».
 
@@ -29,14 +29,16 @@ Le bulletin ne dit ni comment l'attaquant est entré, ni combien de clients sont
 L'hébergeur demande de « considérer comme compromis tous les secrets présents sur nos serveurs » :
 
 - changer le mot de passe du compte alwaysdata et activer la double authentification ;
-- renouveler les mots de passe des bases de données, des comptes SSH et FTP et des boîtes e-mail ;
+- renouveler les mots de passe des bases de données, des comptes SSH et FTP et des boîtes e-mail, compromis malgré leur hachage selon l'hébergeur ;
 - remplacer les clés SSH ;
 - changer les secrets des applications : fichiers de configuration, variables d'environnement, clés de services tiers ;
 - vérifier l'intégrité des fichiers et des bases sur la période de l'intrusion.
 
-Les jetons d'API alwaysdata ont déjà été renouvelés le 17 décembre : reste à mettre à jour les applications qui s'en servent. Une clé de service tiers volée donne accès à ce service, c'est donc chez lui qu'il faut la changer. Coordonnées et IBAN ayant été accessibles, méfiez-vous aussi des messages qui se réclameraient d'alwaysdata.
+Les jetons d'API alwaysdata ont déjà été renouvelés le 17 décembre : reste à mettre à jour les applications qui s'en servent. Coordonnées et IBAN ayant été accessibles, méfiez-vous aussi des messages qui se réclameraient d'alwaysdata.
+
+*Mise à jour du 22/12 : alwaysdata a constaté des connexions illégitimes réussies à des boîtes e-mail ; l'article disait qu'aucune récupération d'e-mails n'avait été observée.*
 
 ## Sources
 
-- [Bulletin de sécurité d'alwaysdata du 18 décembre 2026](https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/)
+- [Bulletin de sécurité d'alwaysdata du 18 décembre 2026, mis à jour le 22 décembre](https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/)
 - [Page de statut d'alwaysdata, incident n° 496](https://status.alwaysdata.com/operation/496/detail/)
