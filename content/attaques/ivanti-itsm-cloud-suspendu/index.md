@@ -17,7 +17,7 @@ Le 21 décembre à 3 h 22 UTC, Ivanti a suspendu son outil de service desk IT Se
 
 ## Des connexions sans mot de passe ni MFA
 
-Ces identifiants sont ceux des intégrations, qui permettent au service desk de lire une boîte mail ou d'interroger l'annuaire de l'entreprise. Une intégration se connecte comme une application, avec son propre secret. Qui détient ce secret s'authentifie donc sans mot de passe d'utilisateur ni double authentification, avec tous les droits accordés à l'application.
+Ces identifiants sont ceux des intégrations, qui permettent au service desk de lire une boîte mail ou d'interroger l'annuaire. Chacune se connecte comme une application, avec son propre secret : qui le détient s'authentifie sans mot de passe ni double authentification, avec tous les droits de l'application.
 
 C'est ce que Nomios a observé à partir du 20 décembre vers 1 h 38 UTC : des connexions, échouées ou réussies, sur des applications Microsoft Entra liées à Ivanti, puis des requêtes Microsoft Graph sur l'annuaire et les ressources accessibles. Selon Nomios, Ivanti attribue l'attaque à des outils automatisés à base d'IA, dont un nommé ARTEX, qui détournent des fonctions légitimes du produit, et ne croit pas à l'exploitation d'une faille inconnue.
 
@@ -26,15 +26,15 @@ C'est ce que Nomios a observé à partir du 20 décembre vers 1 h 38 UTC : des c
 
 ## Ce qu'il faut faire
 
-Selon The Hacker News, Ivanti demande désormais à ses clients de renouveler tous les identifiants confiés au service, messagerie et gestion des identités en premier. Côté Microsoft 365, Nomios recommande de :
+Ivanti demande désormais de renouveler tous les identifiants confiés au service, messagerie et identités d'abord, selon The Hacker News. Côté Microsoft 365, Nomios recommande de :
 
 - lister les applications Entra liées à Ivanti et leurs droits, en particulier `Mail.ReadWrite`, `Mail.Send`, `User.Read.All` et `Directory.Read.All` ;
-- renouveler leurs secrets, vérifier que les anciens ne fonctionnent plus et qu'aucun secret n'a été ajouté à leur insu ;
+- renouveler leurs secrets et vérifier que les anciens ne fonctionnent plus (Microsoft conseille aussi de chercher les secrets ajoutés à leur insu) ;
 - chercher dans les journaux de connexion des principaux de service les connexions inhabituelles, puis ce qu'elles ont fait dans Microsoft Graph et Exchange.
 
 Reste à savoir combien de clients ont vu leurs données consultées : selon The Hacker News, Ivanti dit n'en connaître qu'une poignée, prévenus directement. L'attribution à un outil automatisé rejoint [le rapport publié le même jour par le CERT-FR](https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/), qui constate une hausse des compromissions de masse facilitées par l'IA agentique.
 
-*Mise à jour du 22/12 : selon The Hacker News, Microsoft attribue l'activité à une campagne qu'il nomme Storm-3429, active depuis le 19 décembre ; Ivanti demande désormais de renouveler tous les secrets confiés au service.*
+*Mise à jour du 22/12 : selon The Hacker News, Microsoft suit l'activité, active depuis le 19 décembre, sous le nom Storm-3429. Ivanti dit avoir reçu des signalements de tentatives avec les identifiants volés de la part de centaines de clients.*
 
 ## Sources
 
