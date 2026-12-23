@@ -11,7 +11,7 @@ Ce fichier contient le Markdown source de tous les articles publiés, du plus r�
 
 - URL canonique : <https://laminutecyber.fr/histoires/recolter-dechiffrer/>
 - Date de publication : 2026-12-22
-- Dernière modification : 2026-12-22
+- Dernière modification : 2026-12-23
 - Rubrique : histoires
 - Mots-clés : NSA, Cryptographie post-quantique, Chiffrement, NIST, ANSSI, Crypto-agilité, IA
 
@@ -477,7 +477,7 @@ Sans message de votre collectivité, rien ne permet pour l'instant de savoir si 
 
 - URL canonique : <https://laminutecyber.fr/attaques/alwaysdata-intrusion/>
 - Date de publication : 2026-12-18
-- Dernière modification : 2026-12-22
+- Dernière modification : 2026-12-23
 - Rubrique : attaques
 - Mots-clés : alwaysdata, Hébergement, Fuite de données, France, RGPD
 
@@ -526,7 +526,7 @@ Les jetons d'API alwaysdata ont déjà été renouvelés le 17 décembre : reste
 
 - URL canonique : <https://laminutecyber.fr/attaques/hashicorp-hcp-terraform/>
 - Date de publication : 2026-12-17
-- Dernière modification : 2026-12-21
+- Dernière modification : 2026-12-23
 - Rubrique : attaques
 - Mots-clés : HashiCorp, HCP Terraform, Supply chain, CI/CD, Terraform, Jetons API
 
