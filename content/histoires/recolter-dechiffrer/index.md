@@ -5,7 +5,7 @@ coverKicker: "Guide · décembre 2026"
 date: 2026-12-22
 format: "dossier"
 featured: true
-featuredOrder: 3
+featuredOrder: 1
 showHero: False
 tags: ["NSA", "Cryptographie post-quantique", "Chiffrement", "NIST", "ANSSI", "Crypto-agilité", "IA"]
 summary: "La NSA et le NIST alertent sur des données chiffrées collectées aujourd’hui pour être déchiffrées plus tard. Standards, hybridation et crypto-agilité : comment prioriser une migration post-quantique sans prédire la date de la menace."
