@@ -10,15 +10,15 @@ authors:
     - "gabin"
 ---
 
-Le 21 décembre, le CERT-FR a publié un rapport sur les « environnements agentiques offensifs » (EAO), au nom du Centre de coordination des crises cyber (C4) qui réunit l'ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI. Le C4 dit avoir connaissance de plusieurs incidents en France, dans différents secteurs, liés à des outils d'attaque exploitant l'intelligence artificielle. Il observe en 2026, en France comme ailleurs, une hausse des compromissions de masse facilitées par ces outils.
+Le 21 décembre, le CERT-FR a publié un rapport sur les « environnements agentiques offensifs » (EAO), au nom du Centre de coordination des crises cyber (C4) qui réunit l'ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI. Le C4 a connaissance de plusieurs incidents en France, dans différents secteurs, liés à des outils d'attaque exploitant l'intelligence artificielle. Il observe en 2026, en France comme ailleurs, une hausse des compromissions de masse facilitées par ces outils.
 
 ## Des attaques complètes, à la portée de non-experts
 
-Les EAO sont des plateformes de tests d'intrusion automatisée reposant sur l'IA agentique. Le rapport cite Artex, Cairn, PentAGI et Cyberstrike. Diffusées depuis le premier semestre 2026 et adoptées par des acteurs légitimes, elles ont aussi été détournées par des attaquants. Elles combinent modèles de raisonnement, outils offensifs et mémoire partagée pour mener une attaque de bout en bout, à moindre coût.
+Les EAO sont des plateformes de tests d'intrusion automatisée reposant sur l'IA agentique. Le rapport cite Artex, Cairn, PentAGI et Cyberstrike, qui mettent ces attaques à la portée de non-experts. Diffusées depuis le premier semestre 2026 et adoptées par des acteurs légitimes, elles ont aussi été détournées par des attaquants. Elles combinent modèles de raisonnement, outils offensifs et mémoire partagée pour mener une attaque de bout en bout, à moindre coût.
 
 ![Les étapes d'une attaque menée par un environnement agentique offensif](eao.png)
 
-Conséquence : le délai entre un correctif et les premières tentatives d'exploitation se réduit souvent à quelques heures. Pour NemesIIS, la faille d'IIS corrigée le 8 décembre à 19 h, le C4 a observé des tentatives dès 8 h 30 le lendemain. « De tels délais d'exploitation ne permettent pas à ce jour de parer efficacement à ces attaques », écrit-il.
+Autre constat : le délai entre un correctif et les premières tentatives d'exploitation se réduit souvent à quelques heures. Pour NemesIIS (CVE-2026-142748), une faille de .NET Framework exploitable sur les serveurs IIS, corrigée le 8 décembre à 19 h, le C4 a observé des tentatives dès 8 h 30 le lendemain. « De tels délais d'exploitation ne permettent pas à ce jour de parer efficacement à ces attaques », écrit-il.
 
 ![Extrait de la page du rapport CERTFR-2026-CTI-011](rapport-certfr.png)
 *La [page du rapport](https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/) sur le site du CERT-FR.*
@@ -34,10 +34,11 @@ Le C4 appelle à appliquer immédiatement :
 - mettre en place l'authentification multifacteur ;
 - surveiller les flux réseau et les journaux pour repérer des activités inhabituelles.
 
-Il demande aussi de préparer, dans les plans de continuité d'activité, des coupures qui pourraient devenir indispensables. Pour repérer une attaque en cours, il juge l'enchaînement extrêmement rapide des actions comme l'un des marqueurs les plus pertinents à ce jour.
+Il demande aussi de préparer, dans les plans de continuité d'activité, des coupures qui pourraient devenir indispensables. Pour repérer une attaque en cours, l'enchaînement extrêmement rapide des actions est selon lui l'un des marqueurs les plus pertinents.
 
 ## Sources
 
 - [CERT-FR : rapport CERTFR-2026-CTI-011 (PDF)](https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf)
 - [CERT-FR : page du rapport](https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/)
+- [Microsoft : CVE-2026-142748 (NemesIIS)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748)
 - [CERT-FR : retour d'expérience sur les violations de données applicatives, CERTFR-2026-CTI-008 (PDF)](https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-008.pdf)
