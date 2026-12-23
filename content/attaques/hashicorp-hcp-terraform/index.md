@@ -5,7 +5,7 @@ coverKicker: "HCP Terraform · décembre 2026"
 date: 2026-12-17
 format: "dossier"
 featured: true
-featuredOrder: 1
+featuredOrder: 2
 showHero: False
 tags: ["HashiCorp", "HCP Terraform", "Supply chain", "CI/CD", "Terraform", "Jetons API"]
 summary: "HashiCorp a suspendu HCP Terraform après une activité malveillante sur sa CI et un usage suspect de jetons clients. Au 17 décembre, l’entreprise ne trouve aucune preuve d’accès aux données clientes par compromission de la plateforme ; les clients notifiés sont invités à mener leurs investigations."
