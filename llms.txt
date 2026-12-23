@@ -46,6 +46,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [iPhone : Apple corrige une faille de la sauvegarde exploitée dans des attaques ciblées, passez à iOS 27.3.1](https://laminutecyber.fr/vulnerabilit%C3%A9s/apple-ios-mobilebackup-cve-2026-145459/) : Le 21 décembre, Apple a publié iOS et iPadOS 27.3.1 pour corriger CVE-2026-145459, une faille de la sauvegarde (MobileBackup) qui permet d'exécuter du code via une base SQLite piégée. Apple dit qu'elle a pu être exploitée contre des personnes ciblées. — 2026-12-21
+
+
 - [Noyau Linux : Project Zero déclenche la faille TCP CVE-2026-98432 sans MPTCP](https://laminutecyber.fr/vulnerabilit%C3%A9s/linux-tcp-cve-2026-98432/) : Jann Horn, de Google Project Zero, montre qu'une connexion TCP ordinaire et des fragments IP suffisent à atteindre la faille critique CVE-2026-98432 du noyau Linux. Désactiver Multipath TCP ne protège donc pas : seul le noyau corrigé règle le problème. — 2026-12-18
 
 
@@ -56,9 +59,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [« Black October » : PHP2Shell et une semaine de correctifs en urgence](https://laminutecyber.fr/vulnerabilit%C3%A9s/black-october-php2shell/) : Dans la semaine du 19 octobre 2026, surnommée « Black October », PHP corrige en urgence deux failles critiques, le ZDI expose apparemment par erreur des failles du noyau Linux et un CVE touche les appels Signal. Ce qui est confirmé, et ce qui relève du buzz. — 2026-10-23
-
-
-- [eMudhra : des certificats compromis signalés à Mozilla](https://laminutecyber.fr/vulnerabilit%C3%A9s/emudhra-certificats/) : Le 17 octobre, Mozilla a reçu le signalement que les clés privées de huit certificats intermédiaires de l'autorité eMudhra étaient récupérables par n'importe qui. Bloqués en quelques heures et révoqués le lendemain, ils ont poussé Mozilla à retirer le 20 octobre sa confiance dans la racine ECC d'eMudhra — un retrait qu'eMudhra présente comme volontaire et sans lien avec l'incident. — 2026-10-20
 
 
 

@@ -192,6 +192,51 @@ Reste à savoir combien de clients ont vu leurs données consultées : selon The
 ---
 
 
+## iPhone : Apple corrige une faille de la sauvegarde exploitée dans des attaques ciblées, passez à iOS 27.3.1
+
+- URL canonique : <https://laminutecyber.fr/vulnerabilit%C3%A9s/apple-ios-mobilebackup-cve-2026-145459/>
+- Date de publication : 2026-12-21
+- Dernière modification : 2026-12-21
+- Rubrique : vulnerabilités
+- Mots-clés : Apple, iOS, iPadOS, CVE, Zero-day, KEV
+
+
+Le 21 décembre, Apple a publié iOS et iPadOS 27.3.1 pour corriger CVE-2026-145459, une faille de la sauvegarde (MobileBackup) qui permet d'exécuter du code via une base SQLite piégée. Apple dit qu'elle a pu être exploitée contre des personnes ciblées.
+
+
+
+
+Le 21 décembre, Apple a publié iOS 27.3.1 et iPadOS 27.3.1, pour l'iPhone 11 et les modèles suivants et les iPad récents. La mise à jour corrige CVE-2026-145459, une faille du composant de sauvegarde MobileBackup. Apple indique avoir connaissance d'un signalement selon lequel elle a pu être exploitée dans « une attaque extrêmement sophistiquée » contre des personnes ciblées, sur les versions antérieures à iOS 27.3. La CISA l'a ajoutée le lendemain à son catalogue des failles exploitées (KEV), et le CERT-FR l'a reprise dans son avis du 22 décembre.
+
+### Une base SQLite piégée pendant la sauvegarde
+
+Selon le bulletin d'Apple, le traitement d'une base de données SQLite malveillante peut conduire à l'exécution de code arbitraire. Apple a corrigé le problème en limitant les dossiers dans lesquels ces bases sont traitées pendant la sauvegarde. La CISA classe la faille comme une injection SQL. Son score CVSS est de 7 sur 10 : l'attaque est jugée complexe et demande une action de l'utilisateur.
+
+La faille a été signalée par Maddie Stone (OpenAI) et Bill Marczak, du Citizen Lab de l'université de Toronto, un laboratoire connu pour ses enquêtes sur les logiciels espions. Ni Apple ni le Citizen Lab n'ont dit, au 23 décembre, qui était visé, par quel outil, ni comment la base piégée arrivait sur l'appareil.
+
+![Extrait du bulletin de sécurité d'Apple consacré à MobileBackup](bulletin-apple.png)
+*Le [bulletin de sécurité d'Apple](https://support.apple.com/en-us/150281) pour iOS et iPadOS 27.3.1.*
+
+La même mise à jour corrige deux autres failles : une erreur de validation des certificats dans boringssl (CVE-2026-114015), qui permet d'intercepter du trafic depuis le réseau, et une fuite d'adresse IP dans WebKit malgré Private Relay (CVE-2026-145443).
+
+![Nombre de failles Apple ajoutées chaque année au catalogue KEV de la CISA](failles-kev.png)
+
+### Ce qu'il faut faire
+
+Installez **iOS ou iPadOS 27.3.1** depuis Réglages, Général, Mise à jour logicielle. Les mises à jour publiées le même jour pour les appareils plus anciens (iOS 18.7.13, iPadOS 26.7.5 et 17.7.12) et pour macOS corrigent la faille boringssl, mais leurs bulletins ne mentionnent pas MobileBackup : Apple ne dit pas si ces systèmes sont concernés.
+
+### Sources
+
+- [Apple : contenu de sécurité d'iOS 27.3.1 et iPadOS 27.3.1](https://support.apple.com/en-us/150281)
+- [Apple : liste des mises à jour de sécurité](https://support.apple.com/en-us/100100)
+- [CERT-FR : avis CERTFR-2026-AVI-1748](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/)
+- [CISA : catalogue des failles exploitées (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+- [NVD : CVE-2026-145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)
+
+
+---
+
+
 ## CONSUEL : des documents de chantier de cinq ans d'installations électriques copiés par un tiers
 
 - URL canonique : <https://laminutecyber.fr/attaques/consuel-documents-chantier/>
