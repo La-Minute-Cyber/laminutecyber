@@ -49,6 +49,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [iPhone : Apple corrige une faille de la sauvegarde exploitée dans des attaques ciblées, passez à iOS 27.3.1](https://laminutecyber.fr/vulnerabilit%C3%A9s/apple-ios-mobilebackup-cve-2026-145459/) : Le 21 décembre, Apple a publié iOS et iPadOS 27.3.1 pour corriger CVE-2026-145459, une faille de la sauvegarde (MobileBackup) qui permet d'exécuter du code via une base SQLite piégée. Apple dit qu'elle a pu être exploitée contre des personnes ciblées. — 2026-12-21
 
 
+- [Keycloak : une faille critique permet de se connecter comme n'importe quel utilisateur, son exploitation est soupçonnée](https://laminutecyber.fr/vulnerabilit%C3%A9s/keycloak-prise-de-compte/) : Corrigée le 15 décembre dans Keycloak 26.8.3, la faille CVE-2026-127227 permet, avec un simple compte chez un fournisseur d'identité externe, de se connecter comme n'importe quel utilisateur, administrateurs compris. Une preuve de concept est publique et des intrusions où elle aurait servi font l'objet d'enquêtes. — 2026-12-20
+
+
 - [Noyau Linux : Project Zero déclenche la faille TCP CVE-2026-98432 sans MPTCP](https://laminutecyber.fr/vulnerabilit%C3%A9s/linux-tcp-cve-2026-98432/) : Jann Horn, de Google Project Zero, montre qu'une connexion TCP ordinaire et des fragments IP suffisent à atteindre la faille critique CVE-2026-98432 du noyau Linux. Désactiver Multipath TCP ne protège donc pas : seul le noyau corrigé règle le problème. — 2026-12-18
 
 
@@ -56,9 +59,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Cisco ASA et FTD : une faille notée 10 sur 10 dans le VPN, déjà exploitée](https://laminutecyber.fr/vulnerabilit%C3%A9s/cisco-asa-ftd-vpn-cve-2026-131524/) : Cisco a révélé le 16 décembre une faille critique dans le serveur web du VPN de ses pare-feu ASA et FTD, exploitée depuis au moins novembre. Elle permet d'exécuter du code avec les droits root sans authentification. Le correctif existe depuis septembre et aucun contournement n'est possible. — 2026-12-16
-
-
-- [« Black October » : PHP2Shell et une semaine de correctifs en urgence](https://laminutecyber.fr/vulnerabilit%C3%A9s/black-october-php2shell/) : Dans la semaine du 19 octobre 2026, surnommée « Black October », PHP corrige en urgence deux failles critiques, le ZDI expose apparemment par erreur des failles du noyau Linux et un CVE touche les appels Signal. Ce qui est confirmé, et ce qui relève du buzz. — 2026-10-23
 
 
 
