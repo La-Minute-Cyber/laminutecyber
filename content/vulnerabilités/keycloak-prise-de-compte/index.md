@@ -22,7 +22,7 @@ Keycloak, logiciel libre de gestion des identités, assure la connexion unique d
 
 Selon IT-Connect, qui reprend BleepingComputer, les journaux de Keycloak ne permettent pas de prouver que la faille a servi. Au 23 décembre, ni Red Hat ni le CERT-FR ne font état d'exploitation, et la faille ne figure pas au catalogue des failles exploitées de la CISA.
 
-![Extrait de l'avis CERTFR-2026-AVI-1744 du CERT-FR](avis-certfr.png)
+![Extrait de l'avis CERTFR-2026-AVI-1744 du CERT-FR : CVE-2026-127227 notée 9.8, publication d'une preuve de concept le 16 décembre 2026](avis-certfr.png)
 *Extrait de l'[avis CERTFR-2026-AVI-1744](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/) du CERT-FR, mis à jour le 18 décembre 2026.*
 
 ## Ce qu'il faut faire
