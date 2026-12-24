@@ -1,0 +1,6 @@
+- fichier: avis-certfr.png
+  url: https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/
+  # Du bloc « Systèmes affectés » jusqu'avant « Solutions » : versions, CVSS et mention de la preuve de concept.
+  texte: "Systèmes affectés"
+  jusqua: "Solutions"
+  masquer: ["#tarteaucitronRoot"]
