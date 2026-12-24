@@ -1,6 +1,6 @@
 ---
 title: "Keycloak : une faille critique permet de se connecter comme n'importe quel utilisateur, son exploitation est soupçonnée"
-coverTitle: "Keycloak"
+coverTitle: "Prise de compte Keycloak"
 coverKicker: "CVE-2026-127227"
 date: 2026-12-20
 showHero: False
@@ -20,7 +20,7 @@ Keycloak, logiciel libre de gestion des identités, assure la connexion unique d
 
 ## Une exploitation non confirmée
 
-Selon IT-Connect, qui reprend BleepingComputer, les journaux de Keycloak ne permettent pas de prouver que la faille a servi. Au 23 décembre, ni Red Hat ni le CERT-FR ne font état d'exploitation, et la faille ne figure pas au catalogue des failles exploitées de la CISA.
+Selon BleepingComputer, les limites des journaux de Keycloak empêchent les enquêteurs d'établir avec certitude que la faille a servi. Au 23 décembre, ni Red Hat ni le CERT-FR ne font état d'exploitation, et la faille ne figure pas au catalogue des failles exploitées de la CISA.
 
 ![Extrait de l'avis CERTFR-2026-AVI-1744 du CERT-FR : CVE-2026-127227 notée 9.8, publication d'une preuve de concept le 16 décembre 2026](avis-certfr.png)
 *Extrait de l'[avis CERTFR-2026-AVI-1744](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/) du CERT-FR, mis à jour le 18 décembre 2026.*
@@ -41,5 +41,5 @@ La même version corrige 36 autres problèmes de sécurité, dont une prise de c
 - [Keycloak : notes de version 26.8.3](https://www.keycloak.org/2026/12/keycloak-2683-released)
 - [Avis du CERT-FR CERTFR-2026-AVI-1744](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/)
 - [CISA : catalogue des failles exploitées (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-- [IT-Connect : exploitation soupçonnée, d'après BleepingComputer](https://www.it-connect.tech/keycloak-critical-cve-2026-127227-may-be-used-to-hijack-accounts/)
 - [BleepingComputer : faille Keycloak exploitée selon des intervenants](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
+- [IT-Connect : CVE-2026-127227, une exploitation soupçonnée](https://www.it-connect.tech/keycloak-critical-cve-2026-127227-may-be-used-to-hijack-accounts/)
