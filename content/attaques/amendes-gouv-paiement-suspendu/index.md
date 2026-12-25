@@ -25,6 +25,8 @@ Selon l'analyse du site spécialisé FrenchBreaches, l'archive compte 2 731 067 
 
 Le ministère affirme qu'« aucune donnée personnelle n'est concernée » et que les éléments disponibles ne permettent pas d'établir que les données proviennent d'un accès non autorisé à son système d'information. Selon lui, elles sont hébergées chez le prestataire de télépaiement de l'ANTAI, qu'il ne nomme pas. Il ne dit pas si ce prestataire a été piraté.
 
+Selon Radio France, le parquet de Paris a ouvert une enquête. D'après Le Monde, cité par FrenchWeb, elle est confiée à la brigade de lutte contre la cybercriminalité et l'ANSSI a confirmé la compromission. Aucune communication officielle ne le confirme à ce stade.
+
 ## Ce qu'il faut faire
 
 En attendant la remise en service, le ministère indique qu'on peut payer par chèque, par serveur vocal, chez un buraliste ou sur les terminaux de la Française des Jeux. Si les fichiers sont authentiques, de vraies références d'amende pourraient rendre de faux avis de paiement très crédibles : ne payez pas depuis un lien reçu par SMS ou e-mail, et tapez vous-même l'adresse du site officiel quand il rouvrira. Si vous avez déjà réglé une amende par carte, un coup d'œil à vos relevés ne coûte rien.
@@ -35,5 +37,6 @@ En attendant la remise en service, le ministère indique qu'on peut payer par ch
 - [Radio France (ICI) : déclarations du ministère de l'Intérieur et moyens de paiement](https://www.ici.fr/infos/faits-divers-justice/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-l-acces-au-site-suspendu-5305568)
 - [France 3 Bretagne : « aucune donnée personnelle n'est concernée », selon le ministère](https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/piratage-du-site-de-paiement-des-contraventions-le-ministere-de-l-interieur-affirme-qu-aucun-donnee-personnelle-n-est-concernee-3471410.html)
 - [FrenchBreaches : analyse des fichiers diffusés](https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4)
+- [FrenchWeb : enquête du parquet de Paris et avis de l'ANSSI, selon Le Monde](https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b)
 - [ZATAZ : la revendication d'Angel_Batista](https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/)
 - [Le Monde Informatique : la fuite revendiquée](https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires)
