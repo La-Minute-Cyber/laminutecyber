@@ -10,13 +10,13 @@ authors:
     - "gabin"
 ---
 
-Le 24 décembre, PaperCut a annoncé une mise à jour de sécurité de ses logiciels de gestion d'impression NG et MF, prévue le 29 décembre à 10 h, heure de Sydney (le 28 à 23 h UTC). L'éditeur dit avoir connaissance d'« exploitations ciblées » de serveurs accessibles depuis Internet, au moyen d'attaques en plusieurs étapes « générées par intelligence artificielle ». Le CERT-FR a relayé l'alerte le jour même. Les failles, leurs identifiants CVE et le nombre de victimes ne seront publiés qu'avec le correctif.
+Le 24 décembre, PaperCut a annoncé une mise à jour de sécurité de ses logiciels de gestion d'impression NG et MF, prévue le 29 décembre à 10 h, heure de Sydney (le 28 à 23 h UTC). L'éditeur dit avoir connaissance d'« exploitations ciblées » de serveurs accessibles depuis Internet, au moyen d'attaques en plusieurs étapes « générées par intelligence artificielle ». Le CERT-FR a relayé l'alerte le jour même. Les failles et leurs identifiants CVE ne seront publiés qu'avec le correctif ; aucun nombre de victimes n'est donné.
 
 ## Qui est concerné
 
-Toutes les versions de NG et MF jusqu'à 26.0.7 et 25.0.14, même mises à jour le 10 décembre. Les correctifs arriveront dans les versions 26.0.8 et 25.0.15. Rien n'est prévu pour la version 24 et les précédentes : il faut passer à la version 26. PaperCut Hive, Pocket, Mobility Print et Print Deploy ne sont pas touchés.
+Toutes les versions de NG et MF jusqu'à 26.0.7 et 25.0.14, y compris celles du 10 décembre. Les correctifs arriveront dans les versions 26.0.8 et 25.0.15. Rien n'est prévu pour la version 24 et les précédentes : il faut passer à la version 26. PaperCut Hive, Pocket, Mobility Print et Print Deploy ne sont pas touchés.
 
-Selon PaperCut, les chaînes d'exploitation ont été trouvées par des experts extérieurs et par le laboratoire de recherche en sécurité d'Anthropic, qui a repéré l'activité et reproduit les attaques avec son modèle Claude. L'éditeur pense que la date a été choisie pour profiter des effectifs réduits des fêtes.
+Selon PaperCut, les chaînes d'exploitation ont été trouvées par des experts extérieurs et par le laboratoire de recherche en sécurité d'Anthropic, qui a repéré l'activité et reproduit des exploits dans son laboratoire avec l'aide de son modèle Claude. L'éditeur pense que la date a été choisie pour profiter des effectifs réduits des fêtes.
 
 ![Graphique en barres : victimes de la campagne d'août contre PaperCut par pays, dont 31 en France](victimes-aout.png)
 
