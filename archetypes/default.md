@@ -4,7 +4,8 @@ coverTitle: ""
 date: {{ .Date }}
 draft: true
 format: "article" # "article" ou "dossier"
-featured: false # Sélection manuelle pour la une
+# une: 2026-01-31 # Jour où l'article prend la une de l'accueil (un seul par jour)
+featured: false # Mise en avant en tête de sa rubrique
 featuredOrder: 0 # Ordre croissant lorsque featured est actif
 tags: []
 summary: "L'essentiel en une phrase dense : qui, quoi, quand et pourquoi c'est important."

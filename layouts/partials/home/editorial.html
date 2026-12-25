@@ -1,8 +1,17 @@
 {{ $articles := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
 {{ $articles = $articles.ByDate.Reverse }}
-{{ $dossierArticles := where $articles "Params.format" "eq" "dossier" }}
-{{ $featuredArticles := where $articles "Params.featured" "eq" true }}
-{{ $featuredArticles = sort $featuredArticles "Params.featuredOrder" "asc" }}
+{{/* Article principal : le champ `une` (date) le plus récent ; à date égale, un dossier passe devant.
+     Sans aucun `une`, l'article le plus récent. */}}
+{{ $mainArticle := false }}
+{{ $mainKey := "" }}
+{{ range where $articles "Params.une" "ne" nil }}
+  {{ $rank := cond (eq .Params.format "dossier") "1" "0" }}
+  {{ $key := printf "%s-%s" (time.Format "2006-01-02" .Params.une) $rank }}
+  {{ if gt $key $mainKey }}
+    {{ $mainKey = $key }}
+    {{ $mainArticle = . }}
+  {{ end }}
+{{ end }}
 
 <div class="editorial-home">
   <h1 class="sr-only">{{ .Site.Title }} — L’actualité cybersécurité en articles courts et dossiers sourcés</h1>
@@ -12,11 +21,8 @@
   {{ end }}
 
   {{ if gt (len $articles) 0 }}
-    {{ $mainArticle := index $articles 0 }}
-    {{ if gt (len $featuredArticles) 0 }}
-      {{ $mainArticle = index $featuredArticles 0 }}
-    {{ else if gt (len $dossierArticles) 0 }}
-      {{ $mainArticle = index $dossierArticles 0 }}
+    {{ if not $mainArticle }}
+      {{ $mainArticle = index $articles 0 }}
     {{ end }}
 
     {{ $shortArticles := where $articles "Params.format" "ne" "dossier" }}
