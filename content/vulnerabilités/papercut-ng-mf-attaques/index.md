@@ -24,7 +24,7 @@ C'est la deuxième campagne assistée par IA contre ces serveurs en quelques moi
 
 ## Ce qu'il faut faire
 
-![Extrait de l'alerte CERTFR-2026-ALE-025 : bloquer les connexions entrantes depuis Internet, correctif le 29 décembre](alerte-certfr.png)
+![Extrait de l'alerte CERTFR-2026-ALE-025 : bloquer toutes les connexions entrantes depuis Internet et passer par un VPN pour l'accès à distance](alerte-certfr.png)
 *Extrait de l'[alerte CERTFR-2026-ALE-025](https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/) du CERT-FR, 24 décembre 2026.*
 
 - **Bloquer tout accès depuis Internet** au serveur, y compris par un proxy inverse. Pour l'accès à distance, passer par un VPN : changer de port ne protège pas.
