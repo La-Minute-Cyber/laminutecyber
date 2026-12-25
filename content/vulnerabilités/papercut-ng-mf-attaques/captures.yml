@@ -3,5 +3,5 @@
   # Sections « Contournements provisoires » et « Solutions » (correctif du 29/12).
   # Pas de jusqua : « Documentation » apparaît dès le premier paragraphe (« cf. section Documentation »).
   texte: "Contournements provisoires"
-  hauteur: 560
+  hauteur: 760
   masquer: ["#tarteaucitronRoot"]
