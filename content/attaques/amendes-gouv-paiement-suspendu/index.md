@@ -3,6 +3,7 @@ title: "Amendes.gouv.fr : le paiement en ligne suspendu après la diffusion reve
 coverTitle: "Amendes.gouv.fr suspendu"
 coverKicker: "24 décembre 2026"
 date: 2026-12-24
+une: 2026-12-25
 showHero: False
 tags: ["ANTAI", "Amendes", "Fuite de données", "Ministère de l'Intérieur", "Hameçonnage"]
 summary: "Le ministère de l'Intérieur a suspendu le télépaiement des contraventions après qu'un pirate a diffusé des fichiers attribués à amendes.gouv.fr. L'État affirme qu'aucune donnée personnelle n'est concernée, mais les fichiers contiendraient des numéros de carte partiels."

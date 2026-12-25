@@ -18,7 +18,7 @@ Les articles courts se lisent en une à deux minutes. Les dossiers approfondisse
 2. Deux ou trois intertitres concrets (« Ce qui ne va pas », « Qui est concerné », « Ce qu'il faut faire ») plutôt que génériques.
 3. Une section « Sources » avec les sources primaires : CERT-FR, NVD, éditeur, chercheur, document officiel. Un article de presse seulement s'il apporte une information introuvable ailleurs.
 
-Longueur visée : 250 à 350 mots hors front matter pour un article court. Un dossier doit apporter des éléments supplémentaires utiles — chronologie détaillée, mécanismes, impacts ou recul — plutôt que d'allonger artificiellement le texte.
+Longueur visée : 250 à 350 mots hors front matter pour un article court. Longueur visée pour un dossier : 800 à 1 200 mots. Il doit apporter des éléments supplémentaires utiles — chronologie détaillée, mécanismes, impacts ou recul — plutôt que d'allonger artificiellement le texte.
 
 ## Les faits
 
@@ -48,7 +48,8 @@ title: "Titre factuel, sans emoji"
 coverTitle: "Roundcube"
 date: 2025-06-05
 format: "article"              # "article" ou "dossier"
-featured: false                # sélection manuelle pour la une
+une: 2025-06-05                # optionnel : jour où l'article prend la une de l'accueil
+featured: false                # mise en avant en tête de sa rubrique
 featuredOrder: 0               # ordre croissant si featured est actif
 tags: ["Roundcube", "CVE"]
 summary: "Une ou deux phrases qui donnent l'information, pas une accroche."
@@ -61,7 +62,8 @@ authors:
 ### Formats et mise en avant
 
 - `format: "article"` correspond au format court par défaut. Utiliser `format: "dossier"` uniquement pour un long format qui apporte une vraie analyse.
-- `featured: true` sélectionne manuellement un article pour la une. `featuredOrder` détermine l'ordre de sélection : 1 passe avant 2, etc.
+- `une: AAAA-MM-JJ` place l'article en position principale sur la page d'accueil. L'article dont la date `une` est la plus récente l'emporte ; à date égale, un dossier passe devant un article court. On en choisit un par jour de publication, dossier ou non. Inutile de retirer le champ des anciens articles.
+- `featured: true` met un article en avant en tête de sa rubrique (pas sur l'accueil). `featuredOrder` détermine l'ordre de sélection : 1 passe avant 2, etc.
 - Les dossiers restent dans leur rubrique (`attaques`, `vulnerabilités`, etc.). La page `/dossiers/` les agrège automatiquement et les listes proposent un filtre par format.
 - Ne pas transformer un article court en dossier uniquement pour obtenir un badge ou une meilleure visibilité.
 
