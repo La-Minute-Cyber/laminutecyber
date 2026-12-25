@@ -1,6 +1,7 @@
 - fichier: alerte-certfr.png
   url: https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/
-  # Sections « Contournements provisoires » et « Solutions » (correctif du 29/12), jusqu'avant « Documentation ».
+  # Sections « Contournements provisoires » et « Solutions » (correctif du 29/12).
+  # Pas de jusqua : « Documentation » apparaît dès le premier paragraphe (« cf. section Documentation »).
   texte: "Contournements provisoires"
-  jusqua: "Documentation"
+  hauteur: 560
   masquer: ["#tarteaucitronRoot"]
