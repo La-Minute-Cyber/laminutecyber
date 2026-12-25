@@ -1,0 +1,5 @@
+- fichier: maintenance.png
+  url: https://www.amendes.gouv.fr/
+  # Page de maintenance affichée depuis le soir du 24/12 : logo et message.
+  texte: "amendes"
+  hauteur: 220
