@@ -5,7 +5,7 @@ coverKicker: "Parlement · 15 décembre 2026"
 date: 2026-12-15
 showHero: False
 tags: ["NIS 2", "France", "ANSSI", "Loi", "Collectivités"]
-summary: "Le Sénat a adopté le 15 décembre le texte de compromis du projet de loi Résilience, après l'Assemblée la veille. Il transpose la directive NIS 2 et étend les obligations de cybersécurité à quelque 15 000 entités et près de 1 500 collectivités. Reste la promulgation, puis les décrets."
+summary: "Le Sénat a adopté le 15 décembre le texte de compromis du projet de loi Résilience, après l'Assemblée la veille. Il transpose la directive NIS 2 et étend les obligations de cybersécurité à quelque 15 000 entités et près de 1 500 collectivités. La loi a été promulguée le 23 décembre ; restent les décrets."
 authors:
     - "gabin"
 ---
@@ -28,11 +28,13 @@ L'article sur le chiffrement ajouté par le Sénat en première lecture ne figur
 
 ## Et maintenant
 
-La loi doit encore être promulguée, après une éventuelle saisine du Conseil constitutionnel. Le détail des mesures de sécurité et des notifications sera fixé par décret, sans date annoncée. Une organisation qui pense entrer dans le champ peut déjà commencer par la liste de ses systèmes critiques et une procédure de signalement en 24 heures.
+La loi a été promulguée le 23 décembre (loi n° 2026-1234) et publiée au Journal officiel du 24 décembre. Le détail des mesures de sécurité et des notifications sera fixé par décret, sans date annoncée. Une organisation qui pense entrer dans le champ peut déjà commencer par la liste de ses systèmes critiques et une procédure de signalement en 24 heures.
+
+*Mise à jour du 25/12 : la loi est promulguée et publiée au Journal officiel, selon le dossier législatif du Sénat.*
 
 ## Sources
 
-- [Sénat : dossier législatif du projet de loi](https://www.senat.fr/dossier-legislatif/pjl24-033.html)
+- [Sénat : dossier législatif (loi n° 2026-1234 du 23 décembre 2026, JO du 24 décembre)](https://www.senat.fr/dossier-legislatif/pjl24-033.html)
 - [Texte adopté par la commission mixte paritaire](https://www.senat.fr/leg/pjl26-267.html)
 - [Sénat : scrutin n° 263 du 15 décembre 2026](https://www.senat.fr/scrutin-public/2026/scr2026-263.html)
 - [Sénat : synthèse du rapport n° 393 (périmètre)](https://www.senat.fr/rap/l24-393/l24-393-syn.pdf)
