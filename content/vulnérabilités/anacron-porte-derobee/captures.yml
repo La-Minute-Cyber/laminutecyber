@@ -1,0 +1,5 @@
+- fichier: suivi-debian.png
+  url: https://security-tracker.debian.org/tracker/CVE-2026-159651
+  # Fiche du suivi de sécurité Debian : description de la CVE et versions par branche.
+  texte: "Description"
+  jusqua: "The information below is based on"
