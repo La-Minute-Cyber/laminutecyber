@@ -72,6 +72,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [Amendes.gouv.fr : le paiement en ligne suspendu après la diffusion revendiquée de 2,7 millions d'amendes](https://laminutecyber.fr/attaques/amendes-gouv-paiement-suspendu/) : Le ministère de l'Intérieur a suspendu le télépaiement des contraventions après qu'un pirate a diffusé des fichiers attribués à amendes.gouv.fr. L'État affirme qu'aucune donnée personnelle n'est concernée, mais les fichiers contiendraient des numéros de carte partiels. — 2026-12-24
 
 
+- [OPPER : le prestataire d'abonnements de dizaines de journaux piraté, des données d'abonnés consultées](https://laminutecyber.fr/attaques/opper-abonnements-presse/) : OPPER, qui gère les abonnements de nombreux titres de presse, confirme qu'une attaque contre son outil Mahalo a exposé des données d'abonnés et de facturation chez environ 40 de ses 400 clients. Le Point, L'Humanité, Charlie Hebdo et L'Express ont prévenu leurs lecteurs. — 2026-12-22
+
+
 - [Ivanti suspend son service ITSM dans le cloud : des secrets d'intégration volés utilisés contre Microsoft 365](https://laminutecyber.fr/attaques/ivanti-itsm-cloud-suspendu/) : Ivanti a suspendu le 21 décembre son service de gestion des services informatiques dans le cloud. Une base de secrets confiés par ses clients a été consultée, et ces secrets ont servi à se connecter à des environnements Microsoft 365. — 2026-12-21
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Yotpo : l'intrusion chez le prestataire d'avis clients touche Ledger, Darjeeling et d'autres marques](https://laminutecyber.fr/attaques/yotpo-avis-clients/) : Un tiers a eu accès aux données de Yotpo, prestataire d'avis clients et de fidélité pour les boutiques en ligne. Noms, e-mails et détails de commandes de clients de plusieurs marques, dont Ledger et Darjeeling, sont concernés ; le nombre total de personnes n'est pas connu. — 2026-12-18
-
-
-- [GESBAC : intrusion chez l'hébergeur d'un logiciel de gestion des déchets, 49 collectivités concernées](https://laminutecyber.fr/attaques/gesbac-dechets/) : Les 10 et 11 décembre, des attaquants ont accédé aux serveurs de GESBAC, qui héberge le logiciel de gestion des déchets de 49 collectivités. Identités, coordonnées, passages en déchèterie et plaques d'immatriculation ont pu être consultés ; aucun vol n'est constaté à ce stade. — 2026-12-18
 
 
 
