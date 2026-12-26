@@ -1,5 +1,5 @@
 ---
-title: "Anacron : une porte dérobée a passé un an dans Debian et Ubuntu 26.10 avant d'être découverte par Google"
+title: "Anacron : une porte dérobée est restée un an dans Debian testing et a atteint Ubuntu 26.10 avant d'être découverte par Google"
 coverTitle: "Porte dérobée dans anacron"
 coverKicker: "CVE-2026-159651"
 date: 2026-12-24
@@ -16,13 +16,13 @@ Le 24 décembre, l'équipe de sécurité de Google a révélé qu'anacron, le pe
 
 ## Qui est concerné
 
-La faille porte l'identifiant CVE-2026-159651. Sa description, reprise par Debian et Ubuntu, insiste sur un point : ce code s'exécute par défaut, en root, dans une distribution de bureau grand public en production. Ubuntu lui donne la priorité « haute ».
+La faille porte l'identifiant CVE-2026-159651. Sa description, reprise par Debian et Ubuntu, insiste sur un point : ce code s'exécute par défaut, en root, dans une distribution Linux de bureau actuellement en production (hors LTS). Ubuntu lui donne la priorité « haute ».
 
 - **Debian** : seules les branches en développement (testing « forky » et unstable « sid ») ont reçu les versions piégées. Debian 12 (2.3-36) et Debian 13 (2.3-43) ne sont pas concernées, le code ayant été ajouté après leur sortie.
 - **Ubuntu** : la version 26.10, sortie le 15 octobre 2026, embarque anacron 2.3-50ubuntu1. Les versions LTS 24.04 et 26.04 ne sont pas touchées.
-- **Kali Linux** (version continue) et Devuan testing ont aussi reçu une version touchée, selon le recensement de Tenable.
+- **Kali Linux** (version continue) et Devuan testing ont aussi reçu une version touchée, selon le recensement de Tenable. Celui-ci signale aussi Raspbian testing, dont l'index ne proposait pas encore la version corrigée le 25 décembre, et des images de SparkyLinux Rolling.
 
-Les correctifs sont publiés : **2.3-53.1** pour Debian testing et unstable et pour Kali, **2.3-50ubuntu1.1** pour Ubuntu 26.10 (avis USN-9926-1 du 25 décembre).
+Les correctifs sont publiés pour l'essentiel : **2.3-53.1** pour Debian testing et unstable et pour Kali, **2.3-50ubuntu1.1** pour Ubuntu 26.10 (avis USN-9926-1 du 25 décembre).
 
 ![Fiche CVE-2026-159651 du suivi de sécurité Debian : description de la porte dérobée et versions par branche](suivi-debian.png)
 *La [fiche CVE-2026-159651 du suivi de sécurité Debian](https://security-tracker.debian.org/tracker/CVE-2026-159651).*
@@ -70,7 +70,7 @@ Le parallèle avec xz Utils vient à l'esprit : en 2024, une porte dérobée ava
 
 ## Ce qu'il faut faire
 
-Sur toute machine sous Debian testing ou unstable, Kali ou Ubuntu 26.10, vérifiez la version installée avec `apt policy anacron`, puis mettez à jour. Attention à un piège relevé par Tenable : la version corrigée d'Ubuntu 26.10, 2.3-50ubuntu1.1, tombe numériquement dans la plage « 2.3-46 à 2.3-53 ». Seule 2.3-50ubuntu1 est vulnérable chez Ubuntu.
+Sur toute machine sous Debian testing ou unstable, Kali, Raspbian testing ou Ubuntu 26.10, vérifiez la version installée avec `apt policy anacron`, puis mettez à jour. Attention à un piège relevé par Tenable : la version corrigée d'Ubuntu 26.10, 2.3-50ubuntu1.1, tombe numériquement dans la plage « 2.3-46 à 2.3-53 ». Seule 2.3-50ubuntu1 est vulnérable chez Ubuntu.
 
 Si une de ces machines est partagée ou exposée (serveur de test, poste d'un prestataire, conteneur construit sur Debian testing), le correctif ne suffit pas à effacer un usage passé : regardez qui pouvait y écrire dans `/tmp` depuis l'installation. Plus largement, l'affaire rappelle de garder les branches en développement hors de la production, et que la relecture d'une modification de près de 1 700 lignes par un seul responsable reste le maillon faible de nombreux paquets.
 
