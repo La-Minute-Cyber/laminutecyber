@@ -11,11 +11,11 @@ authors:
     - "gabin"
 ---
 
-OPPER, l'éditeur français de logiciels pour les médias connu jusqu'à récemment sous le nom de TBS Group, confirme qu'une cyberattaque a visé Mahalo, son outil de gestion des abonnements. Dans un communiqué du 22 décembre, il indique que les premières activités ont été repérées le 17 décembre et que des données d'abonnés, de souscriptions et de facturation ont été « consultées sans autorisation ». L'exposition concerne 10 % de ses 400 clients, soit une quarantaine d'éditeurs. OPPER a porté plainte et informé la CNIL.
+OPPER, l'éditeur français de logiciels pour les médias (anciennement TBS Group), confirme qu'une cyberattaque a visé Mahalo, son outil de gestion des abonnements. Dans un communiqué du 22 décembre, il indique que les premières activités ont été repérées le 17 décembre et que des données d'abonnés, de souscriptions et de facturation ont été « consultées sans autorisation ». L'exposition concerne 10 % de ses 400 clients, soit une quarantaine d'éditeurs. OPPER a porté plainte et informé la CNIL.
 
 ## Des journaux nationaux et des magazines
 
-OPPER ne publie pas la liste des éditeurs touchés. Selon le recensement de FrenchBreaches, au moins onze titres ont prévenu leurs abonnés, dont Le Point, L'Humanité, L'Express, Charlie Hebdo, Alternatives économiques, Pour la Science et 60 Millions de consommateurs. Charlie Hebdo évoquait « plus d'une centaine » de journaux touchés : OPPER ne confirme pas ce chiffre, et un client peut éditer plusieurs titres. Le nombre d'abonnés concernés n'est pas connu.
+OPPER ne publie pas la liste des éditeurs touchés. Selon le recensement de FrenchBreaches, au moins onze titres ont prévenu leurs abonnés, dont Le Point, L'Humanité, L'Express, Charlie Hebdo, Alternatives économiques, Pour la Science et 60 Millions de consommateurs. Charlie Hebdo évoquait « plus d'une centaine » de journaux touchés : OPPER ne confirme pas ce chiffre, et un client peut éditer plusieurs titres. Le nombre d'abonnés concernés n'est pas connu.
 
 ![Chronologie du 17 au 22 décembre : premières activités repérées, attaque stoppée le 19, OPPER nommé le 21, services rétablis le 22](chronologie.png)
 
@@ -25,11 +25,11 @@ OPPER précise que la nature et le volume des données varient d'un client à l'
 
 ## Ce qu'il faut faire
 
-Si vous êtes abonné à un journal ou un magazine, changez le mot de passe de votre compte, et partout ailleurs où vous l'avez réutilisé. Avec un nom, une adresse et un historique d'abonnement, un faux courriel de « renouvellement » ou de « prélèvement rejeté » devient très crédible : ne payez jamais depuis un lien reçu, passez par le site du journal. Si votre IBAN fait partie des données exposées, surveillez les prélèvements inconnus sur vos relevés.
+Si vous êtes abonné à un journal ou un magazine, changez le mot de passe de votre compte, et partout ailleurs où vous l'avez réutilisé. Avec un nom, une adresse et un historique d'abonnement, un faux courriel de « renouvellement » ou de « prélèvement rejeté » devient très crédible : ne payez jamais depuis un lien reçu, passez par le site du journal. Si votre IBAN fait partie des données exposées, surveillez les prélèvements inconnus sur vos relevés.
 
 ## Sources
 
-- [OPPER : « Cyberattaque opper, point de situation sur nos services et l'exposition de données », 22 décembre 2026](https://www.opper.io/cyberattaque-opper-point-situation/)
+- [OPPER : « Cyberattaque opper, point de situation sur nos services et l'exposition de données », 22 décembre 2026](https://www.opper.io/cyberattaque-opper-point-situation/)
 - [FrenchBreaches : les titres qui ont prévenu leurs abonnés et le contenu de leurs notifications](https://frenchbreaches.com/blog/opper-cyberattaque-fuite-donnees-abonnes-presse-francaise)
 - [FrenchBreaches : la notification du Point](https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49)
 - [FrenchBreaches : la notification de L'Humanité](https://frenchbreaches.com/alertes/humanite-cyberattaque-fuite-donnees-abonnes-opper-mxxju2fy4on2kchvw2l)
