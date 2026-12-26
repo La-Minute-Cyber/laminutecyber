@@ -16,9 +16,9 @@ Le 24 décembre, l'équipe de sécurité de Google a révélé qu'anacron, le pe
 
 ## Qui est concerné
 
-La faille porte l'identifiant CVE-2026-159651. Sa description, reprise par Debian et Ubuntu, insiste sur un point : ce code s'exécute par défaut, en root, dans une distribution Linux de bureau actuellement en production (hors LTS). Ubuntu lui donne la priorité « haute ».
+La faille porte l'identifiant CVE-2026-159651. Sa description, reprise par Debian et Ubuntu, insiste sur un point : ce code s'exécute par défaut, en root, dans une distribution Linux de bureau actuellement en production (hors LTS). Ubuntu lui donne la priorité « haute ».
 
-- **Debian** : seules les branches en développement (testing « forky » et unstable « sid ») ont reçu les versions piégées. Debian 12 (2.3-36) et Debian 13 (2.3-43) ne sont pas concernées, le code ayant été ajouté après leur sortie.
+- **Debian** : seules les branches en développement (testing « forky » et unstable « sid ») ont reçu les versions piégées. Debian 12 (2.3-36) et Debian 13 (2.3-43) ne sont pas concernées, le code ayant été ajouté après leur sortie.
 - **Ubuntu** : la version 26.10, sortie le 15 octobre 2026, embarque anacron 2.3-50ubuntu1. Les versions LTS 24.04 et 26.04 ne sont pas touchées.
 - **Kali Linux** (version continue) et Devuan testing ont aussi reçu une version touchée, selon le recensement de Tenable. Celui-ci signale aussi Raspbian testing, dont l'index ne proposait pas encore la version corrigée le 25 décembre, et des images de SparkyLinux Rolling.
 
@@ -29,7 +29,7 @@ Les correctifs sont publiés pour l'essentiel : **2.3-53.1** pour Debian testing
 
 ## Une demande de fonction qui préparait le terrain
 
-L'histoire commence le 18 novembre 2025 par un rapport de bogue ordinaire, le n° 1120956. Un contributeur s'y plaint que son journal système a été inondé, une semaine durant, d'erreurs horaires d'anacron après la modification d'un script, et propose qu'anacron vérifie ses scripts avant de les lancer. Le 15 décembre, le même contributeur rédige la modification « add support for checking scripts » : 1 680 lignes ajoutées et 195 supprimées. Le responsable du paquet l'intègre le 16 décembre, la publie dans la version 2.3-46 le 18 décembre, et elle rejoint Debian testing le 22 décembre 2025.
+L'histoire commence le 18 novembre 2025 par un rapport de bogue ordinaire, le n° 1120956. Un contributeur s'y plaint que son journal système a été inondé, une semaine durant, d'erreurs horaires d'anacron après la modification d'un script, et propose qu'anacron vérifie ses scripts avant de les lancer. Le 15 décembre, le même contributeur rédige la modification « add support for checking scripts » : 1 680 lignes ajoutées et 195 supprimées. Le responsable du paquet l'intègre le 16 décembre, la publie dans la version 2.3-46 le 18 décembre, et elle rejoint Debian testing le 22 décembre 2025.
 
 Selon Google, la fonction annoncée existe bel et bien : anacron sait désormais calculer et contrôler l'empreinte de ses fichiers. Mais la porte dérobée se cache dans ce nouveau code. Le rapport de bogue, rédigé par l'auteur même de la modification, lui a servi de justification.
 
@@ -37,7 +37,7 @@ Selon Google, la fonction annoncée existe bel et bien : anacron sait désormais
 
 Google décrit le mécanisme dans son message à la liste oss-security. Dans `readtab.c`, une liste de messages d'erreur a été ajoutée. L'un d'eux, présenté comme un exemple d'empreinte à copier, contient en réalité une empreinte SHA-256 encodée. Au démarrage, anacron cherche dans `/tmp` un fichier nommé `anacron-` suivi de sept caractères, d'exactement 4 Ko. S'il le trouve, il décode l'empreinte cachée et prépare une tâche supplémentaire, qu'une modification de `main.c` retire des messages du journal.
 
-Au moment de lancer les tâches, une nouvelle fonction censée préparer l'envoi des courriels compare le fichier à l'empreinte. S'ils correspondent, le contenu du fichier devient la « commande d'envoi de courriel », exécutée avec les droits root.
+Au moment de lancer les tâches, une nouvelle fonction censée préparer l'envoi des courriels compare le fichier à l'empreinte. S'ils correspondent, le contenu du fichier devient la « commande d'envoi de courriel », exécutée avec les droits root.
 
 ![Schéma en quatre étapes : un fichier de 4 Ko dans /tmp, l'empreinte cachée dans un message d'erreur, une tâche absente du journal, l'exécution en root](mecanisme.png)
 
@@ -54,7 +54,7 @@ C'est donc moins une faille ouverte à tous qu'une clé privée : elle transform
 Trois questions restent sans réponse publique.
 
 - **Qui est l'auteur ?** La modification et le rapport de bogue viennent d'un contributeur extérieur connu seulement par un prénom, une initiale et une adresse Gmail. Rien n'établit son identité.
-- **Pourquoi la modification a-t-elle été acceptée ?** Sur oss-security, le chercheur Michal Zalewski juge la fonction « bizarre » et « hors de propos » dans anacron. Il se demande si le responsable du paquet a manqué d'attention ou si son compte a été compromis. Rien ne permet de trancher à ce stade.
+- **Pourquoi la modification a-t-elle été acceptée ?** Sur oss-security, le chercheur Michal Zalewski juge la fonction « bizarre » et « hors de propos » dans anacron. Il se demande si le responsable du paquet a manqué d'attention ou si son compte a été compromis. Rien ne permet de trancher à ce stade.
 - **Quel était le contenu attendu ?** Sans lui, impossible de savoir ce que l'attaquant voulait faire, ni de chercher sa trace sur les machines.
 
 Le parallèle avec xz Utils vient à l'esprit : en 2024, une porte dérobée avait été glissée dans cette bibliothèque de compression (CVE-2024-3094) par un contributeur qui avait gagné la confiance du projet. Ici, il a suffi d'une demande de fonction plausible et d'une modification volumineuse pour qu'un code piégé passe un an dans les dépôts.
@@ -70,13 +70,13 @@ Le parallèle avec xz Utils vient à l'esprit : en 2024, une porte dérobée ava
 
 ## Ce qu'il faut faire
 
-Sur toute machine sous Debian testing ou unstable, Kali, Raspbian testing ou Ubuntu 26.10, vérifiez la version installée avec `apt policy anacron`, puis mettez à jour. Attention à un piège relevé par Tenable : la version corrigée d'Ubuntu 26.10, 2.3-50ubuntu1.1, tombe numériquement dans la plage « 2.3-46 à 2.3-53 ». Seule 2.3-50ubuntu1 est vulnérable chez Ubuntu.
+Sur toute machine sous Debian testing ou unstable, Kali, Raspbian testing ou Ubuntu 26.10, vérifiez la version installée avec `apt policy anacron`, puis mettez à jour. Attention à un piège relevé par Tenable : la version corrigée d'Ubuntu 26.10, 2.3-50ubuntu1.1, tombe numériquement dans la plage « 2.3-46 à 2.3-53 ». Seule 2.3-50ubuntu1 est vulnérable chez Ubuntu.
 
 Si une de ces machines est partagée ou exposée (serveur de test, poste d'un prestataire, conteneur construit sur Debian testing), le correctif ne suffit pas à effacer un usage passé : regardez qui pouvait y écrire dans `/tmp` depuis l'installation. Plus largement, l'affaire rappelle de garder les branches en développement hors de la production, et que la relecture d'une modification de près de 1 700 lignes par un seul responsable reste le maillon faible de nombreux paquets.
 
 ## Sources
 
-- [Google Security, message à oss-security : « backdoor in upstream anacron since Dec 2025 », 24 décembre 2026](https://www.openwall.com/lists/oss-security/2026/12/24/12)
+- [Google Security, message à oss-security : « backdoor in upstream anacron since Dec 2025 », 24 décembre 2026](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 - [Suivi de sécurité Debian : CVE-2026-159651](https://security-tracker.debian.org/tracker/CVE-2026-159651)
 - [Ubuntu : CVE-2026-159651 et avis USN-9926-1](https://ubuntu.com/security/CVE-2026-159651)
 - [Debian, rapport de bogue n° 1120956](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956)
