@@ -13,9 +13,6 @@ authors:
 
 OPPER, l'éditeur français de logiciels pour les médias connu jusqu'à récemment sous le nom de TBS Group, confirme qu'une cyberattaque a visé Mahalo, son outil de gestion des abonnements. Dans un communiqué du 22 décembre, il indique que les premières activités ont été repérées le 17 décembre et que des données d'abonnés, de souscriptions et de facturation ont été « consultées sans autorisation ». L'exposition concerne 10 % de ses 400 clients, soit une quarantaine d'éditeurs. OPPER a porté plainte et informé la CNIL.
 
-![Extrait du communiqué d'OPPER : premières activités le 17 décembre, exposition de 10 % des 400 clients, plainte et CNIL, services rétablis le 22 décembre](communique-opper.png)
-*Le [communiqué d'OPPER du 22 décembre 2026](https://www.opper.io/cyberattaque-opper-point-situation/).*
-
 ## Des journaux nationaux et des magazines
 
 OPPER ne publie pas la liste des éditeurs touchés. Selon le recensement de FrenchBreaches, au moins onze titres ont prévenu leurs abonnés, dont Le Point, L'Humanité, L'Express, Charlie Hebdo, Alternatives économiques, Pour la Science et 60 Millions de consommateurs. Charlie Hebdo évoquait « plus d'une centaine » de journaux touchés : OPPER ne confirme pas ce chiffre, et un client peut éditer plusieurs titres. Le nombre d'abonnés concernés n'est pas connu.

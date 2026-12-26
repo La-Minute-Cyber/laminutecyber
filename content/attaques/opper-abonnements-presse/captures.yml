@@ -1,6 +1,0 @@
-- fichier: communique-opper.png
-  url: https://www.opper.io/cyberattaque-opper-point-situation/
-  # Encadré « En bref » du communiqué du 22/12 : date, part des clients, plainte, CNIL.
-  texte: "En bref"
-  jusqua: "Quelles données et quels clients"
-  masquer: ["#axeptio_overlay", ".axeptio_mount", "#axeptio_main_button"]
