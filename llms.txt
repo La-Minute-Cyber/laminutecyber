@@ -69,19 +69,19 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [Réservations d'hôtel volées et faux WhatsApp : Dayuse, Campanile et une année de fuites chez les prestataires](https://laminutecyber.fr/attaques/reservations-hotel-whatsapp/) : Dayuse, Campanile et le CRM hôtelier Experience CRM confirment en une semaine des accès à des réservations. Le scénario est connu depuis Medialog : les escrocs citent le vrai séjour sur WhatsApp et réclament la carte bancaire. — 2026-12-26
+
+
 - [SUEZ suspend plus de vingt portails d'abonnés à l'eau après une cyberattaque](https://laminutecyber.fr/attaques/suez-portails-eau-suspendus/) : Depuis le 24 décembre, le portail Tout sur mon eau de SUEZ et plus de vingt sites d'abonnés de collectivités affichent un message de suspension « à la suite d'une cyberattaque ». Aucune fuite de données ni coupure d'eau n'est confirmée. — 2026-12-24
+
+
+- [Ministère de l'Intérieur : des connexions malveillantes vers Hesperis, l'accès mobile aux messageries](https://laminutecyber.fr/attaques/ministere-interieur-hesperis/) : Alerté par l'ANSSI, le ministère de l'Intérieur a coupé Hesperis, le système de gestion des téléphones professionnels qui donne accès aux boîtes mail. Moins d'une vingtaine de comptes sur 15 000 seraient touchés ; la DGSI enquête sur une possible ingérence étrangère. — 2026-12-24
 
 
 - [Amendes.gouv.fr : le paiement en ligne suspendu après la diffusion revendiquée de 2,7 millions d'amendes](https://laminutecyber.fr/attaques/amendes-gouv-paiement-suspendu/) : Le ministère de l'Intérieur a suspendu le télépaiement des contraventions après qu'un pirate a diffusé des fichiers attribués à amendes.gouv.fr. L'État affirme qu'aucune donnée personnelle n'est concernée, mais les fichiers contiendraient des numéros de carte partiels. — 2026-12-24
 
 
 - [OPPER : le prestataire d'abonnements de dizaines de journaux piraté, des données d'abonnés consultées](https://laminutecyber.fr/attaques/opper-abonnements-presse/) : OPPER, qui gère les abonnements de nombreux titres de presse, confirme qu'une attaque contre son outil Mahalo a exposé des données d'abonnés et de facturation chez environ 40 de ses 400 clients. Le Point, L'Humanité, Charlie Hebdo et L'Express ont prévenu leurs lecteurs. — 2026-12-22
-
-
-- [Ivanti suspend son service ITSM dans le cloud : des secrets d'intégration volés utilisés contre Microsoft 365](https://laminutecyber.fr/attaques/ivanti-itsm-cloud-suspendu/) : Ivanti a suspendu le 21 décembre son service de gestion des services informatiques dans le cloud. Une base de secrets confiés par ses clients a été consultée, et ces secrets ont servi à se connecter à des environnements Microsoft 365. — 2026-12-21
-
-
-- [CONSUEL : des documents de chantier de cinq ans d'installations électriques copiés par un tiers](https://laminutecyber.fr/attaques/consuel-documents-chantier/) : Le CONSUEL, qui vise l'attestation de conformité des installations électriques, a détecté le 16 décembre un accès non autorisé à son espace en ligne. Des documents de chantier déposés entre octobre 2021 et décembre 2026 ont été copiés : adresses, numéros de compteur, noms et coordonnées. — 2026-12-19
 
 
 
