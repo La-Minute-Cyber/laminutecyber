@@ -11,7 +11,7 @@ authors:
     - "gabin"
 ---
 
-Depuis le 24 décembre, Tout sur mon eau, le portail national des abonnés de SUEZ, n'affiche plus qu'un message\u00A0: «\u00A0À la suite d'une cyberattaque, nous avons temporairement suspendu l'accès à notre site internet, par mesure de sécurité.\u00A0» Le groupe, qui compte près de 4\u00A0millions d'abonnés en France, ajoute que ses équipes analysent la situation et que ses centres de relation client restent joignables. Les abonnés ne peuvent plus consulter ni payer leurs factures en ligne.
+Depuis le 24 décembre, Tout sur mon eau, le portail national des abonnés de SUEZ, n'affiche plus qu'un message : « À la suite d'une cyberattaque, nous avons temporairement suspendu l'accès à notre site internet, par mesure de sécurité. » Le message ajoute que les équipes analysent la situation et que les centres de relation client restent joignables. Les abonnés ne peuvent plus consulter ni payer leurs factures en ligne.
 
 ![Message affiché à la place du portail Tout sur mon eau](bandeau-suez.png)
 *La [page d'accueil de Tout sur mon eau](https://www.toutsurmoneau.fr/), le 27 décembre 2026.*
@@ -26,12 +26,10 @@ SUEZ n'a publié aucun communiqué sur son site au 27 décembre. On ne connaît 
 
 ## Ce qu'il faut faire
 
-Pendant la coupure, les factures se règlent par les moyens indiqués sur le courrier (prélèvement, chèque, centre de relation client). Une coupure très médiatisée sert souvent de prétexte aux escrocs\u00A0: un e-mail ou un SMS qui annonce une «\u00A0régularisation\u00A0» de facture d'eau ou un remboursement, avec un lien de paiement, ne vient pas de SUEZ tant que ses sites sont fermés. En cas de doute, appeler le numéro imprimé sur la facture.
-
-Le même jour, le [ministère de l'Intérieur coupait Hesperis](/attaques/ministere-interieur-hesperis/), l'accès mobile aux messageries de ses agents.
+Pendant la coupure, les démarches passent par le centre de relation client, au numéro imprimé sur la facture. Une coupure très médiatisée sert souvent de prétexte aux escrocs : un e-mail ou un SMS qui annonce une « régularisation » de facture d'eau ou un remboursement, avec un lien de paiement, ne vient pas de SUEZ tant que ses sites sont fermés. En cas de doute, appeler ce numéro plutôt que de cliquer.
 
 ## Sources
 
-- [Tout sur mon eau : message de suspension](https://www.toutsurmoneau.fr/) (lu le 27 décembre 2026)
-- [FrenchBreaches : recensement des portails suspendus](https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h)
-- [Le Monde Informatique : cyberattaques en série à Noël](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies)
+- [Tout sur mon eau : message de suspension](https://www.toutsurmoneau.fr/) (lu le 27 décembre 2026)
+- [FrenchBreaches : recensement des portails suspendus](https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h)
+- [Le Monde Informatique : cyberattaques en série à Noël](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies)
