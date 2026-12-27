@@ -1,12 +1,12 @@
 ---
-title: "SUEZ suspend une vingtaine de portails d'abonnés à l'eau après une cyberattaque"
+title: "SUEZ suspend plus de vingt portails d'abonnés à l'eau après une cyberattaque"
 coverTitle: "SUEZ coupe ses portails"
 coverKicker: "Tout sur mon eau · 24 décembre 2026"
 date: 2026-12-24
 format: "article"
 showHero: False
 tags: ["SUEZ", "Eau", "Collectivités", "Espace client", "Hameçonnage"]
-summary: "Depuis le 24 décembre, le portail Tout sur mon eau de SUEZ et une vingtaine de sites d'abonnés de collectivités affichent un message de suspension « à la suite d'une cyberattaque ». Aucune fuite de données ni coupure d'eau n'est confirmée."
+summary: "Depuis le 24 décembre, le portail Tout sur mon eau de SUEZ et plus de vingt sites d'abonnés de collectivités affichent un message de suspension « à la suite d'une cyberattaque ». Aucune fuite de données ni coupure d'eau n'est confirmée."
 authors:
     - "gabin"
 ---
@@ -16,7 +16,7 @@ Depuis le 24 décembre, Tout sur mon eau, le portail national des abonnés de SU
 ![Message affiché à la place du portail Tout sur mon eau](bandeau-suez.png)
 *La [page d'accueil de Tout sur mon eau](https://www.toutsurmoneau.fr/), le 27 décembre 2026.*
 
-## Une vingtaine de services d'eau concernés
+## Plus de vingt services d'eau concernés
 
 Le même message s'affiche sur des portails exploités par SUEZ pour le compte de collectivités. FrenchBreaches, qui a passé en revue ces sites depuis le 25 décembre, en compte 26 avec le bandeau de cyberattaque au 26 décembre, dont Eaux de Calais, Eau du Dunkerquois, Eau d'Orléans Métropole, Eau Grand Avignon, l'assainissement de Toulouse Métropole et la Société des Eaux de l'Ouest Parisien. Cette liste n'est pas exhaustive. Selon le même site, SUEZ a confirmé à France 3 que l'application mobile Tout sur mon eau était aussi touchée et que la distribution d'eau fonctionnait normalement.
 
