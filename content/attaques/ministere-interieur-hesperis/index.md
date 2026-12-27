@@ -1,5 +1,5 @@
 ---
-title: "Ministère de l'Intérieur : des connexions malveillantes vers Hesperis, l'accès mobile aux messageries des agents, la DGSI saisie"
+title: "Ministère de l'Intérieur : des connexions malveillantes vers Hesperis, l'accès mobile aux messageries"
 coverTitle: "Beauvau coupe Hesperis"
 coverKicker: "Ministère de l'Intérieur · 24 décembre 2026"
 date: 2026-12-24
