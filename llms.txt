@@ -52,13 +52,13 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [Anacron : une porte dérobée est restée un an dans Debian testing et a atteint Ubuntu 26.10 avant d'être découverte par Google](https://laminutecyber.fr/vulnerabilit%C3%A9s/anacron-porte-derobee/) : Une modification acceptée dans anacron en décembre 2025 cachait une porte dérobée capable d'exécuter un fichier précis en root. Debian testing, Kali et Ubuntu 26.10 sont touchés, pas les versions stables ni LTS. Il faut passer à 2.3-53.1 ou 2.3-50ubuntu1.1. — 2026-12-24
 
 
+- [Windows : la signature SMB peut être contrefaite, pas de correctif, Microsoft publie trois contournements](https://laminutecyber.fr/vulnerabilit%C3%A9s/windows-smb-signature-gmac/) : Une faiblesse du protocole SMB 3.1.1 permet à un attaquant qui intercepte le trafic de contrefaire des messages signés avec AES-GMAC. Samba a corrigé le 10 décembre ; Windows attend son correctif et Microsoft conseille d'imposer le chiffrement SMB d'ici là. — 2026-12-23
+
+
 - [iPhone : Apple corrige une faille de la sauvegarde exploitée dans des attaques ciblées, passez à iOS 27.3.1](https://laminutecyber.fr/vulnerabilit%C3%A9s/apple-ios-mobilebackup-cve-2026-145459/) : Le 21 décembre, Apple a publié iOS et iPadOS 27.3.1 pour corriger CVE-2026-145459, une faille de la sauvegarde (MobileBackup) qui permet d'exécuter du code via une base SQLite piégée. Apple dit qu'elle a pu être exploitée contre des personnes ciblées. — 2026-12-21
 
 
 - [Keycloak : une faille critique permet de se connecter comme n'importe quel utilisateur, son exploitation est soupçonnée](https://laminutecyber.fr/vulnerabilit%C3%A9s/keycloak-prise-de-compte/) : Corrigée le 15 décembre dans Keycloak 26.8.3, la faille CVE-2026-127227 permet, avec un simple compte chez un fournisseur d'identité externe, de se connecter comme n'importe quel utilisateur, administrateurs compris. Une preuve de concept est publique et des intrusions où elle aurait servi font l'objet d'enquêtes. — 2026-12-20
-
-
-- [Noyau Linux : Project Zero déclenche la faille TCP CVE-2026-98432 sans MPTCP](https://laminutecyber.fr/vulnerabilit%C3%A9s/linux-tcp-cve-2026-98432/) : Jann Horn, de Google Project Zero, montre qu'une connexion TCP ordinaire et des fragments IP suffisent à atteindre la faille critique CVE-2026-98432 du noyau Linux. Désactiver Multipath TCP ne protège donc pas : seul le noyau corrigé règle le problème. — 2026-12-18
 
 
 
