@@ -24,18 +24,19 @@ C'est gênant parce que Windows 11 et Server 2022 négocient AES-GMAC automatiqu
 
 ## Ce qu'il faut faire
 
-Microsoft propose trois contournements, à choisir selon l'environnement :
+Microsoft propose trois contournements :
 
 - **imposer le chiffrement SMB** sur les serveurs et les clients. C'est la seule option sûre pour les systèmes en SMB sur RDMA, qui plantent (écran bleu 0x27) avec un autre algorithme de signature ;
 - retirer AES-GMAC de l'ordre des algorithmes de signature, pour se replier sur AES-CMAC (redémarrage nécessaire) ;
-- désactiver SMB Multichannel, au prix de fortes pertes de performances.
+- désactiver SMB Multichannel, au prix de fortes pertes de performances avec plusieurs cartes réseau ou en RDMA.
 
-Microsoft conseille aussi de limiter le port 445 aux segments de réseau de confiance. Côté Linux et NAS, Samba a retiré AES-GMAC le 10 décembre : **mettre à jour vers 4.25.3, 4.24.10 ou 4.23.14**. Toutes les versions depuis la 4.15.0 sont concernées, et le CERT-FR a relayé ces correctifs le 11 décembre. Microsoft n'a pas donné de date pour son correctif. Le prochain Patch Tuesday tombe le 12 janvier.
+Microsoft recommande aussi de restreindre le port 445 aux réseaux de confiance. Côté Linux et NAS, Samba a retiré AES-GMAC le 10 décembre (versions 4.25.3, 4.24.10 et 4.23.14). Toutes les versions depuis la 4.15.0 sont concernées, et le CERT-FR a relayé ces correctifs le 11 décembre. Le 17 décembre, Samba a publié d'autres correctifs : **mettre à jour vers 4.25.4, 4.24.11 ou 4.23.15**. Microsoft n'a pas daté son correctif ; le prochain Patch Tuesday tombe le 12 janvier.
 
 ## Sources
 
 - [Microsoft : avis ADV260003](https://msrc.microsoft.com/update-guide/advisory/ADV260003)
 - [Samba : avis CVE-2026-126983](https://www.samba.org/samba/security/CVE-2026-126983.html)
 - [CERT-FR : avis CERTFR-2026-AVI-1727 sur Samba](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/)
+- [Samba : versions de sécurité du 17 décembre](https://www.samba.org/samba/history/security.html)
 - [Microsoft Learn : la signature SMB](https://learn.microsoft.com/fr-fr/windows-server/storage/file-server/smb-signing)
 - [Microsoft Learn : sécurité SMB et AES-128-GMAC](https://learn.microsoft.com/fr-fr/windows-server/storage/file-server/smb-security)
