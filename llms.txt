@@ -69,6 +69,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [Cadastre.gouv.fr : Bercy confirme une intrusion et un vol de données, le portail coupé depuis le 24 décembre](https://laminutecyber.fr/attaques/cadastre-gouv-fr-vol-donnees/) : Une intrusion sur le service de consultation du plan cadastral, dans la nuit du 23 au 24 décembre, a conduit à un vol de données : comptes utilisateurs et documentation cadastrale, propriétaires compris. Le nombre de personnes concernées n'est pas connu. — 2026-12-28
+
+
 - [Réservations d'hôtel volées et faux WhatsApp : Dayuse, Campanile et une année de fuites chez les prestataires](https://laminutecyber.fr/attaques/reservations-hotel-whatsapp/) : Dayuse, Campanile et le CRM hôtelier Experience CRM confirment en une semaine des accès à des réservations. Le scénario est connu depuis Medialog : les escrocs citent le vrai séjour sur WhatsApp et réclament la carte bancaire. — 2026-12-26
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Amendes.gouv.fr : le paiement en ligne suspendu après la diffusion revendiquée de 2,7 millions d'amendes](https://laminutecyber.fr/attaques/amendes-gouv-paiement-suspendu/) : Le ministère de l'Intérieur a suspendu le télépaiement des contraventions après qu'un pirate a diffusé des fichiers attribués à amendes.gouv.fr. L'État affirme qu'aucune donnée personnelle n'est concernée, mais les fichiers contiendraient des numéros de carte partiels. — 2026-12-24
-
-
-- [OPPER : le prestataire d'abonnements de dizaines de journaux piraté, des données d'abonnés consultées](https://laminutecyber.fr/attaques/opper-abonnements-presse/) : OPPER, qui gère les abonnements de nombreux titres de presse, confirme qu'une attaque contre son outil Mahalo a exposé des données d'abonnés et de facturation chez environ 40 de ses 400 clients. Le Point, L'Humanité, Charlie Hebdo et L'Express ont prévenu leurs lecteurs. — 2026-12-22
 
 
 
