@@ -23,9 +23,6 @@ Toutes les organisations sous Microsoft 365 qui font encore envoyer des courriel
 
 En janvier 2026, Microsoft annonçait une désactivation par défaut fin décembre, que les administrateurs pourraient annuler, et une date de retrait définitif fixée au second semestre 2027. Le billet de l'équipe Exchange publié en décembre change la donne : la désactivation est repoussée à fin janvier, mais le réglage `SmtpClientAuthenticationDisabled` ne permet plus d'y échapper. La seule exception passe par un diagnostic en libre-service, limité à 50 boîtes et valable jusqu'au 31 mars 2027. Sous le billet, des administrateurs protestent contre ce délai raccourci ; la seule réponse obtenue annonce de nouvelles informations avant le 31 mars.
 
-![Extrait du billet de l'équipe Exchange de Microsoft sur la désactivation de l'authentification basique pour SMTP AUTH](billet-exchange.png)
-*Le [billet de l'équipe Exchange](https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078) publié le 16 décembre 2026.*
-
 ## Ce qu'il faut faire
 
 Ouvrez dès maintenant le rapport SMTP AUTH Clients Submission du centre d'administration Exchange pour lister les boîtes concernées. Passez chaque appareil ou logiciel à OAuth s'il le permet ; sinon, Microsoft documente le relais SMTP par connecteur ou l'envoi direct. Pour ce qui ne sera pas prêt, demandez l'exemption avec le diagnostic (rôle d'administrateur global ou Exchange requis). Microsoft prévient : les messages bloqués le seront « par conception », sans escalade urgente possible.

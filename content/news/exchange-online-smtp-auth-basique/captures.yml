@@ -1,5 +1,0 @@
-- fichier: billet-exchange.png
-  url: https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078
-  texte: "Please do not wait until your tenant is affected"
-  jusqua: "We encourage administrators who still need"
-  masquer: ["#onetrust-banner-sdk", "#wcpConsentBannerCtrl"]
