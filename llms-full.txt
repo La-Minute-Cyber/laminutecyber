@@ -51,6 +51,52 @@ La DGFiP annonce l'« information réglementaire des usagers », sans date. Le
 ---
 
 
+## Mistral AI : un intrus a eu accès à des bacs à sable de Vibe début novembre, les clients invités à changer leurs secrets
+
+- URL canonique : <https://laminutecyber.fr/attaques/mistral-vibe-bacs-a-sable/>
+- Date de publication : 2026-12-27
+- Dernière modification : 2026-12-29
+- Rubrique : attaques
+- Mots-clés : Mistral AI, Vibe, IA, GitHub, Secrets, Fuite de données
+
+
+Mistral AI a prévenu le 24 décembre des clients de Vibe qu'un tiers avait accédé, les 3 et 4 novembre, à des bacs à sable où tournent ses agents. L'entreprise ne sait pas ce qui a été copié et demande de révoquer les secrets qui ont pu s'y trouver.
+
+
+
+
+Mistral AI a confirmé dimanche 27 décembre à l'AFP un « incident de sécurité » survenu début novembre. Un tiers a accédé à un nombre limité de bacs à sable de Vibe, les environnements temporaires où travaille son assistant de code et de bureautique. Seuls ceux créés les 3 et 4 novembre et actifs pendant l'attaque ont pu être atteints. Mistral dit avoir contenu l'accès « en quelques heures », révoqué les « identifiants systèmes volés » et fermé les bacs à sable concernés. La notification aux clients date du 24 décembre, selon l'AFP.
+
+### Ce qui a pu être lu
+
+Selon la documentation de Mistral, chaque session Vibe Code tourne dans son propre bac à sable, avec le dépôt cloné et un jeton GitHub qui peut pousser des commits et ouvrir des pull requests au nom de l'utilisateur. D'après le courriel aux clients, cité par The Hacker News, un bac à sable touché a pu contenir du code source, des fichiers envoyés à Vibe, l'historique des sessions, ainsi que les identifiants et secrets qui y auraient été stockés. « Nous ne pouvons pas confirmer précisément quelles données étaient présentes […] ni ce qui a été copié », écrit l'entreprise. Elle n'a dit ni comment l'intrus est entré ni combien de clients sont touchés, et n'a publié aucun avis de sécurité.
+
+![Les étapes de l'incident des bacs à sable Vibe, du contenu d'une session à la notification des clients](bacs-a-sable.png)
+
+### Des traces déjà effacées
+
+Lire une copie déjà clonée ne laisse aucune trace chez GitHub, et les événements Git, dont les clonages, ne sont gardés que sept jours dans le journal d'audit des organisations GitHub Enterprise Cloud : ceux du début novembre avaient disparu bien avant le courriel de Mistral. La documentation de Mistral conseillait d'ailleurs de n'y exposer aucun secret de production.
+
+![Extrait de la documentation de Mistral sur les identifiants accessibles depuis un bac à sable Vibe](doc-mistral-sandbox.png)
+*La [documentation du bac à sable de Vibe Code](https://docs.mistral.ai/vibe/code/web/sandbox-environment), section « Credentials and access ».*
+
+### Ce qu'il faut faire
+
+Si vous avez lancé des tâches Vibe les 3 ou 4 novembre, révoquez et remplacez, auprès du service qui les a émis, tous les secrets que ces tâches ont pu utiliser : fermer le bac à sable ne les a pas invalidés. Revoyez les droits de l'application GitHub de Mistral et fouillez les journaux encore disponibles. Rien de public n'indique à ce jour qu'un jeton volé ait servi.
+
+### Sources
+
+- [Documentation de Mistral : environnement du bac à sable Vibe Code](https://docs.mistral.ai/vibe/code/web/sandbox-environment)
+- [Documentation de Mistral : dépôts GitHub et permissions](https://docs.mistral.ai/vibe/code/web/github-repositories-permissions)
+- [Avis de sécurité de Mistral AI](https://docs.mistral.ai/resources/security-advisories) (aucune entrée sur cet incident au 29 décembre)
+- [Documentation de GitHub Enterprise Cloud : consulter le journal d'audit d'une organisation](https://docs.github.com/en/enterprise-cloud@latest/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization) (rétention des événements Git)
+- [BFM avec l'AFP, 28 décembre 2026](https://www.bfmtv.com/tech/cybersecurite/l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-francais-de-l-ia-mistral-revele-avoir-ete-victime-d-un-incident-de-securite-en-novembre_AD-202612280157.html)
+- [The Hacker News, 28 décembre 2026](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) (extraits du courriel aux clients)
+
+
+---
+
+
 ## Réservations d'hôtel volées et faux WhatsApp : Dayuse, Campanile et une année de fuites chez les prestataires
 
 - URL canonique : <https://laminutecyber.fr/attaques/reservations-hotel-whatsapp/>
@@ -444,6 +490,47 @@ Microsoft recommande aussi de restreindre le port 445 aux réseaux de confiance.
 - [Samba : versions de sécurité du 17 décembre](https://www.samba.org/samba/history/security.html)
 - [Microsoft Learn : la signature SMB](https://learn.microsoft.com/fr-fr/windows-server/storage/file-server/smb-signing)
 - [Microsoft Learn : sécurité SMB et AES-128-GMAC](https://learn.microsoft.com/fr-fr/windows-server/storage/file-server/smb-security)
+
+
+---
+
+
+## Exchange Online : l'envoi SMTP en authentification basique coupé par défaut à partir de fin janvier
+
+- URL canonique : <https://laminutecyber.fr/news/exchange-online-smtp-auth-basique/>
+- Date de publication : 2026-12-23
+- Dernière modification : 2026-12-29
+- Rubrique : news
+- Mots-clés : Microsoft 365, Exchange Online, SMTP, OAuth, Authentification
+
+
+Microsoft désactivera à partir de fin janvier 2027 l'envoi de courriels par SMTP AUTH avec identifiant et mot de passe dans Exchange Online. Imprimantes, scanners et logiciels qui n'auront pas migré vers OAuth ne pourront plus envoyer, sauf exemption limitée au 31 mars.
+
+
+
+
+Microsoft a confirmé le 23 décembre, dans le message MC1603745 du centre de messages Microsoft 365, la coupure par défaut de l'authentification basique pour l'envoi de courriels par SMTP AUTH dans Exchange Online. Le déploiement commencera fin janvier 2027 et se fera progressivement jusqu'à mi-mars ; Microsoft demande d'agir avant le 29 janvier. Une fois la bascule arrivée sur un tenant, les appareils, applications et scripts qui envoient encore avec un identifiant et un mot de passe ne pourront plus envoyer, sauf exemption.
+
+### Qui est concerné
+
+Toutes les organisations sous Microsoft 365 qui font encore envoyer des courriels par smtp.office365.com avec un simple mot de passe : imprimantes multifonctions qui envoient les numérisations, logiciels métier, alertes de supervision, vieux scripts. Microsoft qualifie cette méthode d'ancienne et de moins sûre, et sa documentation rappelle qu'elle n'est pas compatible avec les paramètres de sécurité par défaut de Microsoft Entra ID.
+
+![Les étapes à suivre avant la coupure de l'envoi SMTP en authentification basique dans Exchange Online](calendrier.png)
+
+### Un calendrier raccourci
+
+En janvier 2026, Microsoft annonçait une désactivation par défaut fin décembre, que les administrateurs pourraient annuler, et promettait d'annoncer au second semestre 2027 la date du retrait définitif. Le billet de l'équipe Exchange publié en décembre modifie ce calendrier : la désactivation est repoussée à fin janvier, mais le réglage `SmtpClientAuthenticationDisabled` ne permet plus d'y échapper. La seule exception passe par un diagnostic en libre-service, limité à 50 boîtes et valable jusqu'au 31 mars 2027. Sous le billet, des administrateurs protestent contre ce délai raccourci ; la seule réponse obtenue annonce de nouvelles informations avant le 31 mars.
+
+### Ce qu'il faut faire
+
+Ouvrez dès maintenant le rapport SMTP AUTH Clients Submission du centre d'administration Exchange pour lister les boîtes concernées. Passez chaque appareil ou logiciel à OAuth s'il le permet ; sinon, Microsoft documente le relais SMTP par connecteur ou l'envoi direct. Pour ce qui ne sera pas prêt, demandez l'exemption avec le diagnostic (rôle d'administrateur global ou Exchange requis). Microsoft prévient : les messages bloqués le seront « par conception », sans escalade urgente possible.
+
+### Sources
+
+- [Message MC1603745 du centre de messages Microsoft 365, 23 décembre 2026](https://mc.merill.net/message/MC1603745) (archive publique)
+- [Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon, équipe Exchange, 16 décembre 2026](https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078)
+- [Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline, équipe Exchange, 27 janvier 2026, révisé le 22 décembre](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835)
+- [Configurer un appareil multifonction ou une application pour envoyer du courrier avec Microsoft 365, Microsoft Learn](https://learn.microsoft.com/fr-fr/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365)
 
 
 ---

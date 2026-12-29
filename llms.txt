@@ -23,6 +23,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [Exchange Online : l'envoi SMTP en authentification basique coupé par défaut à partir de fin janvier](https://laminutecyber.fr/news/exchange-online-smtp-auth-basique/) : Microsoft désactivera à partir de fin janvier 2027 l'envoi de courriels par SMTP AUTH avec identifiant et mot de passe dans Exchange Online. Imprimantes, scanners et logiciels qui n'auront pas migré vers OAuth ne pourront plus envoyer, sauf exemption limitée au 31 mars. — 2026-12-23
+
+
 - [ShinyHunters : la justice américaine inculpe deux Français accusés d'avoir tenu BreachForums](https://laminutecyber.fr/news/shinyhunters-breachforums-inculpation/) : Un acte d'accusation levé le 21 décembre à Seattle vise deux Français de 23 et 27 ans, présentés comme membres de ShinyHunters et fondateurs de BreachForums. Détenus en France depuis 2025, ils doivent y être jugés. — 2026-12-21
 
 
@@ -33,9 +36,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Faux conseiller bancaire : le Parlement européen adopte le remboursement des victimes, pas avant fin 2028](https://laminutecyber.fr/news/dsp3-remboursement-faux-conseiller/) : Le 15 décembre, le Parlement européen a approuvé le règlement sur les services de paiement et la DSP3. Quand un escroc se fait passer pour la banque, celle-ci devra rembourser la victime qui a prévenu sa banque et porté plainte. Les règles ne s'appliqueront pas avant fin 2028. — 2026-12-15
-
-
-- [Londres accuse Moscou d'une cyberattaque inédite contre son secteur énergétique](https://laminutecyber.fr/news/londres-accuse-moscou/) : Le 14 décembre 2026, Londres a attribué au Centre 16 du FSB une cyberattaque menée en juin contre une cible de son secteur énergétique, la première opération offensive connue menée par l'État russe contre le Royaume-Uni. Selon Downing Street, l'impact a été limité ; Moscou dément. — 2026-12-14
 
 
 
@@ -72,6 +72,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [Cadastre.gouv.fr : Bercy confirme une intrusion et un vol de données, le portail coupé depuis le 24 décembre](https://laminutecyber.fr/attaques/cadastre-gouv-fr-vol-donnees/) : Une intrusion sur le service de consultation du plan cadastral, dans la nuit du 23 au 24 décembre, a conduit à un vol de données : comptes utilisateurs et documentation cadastrale, propriétaires compris. Le nombre de personnes concernées n'est pas connu. — 2026-12-28
 
 
+- [Mistral AI : un intrus a eu accès à des bacs à sable de Vibe début novembre, les clients invités à changer leurs secrets](https://laminutecyber.fr/attaques/mistral-vibe-bacs-a-sable/) : Mistral AI a prévenu le 24 décembre des clients de Vibe qu'un tiers avait accédé, les 3 et 4 novembre, à des bacs à sable où tournent ses agents. L'entreprise ne sait pas ce qui a été copié et demande de révoquer les secrets qui ont pu s'y trouver. — 2026-12-27
+
+
 - [Réservations d'hôtel volées et faux WhatsApp : Dayuse, Campanile et une année de fuites chez les prestataires](https://laminutecyber.fr/attaques/reservations-hotel-whatsapp/) : Dayuse, Campanile et le CRM hôtelier Experience CRM confirment en une semaine des accès à des réservations. Le scénario est connu depuis Medialog : les escrocs citent le vrai séjour sur WhatsApp et réclament la carte bancaire. — 2026-12-26
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Ministère de l'Intérieur : des connexions malveillantes vers Hesperis, l'accès mobile aux messageries](https://laminutecyber.fr/attaques/ministere-interieur-hesperis/) : Alerté par l'ANSSI, le ministère de l'Intérieur a coupé Hesperis, le système de gestion des téléphones professionnels qui donne accès aux boîtes mail. Moins d'une vingtaine de comptes sur 15 000 seraient touchés ; la DGSI enquête sur une possible ingérence étrangère. — 2026-12-24
-
-
-- [Amendes.gouv.fr : le paiement en ligne suspendu après la diffusion revendiquée de 2,7 millions d'amendes](https://laminutecyber.fr/attaques/amendes-gouv-paiement-suspendu/) : Le ministère de l'Intérieur a suspendu le télépaiement des contraventions après qu'un pirate a diffusé des fichiers attribués à amendes.gouv.fr. L'État affirme qu'aucune donnée personnelle n'est concernée, mais les fichiers contiendraient des numéros de carte partiels. — 2026-12-24
 
 
 
