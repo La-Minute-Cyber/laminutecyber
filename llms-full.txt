@@ -234,7 +234,7 @@ Le 24 décembre, PaperCut a annoncé une mise à jour de sécurité de ses logic
 
 ### Qui est concerné
 
-Toutes les versions de NG et MF jusqu'à 26.0.7 et 25.0.14, y compris celles du 10 décembre. Les correctifs arriveront dans les versions 26.0.8 et 25.0.15. Rien n'est prévu pour la version 24 et les précédentes : il faut passer à la version 26. PaperCut Hive, Pocket, Mobility Print et Print Deploy ne sont pas touchés.
+Toutes les versions de NG et MF jusqu'à 26.0.7 et 25.0.14, y compris celles du 10 décembre. Rien n'est prévu pour la version 24 et les précédentes : il faut passer à la version 26. PaperCut Hive, Pocket, Mobility Print et Print Deploy ne sont pas touchés.
 
 Selon PaperCut, les chaînes d'exploitation ont été trouvées par des experts extérieurs et par le laboratoire de recherche en sécurité d'Anthropic, qui a repéré l'activité et reproduit des exploits dans son laboratoire avec l'aide de son modèle Claude. L'éditeur pense que la date a été choisie pour profiter des effectifs réduits des fêtes.
 
@@ -248,13 +248,16 @@ C'est la deuxième campagne assistée par IA contre ces serveurs en quelques moi
 *Extrait de l'[alerte CERTFR-2026-ALE-025](https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/) du CERT-FR, 24 décembre 2026.*
 
 - **Bloquer tout accès depuis Internet** au serveur, y compris par un proxy inverse. Pour l'accès à distance, passer par un VPN : changer de port ne protège pas.
-- Chercher les traces listées par l'éditeur : comptes administrateurs inconnus, extensions inconnues dans `server/lib-ext/`, fichier `server.log` absent ou tronqué, redémarrages inexpliqués, connexions sortantes vers des adresses inconnues.
-- Réserver un créneau pour installer **26.0.8 ou 25.0.15** dès leur sortie : selon PaperCut, des robots savent désormais exploiter un correctif en 24 à 48 heures.
+- Chercher les traces listées par l'éditeur : comptes administrateurs inconnus, extensions inconnues dans `server/lib-ext/`, fichier `server.log` absent ou tronqué, redémarrages inexpliqués, connexions sortantes vers des adresses inconnues, dont 89.124.117.240.
+- Installer **26.0.8 ou 25.0.15**, disponibles depuis le 29 décembre : selon PaperCut, des robots savent désormais exploiter un correctif en 24 à 48 heures.
 
 En cas de compromission, l'éditeur conseille de réinstaller entièrement le serveur à partir d'une sauvegarde antérieure à l'intrusion.
 
+*Mise à jour du 29/12 : les versions 26.0.8 et 25.0.15 sont sorties. Le [bulletin de PaperCut](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/) décrit sept failles, dont deux notées 9,2 sur 10, que les attaques enchaînaient jusqu'à quatre pour exécuter du code à distance. L'éditeur fait état d'un « petit nombre » d'attaques.*
+
 ### Sources
 
+- [PaperCut : bulletin de sécurité du 29 décembre 2026](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/)
 - [PaperCut : annonce de la mise à jour du 29 décembre](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/)
 - [Alerte du CERT-FR CERTFR-2026-ALE-025](https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/)
 - [PaperCut : bulletin de sécurité du 10 décembre 2026](https://www.papercut.com/kb/Main/security-bulletin-dec-2026/)
