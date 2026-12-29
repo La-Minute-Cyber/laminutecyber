@@ -22,14 +22,16 @@ Le même message s'affiche sur des portails exploités par SUEZ pour le compte d
 
 ## Ce qu'on ne sait pas
 
-SUEZ n'a publié aucun communiqué sur son site au 27 décembre. On ne connaît ni la date de l'intrusion, ni sa nature, ni la date de retour des services. Aucune fuite de données personnelles n'a été confirmée, et aucune revendication n'a été repérée.
+SUEZ n'a publié aucun communiqué sur son site. Son bandeau date désormais la cyberattaque du 22 décembre, deux jours avant la suspension, mais on ne connaît ni sa nature ni la date de retour des services. Aucune fuite de données personnelles n'a été confirmée, et aucune revendication n'a été repérée.
 
 ## Ce qu'il faut faire
 
-Pendant la coupure, les démarches passent par le centre de relation client, au numéro imprimé sur la facture. Une coupure très médiatisée sert souvent de prétexte aux escrocs : un e-mail ou un SMS qui annonce une « régularisation » de facture d'eau ou un remboursement, avec un lien de paiement, ne vient pas de SUEZ tant que ses sites sont fermés. En cas de doute, appeler ce numéro plutôt que de cliquer.
+Pendant la coupure, les démarches passent par le centre de relation client, au numéro imprimé sur la facture ; les factures se paient par carte au téléphone ou par virement. Une coupure très médiatisée sert souvent de prétexte aux escrocs : un e-mail ou un SMS qui annonce une « régularisation » de facture d'eau ou un remboursement, avec un lien de paiement, ne vient pas de SUEZ tant que ses sites sont fermés. En cas de doute, appeler ce numéro plutôt que de cliquer.
+
+*Mise à jour du 29/12 : le bandeau de Tout sur mon eau, modifié, date la cyberattaque du 22 décembre ; l'article disait cette date inconnue.*
 
 ## Sources
 
-- [Tout sur mon eau : message de suspension](https://www.toutsurmoneau.fr/) (lu le 27 décembre 2026)
+- [Tout sur mon eau : message de suspension](https://www.toutsurmoneau.fr/) (lu le 27 décembre 2026, puis le 29 décembre 2026 dans sa nouvelle version)
 - [FrenchBreaches : recensement des portails suspendus](https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h)
 - [Le Monde Informatique : cyberattaques en série à Noël](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies)
