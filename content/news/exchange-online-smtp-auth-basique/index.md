@@ -1,7 +1,7 @@
 ---
 title: "Exchange Online : l'envoi SMTP en authentification basique coupé par défaut à partir de fin janvier"
-coverTitle: "SMTP AUTH coupé"
-coverKicker: "Exchange Online · fin janvier 2027"
+coverTitle: "SMTP AUTH basique"
+coverKicker: "Coupé par défaut · fin janvier 2027"
 date: 2026-12-23
 format: "article"
 showHero: False
@@ -21,7 +21,7 @@ Toutes les organisations sous Microsoft 365 qui font encore envoyer des courriel
 
 ## Un calendrier raccourci
 
-En janvier 2026, Microsoft annonçait une désactivation par défaut fin décembre, que les administrateurs pourraient annuler, et une date de retrait définitif fixée au second semestre 2027. Le billet de l'équipe Exchange publié en décembre change la donne : la désactivation est repoussée à fin janvier, mais le réglage `SmtpClientAuthenticationDisabled` ne permet plus d'y échapper. La seule exception passe par un diagnostic en libre-service, limité à 50 boîtes et valable jusqu'au 31 mars 2027. Sous le billet, des administrateurs protestent contre ce délai raccourci ; la seule réponse obtenue annonce de nouvelles informations avant le 31 mars.
+En janvier 2026, Microsoft annonçait une désactivation par défaut fin décembre, que les administrateurs pourraient annuler, et promettait d'annoncer au second semestre 2027 la date du retrait définitif. Le billet de l'équipe Exchange publié en décembre modifie ce calendrier : la désactivation est repoussée à fin janvier, mais le réglage `SmtpClientAuthenticationDisabled` ne permet plus d'y échapper. La seule exception passe par un diagnostic en libre-service, limité à 50 boîtes et valable jusqu'au 31 mars 2027. Sous le billet, des administrateurs protestent contre ce délai raccourci ; la seule réponse obtenue annonce de nouvelles informations avant le 31 mars.
 
 ## Ce qu'il faut faire
 
