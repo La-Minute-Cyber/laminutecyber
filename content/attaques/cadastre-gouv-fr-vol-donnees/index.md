@@ -16,7 +16,7 @@ Le service de consultation du plan cadastral, cadastre.gouv.fr, a subi une intru
 
 ## Ce qui a été pris
 
-Selon la foire aux questions du ministère, deux ensembles sont touchés : les comptes utilisateurs de cadastre.gouv.fr et la documentation cadastrale, avec les parcelles, les locaux et les propriétaires des biens. Un propriétaire peut donc être concerné sans avoir jamais ouvert de compte sur le site. Le nombre de personnes reste inconnu : l'« analyse complète » des volumes n'est « pas terminée à ce stade », selon Bercy. Les espaces Finances publiques d'impots.gouv.fr ne sont pas concernés. Le mode d'entrée n'est pas connu.
+Selon la foire aux questions du ministère, deux ensembles sont touchés : les comptes utilisateurs de cadastre.gouv.fr et la documentation cadastrale, avec les parcelles, les locaux et les propriétaires des biens. Un propriétaire peut donc être concerné sans avoir jamais ouvert de compte sur le site. Le nombre de personnes reste inconnu : les « investigations approfondies se poursuivent », selon le communiqué. Les espaces Finances publiques d'impots.gouv.fr ne sont pas concernés. Le mode d'entrée n'est pas connu.
 
 ![Chronologie des incidents rendus publics à la DGFiP en 2026, de FICOBA en février à cadastre.gouv.fr en décembre](chronologie.png)
 
@@ -31,7 +31,7 @@ Le 26 novembre, la CNIL a mis le ministère de l'Action et des Comptes publics e
 
 La DGFiP annonce l'« information réglementaire des usagers », sans date. Le ministère met en garde contre des escroqueries par courriel ou téléphone rendues plus crédibles par ces données : un message qui cite votre parcelle ou votre bien ne prouve pas qu'il vient de l'administration. Ne donnez ni mot de passe ni coordonnées bancaires, et passez par impots.gouv.fr en tapant l'adresse vous-même. Si le mot de passe de votre compte cadastre sert ailleurs, changez-le sur ces autres services. Pendant la coupure, un plan se consulte en mairie ou sur cadastre.data.gouv.fr.
 
-*Mise à jour du 29/12 : dans le communiqué n° 1350 et la foire aux questions, désormais en ligne, la DGFiP annonce qu'elle saisira la CNIL et déposera plainte « très rapidement ».*
+*Mise à jour du 29/12 : dans le communiqué n° 1350, désormais en ligne, la DGFiP annonce qu'elle déposera plainte « très rapidement » ; la foire aux questions ajoute qu'elle saisira la CNIL.*
 
 ## Sources
 
