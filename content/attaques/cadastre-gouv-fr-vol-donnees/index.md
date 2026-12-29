@@ -12,11 +12,11 @@ authors:
   - "gabin"
 ---
 
-Le service de consultation du plan cadastral, cadastre.gouv.fr, a subi une intrusion et un vol de données dans la nuit du 23 au 24 décembre. Le ministère de l'Économie l'a annoncé lundi 28 décembre dans un communiqué cité par l'AFP : les services informatiques de la DGFiP ont détecté l'intrusion, puis coupé l'accès au portail le 24 décembre en début d'après-midi. C'est le quatrième incident rendu public à la DGFiP cette année, moins de trois semaines après une mise en demeure de la CNIL.
+Le service de consultation du plan cadastral, cadastre.gouv.fr, a subi une intrusion et un vol de données dans la nuit du 23 au 24 décembre. Le ministère de l'Économie l'a annoncé lundi 28 décembre dans un communiqué cité par l'AFP : les services informatiques de la DGFiP ont détecté l'intrusion, puis coupé l'accès au portail le 24 décembre en début d'après-midi. C'est le quatrième incident rendu public à la DGFiP cette année, moins de trois semaines après la publication d'une mise en demeure de la CNIL.
 
 ## Ce qui a été pris
 
-Selon la foire aux questions du ministère, citée par l'AFP, deux ensembles sont touchés : les comptes utilisateurs de cadastre.gouv.fr et la documentation cadastrale : les parcelles, les locaux et les propriétaires des biens. Un propriétaire peut donc être concerné sans avoir jamais ouvert de compte sur le site. Le nombre de personnes reste inconnu : l'analyse des volumes n'est « pas terminée à ce stade », selon Bercy. Les espaces Finances publiques d'impots.gouv.fr ne sont pas concernés. Le mode d'entrée n'est pas connu.
+Selon la foire aux questions du ministère, citée par l'AFP, deux ensembles sont touchés : les comptes utilisateurs de cadastre.gouv.fr et la documentation cadastrale, avec les parcelles, les locaux et les propriétaires des biens. Un propriétaire peut donc être concerné sans avoir jamais ouvert de compte sur le site. Le nombre de personnes reste inconnu : l'« analyse complète » des volumes n'est « pas terminée à ce stade », selon Bercy. Les espaces Finances publiques d'impots.gouv.fr ne sont pas concernés. Le mode d'entrée n'est pas connu.
 
 ![Chronologie des incidents rendus publics à la DGFiP en 2026, de FICOBA en février à cadastre.gouv.fr en décembre](chronologie.png)
 
