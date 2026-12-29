@@ -12,11 +12,11 @@ authors:
   - "gabin"
 ---
 
-Le service de consultation du plan cadastral, cadastre.gouv.fr, a subi une intrusion et un vol de données dans la nuit du 23 au 24 décembre. Le ministère de l'Économie l'a annoncé lundi 28 décembre dans un communiqué cité par l'AFP : les services informatiques de la DGFiP ont détecté l'intrusion, puis coupé l'accès au portail le 24 décembre en début d'après-midi. C'est le quatrième incident rendu public à la DGFiP cette année, moins de trois semaines après la publication d'une mise en demeure de la CNIL.
+Le service de consultation du plan cadastral, cadastre.gouv.fr, a subi une intrusion et un vol de données dans la nuit du 23 au 24 décembre. Le ministère de l'Économie l'a annoncé lundi 28 décembre dans un [communiqué](https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/) : les services informatiques de la DGFiP ont détecté l'intrusion, puis coupé l'accès au portail le 24 décembre en début d'après-midi. C'est le quatrième incident rendu public à la DGFiP cette année, moins de trois semaines après la publication d'une mise en demeure de la CNIL.
 
 ## Ce qui a été pris
 
-Selon la foire aux questions du ministère, citée par l'AFP, deux ensembles sont touchés : les comptes utilisateurs de cadastre.gouv.fr et la documentation cadastrale, avec les parcelles, les locaux et les propriétaires des biens. Un propriétaire peut donc être concerné sans avoir jamais ouvert de compte sur le site. Le nombre de personnes reste inconnu : l'« analyse complète » des volumes n'est « pas terminée à ce stade », selon Bercy. Les espaces Finances publiques d'impots.gouv.fr ne sont pas concernés. Le mode d'entrée n'est pas connu.
+Selon la foire aux questions du ministère, deux ensembles sont touchés : les comptes utilisateurs de cadastre.gouv.fr et la documentation cadastrale, avec les parcelles, les locaux et les propriétaires des biens. Un propriétaire peut donc être concerné sans avoir jamais ouvert de compte sur le site. Le nombre de personnes reste inconnu : les « investigations approfondies se poursuivent », selon le communiqué. Les espaces Finances publiques d'impots.gouv.fr ne sont pas concernés. Le mode d'entrée n'est pas connu.
 
 ![Chronologie des incidents rendus publics à la DGFiP en 2026, de FICOBA en février à cadastre.gouv.fr en décembre](chronologie.png)
 
@@ -31,9 +31,12 @@ Le 26 novembre, la CNIL a mis le ministère de l'Action et des Comptes publics e
 
 La DGFiP annonce l'« information réglementaire des usagers », sans date. Le ministère met en garde contre des escroqueries par courriel ou téléphone rendues plus crédibles par ces données : un message qui cite votre parcelle ou votre bien ne prouve pas qu'il vient de l'administration. Ne donnez ni mot de passe ni coordonnées bancaires, et passez par impots.gouv.fr en tapant l'adresse vous-même. Si le mot de passe de votre compte cadastre sert ailleurs, changez-le sur ces autres services. Pendant la coupure, un plan se consulte en mairie ou sur cadastre.data.gouv.fr.
 
+*Mise à jour du 29/12 : dans le communiqué n° 1350, désormais en ligne, la DGFiP annonce qu'elle déposera plainte « très rapidement » ; la foire aux questions ajoute qu'elle saisira la CNIL.*
+
 ## Sources
 
+- [Communiqué de presse n° 1350 de Bercy et foire aux questions (PDF), 28 décembre 2026](https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/)
 - [Mise en demeure de la DGFiP, CNIL, 10 décembre 2026](https://www.cnil.fr/fr/mise-en-demeure-dgfip)
 - [Communiqué de presse n° 953 de Bercy sur les accès illégitimes de l'été, 14 août 2026](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-des-finances-publiques/)
 - [Rapport d'incident de l'ANSSI sur la DGFiP (PDF, 23 septembre 2026)](https://cyber.gouv.fr/documents/821/20260923_NP_TLPCLEAR_ANSSI_Rapport_incident_DGFIP.pdf)
-- [Le service de consultation du plan cadastral victime d'un vol de données, BFM avec l'AFP, 28 décembre 2026](https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html) (communiqué et foire aux questions du ministère, non retrouvés en ligne)
+- [Le service de consultation du plan cadastral victime d'un vol de données, BFM avec l'AFP, 28 décembre 2026](https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html)
