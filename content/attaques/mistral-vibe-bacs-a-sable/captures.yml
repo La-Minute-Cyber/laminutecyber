@@ -1,0 +1,5 @@
+- fichier: doc-mistral-sandbox.png
+  url: https://docs.mistral.ai/vibe/code/web/sandbox-environment
+  texte: "Credentials and access"
+  jusqua: "Filesystem and persistence"
+  masquer: ["#axeptio_overlay", ".axeptio_mount", "#axeptio_main_button", "#axeptio_btn", "[class*='axeptio']", "[id*='axeptio']"]
