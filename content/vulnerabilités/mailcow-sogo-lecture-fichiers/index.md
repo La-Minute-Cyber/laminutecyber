@@ -19,7 +19,7 @@ La faille est dans SOPE, le cadre logiciel sur lequel repose SOGo, développé p
 
 ![Schéma en quatre étapes : requête piégée, sortie du dossier des ressources, lecture de fichiers, accès à toutes les boîtes aux lettres](mecanisme.png)
 
-Le correctif est dans les sources de SOPE depuis plus de trois semaines, mais Alinto n'a publié aucune version de SOGo qui le contienne : la dernière, 5.12.14, date du 23 novembre. mailcow a donc intégré lui-même la correction dans son image de SOGo. Les installations de SOGo hors mailcow utilisent le même SOPE ; ce qu'un attaquant peut y lire dépend de leur configuration.
+Selon mailcow, le correctif est dans les sources de SOPE depuis plus de trois semaines, mais Alinto n'a publié aucune version de SOGo qui le contienne : la dernière, 5.12.14, date du 23 novembre. mailcow a donc intégré lui-même la correction dans son image de SOGo. Les installations de SOGo hors mailcow utilisent le même SOPE ; ce qu'un attaquant peut y lire dépend de leur configuration.
 
 ![Extrait des notes de version 2026-12b de mailcow : la faille de SOGo permet de lire les fichiers du conteneur sans connexion et d'accéder à toutes les boîtes aux lettres](notes-mailcow.png)
 *Extrait des [notes de version 2026-12b](https://mailcow.email/posts/2026/release-2026-12/) de mailcow, 28 décembre 2026.*
