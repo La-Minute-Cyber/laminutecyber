@@ -35,7 +35,7 @@ En cas de compromission, l'éditeur conseille de réinstaller entièrement le se
 
 *Mise à jour du 29/12 : les versions 26.0.8 et 25.0.15 sont sorties. Le [bulletin de PaperCut](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/) décrit sept failles, dont deux notées 9,2 sur 10, que les attaques enchaînaient jusqu'à quatre pour exécuter du code à distance. L'éditeur fait état d'un « petit nombre » d'attaques.*
 
-*Mise à jour du 30/12 : la CISA a inscrit quatre failles de PaperCut NG/MF dans son [catalogue des failles exploitées](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) : trois du bulletin du 29 décembre et CVE-2026-94182, corrigée dès le 10 décembre. Les agences fédérales américaines ont jusqu'au 2 janvier pour corriger les plus graves.*
+*Mise à jour du 30/12 : la CISA a inscrit quatre failles de PaperCut NG/MF dans son [catalogue des failles exploitées](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) : trois du bulletin du 29 décembre et CVE-2026-94182, corrigée dès le 10 décembre. Les agences fédérales américaines ont jusqu'au 2 janvier pour corriger les deux plus graves, CVE-2026-94182 et CVE-2026-160619.*
 
 ## Sources
 
