@@ -46,6 +46,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [GLPI : une faille du plugin GenericObject et une faille de 2020 exploitées, selon la CISA](https://laminutecyber.fr/vulnerabilit%C3%A9s/glpi-genericobject-exploitee/) : La CISA a ajouté le 29 décembre à son catalogue des failles exploitées une faille du plugin GenericObject de GLPI, enchaînée avec une autre pour exécuter du code sans compte, et une faille de GLPI corrigée en 2020. — 2026-12-29
+
+
 - [PaperCut NG et MF : des serveurs exposés à Internet attaqués, pas de correctif avant le 29 décembre](https://laminutecyber.fr/vulnerabilit%C3%A9s/papercut-ng-mf-attaques/) : L'éditeur du logiciel de gestion d'impression PaperCut NG/MF signale l'exploitation ciblée de serveurs accessibles depuis Internet. Le correctif n'arrive que le 29 décembre : d'ici là, il faut couper l'accès depuis Internet et chercher des traces d'intrusion. — 2026-12-24
 
 
@@ -56,9 +59,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [iPhone : Apple corrige une faille de la sauvegarde exploitée dans des attaques ciblées, passez à iOS 27.3.1](https://laminutecyber.fr/vulnerabilit%C3%A9s/apple-ios-mobilebackup-cve-2026-145459/) : Le 21 décembre, Apple a publié iOS et iPadOS 27.3.1 pour corriger CVE-2026-145459, une faille de la sauvegarde (MobileBackup) qui permet d'exécuter du code via une base SQLite piégée. Apple dit qu'elle a pu être exploitée contre des personnes ciblées. — 2026-12-21
-
-
-- [Keycloak : une faille critique permet de se connecter comme n'importe quel utilisateur, son exploitation est soupçonnée](https://laminutecyber.fr/vulnerabilit%C3%A9s/keycloak-prise-de-compte/) : Corrigée le 15 décembre dans Keycloak 26.8.3, la faille CVE-2026-127227 permet, avec un simple compte chez un fournisseur d'identité externe, de se connecter comme n'importe quel utilisateur, administrateurs compris. Une preuve de concept est publique et des intrusions où elle aurait servi font l'objet d'enquêtes. — 2026-12-20
 
 
 
