@@ -10,13 +10,13 @@ authors:
     - "gabin"
 ---
 
-Le 24 décembre, PaperCut a annoncé une mise à jour de sécurité de ses logiciels de gestion d'impression NG et MF, prévue le 29 décembre à 10 h, heure de Sydney (le 28 à 23 h UTC). L'éditeur dit avoir connaissance d'« exploitations ciblées » de serveurs accessibles depuis Internet, au moyen d'attaques en plusieurs étapes « générées par intelligence artificielle ». Le CERT-FR a relayé l'alerte le jour même. Les failles et leurs identifiants CVE ne seront publiés qu'avec le correctif ; aucun nombre de victimes n'est donné.
+Le 24 décembre, PaperCut a annoncé une mise à jour de sécurité de ses logiciels de gestion d'impression NG et MF, prévue le 29 décembre à 10 h, heure de Sydney (le 28 à 23 h UTC). L'éditeur dit avoir connaissance d'« exploitations ciblées » de serveurs accessibles depuis Internet, au moyen d'attaques en plusieurs étapes « générées par intelligence artificielle ». Le CERT-FR a relayé l'alerte le jour même. Aucun nombre de victimes n'est donné.
 
 ## Qui est concerné
 
 Toutes les versions de NG et MF jusqu'à 26.0.7 et 25.0.14, y compris celles du 10 décembre. Rien n'est prévu pour la version 24 et les précédentes : il faut passer à la version 26. PaperCut Hive, Pocket, Mobility Print et Print Deploy ne sont pas touchés.
 
-Selon PaperCut, les chaînes d'exploitation ont été trouvées par des experts extérieurs et par le laboratoire de recherche en sécurité d'Anthropic, qui a repéré l'activité et reproduit des exploits dans son laboratoire avec l'aide de son modèle Claude. L'éditeur pense que la date a été choisie pour profiter des effectifs réduits des fêtes.
+Selon PaperCut, les chaînes d'exploitation ont été trouvées par des experts extérieurs et par le laboratoire de recherche en sécurité d'Anthropic, qui a repéré l'activité et reproduit des exploits dans son laboratoire avec l'aide de son modèle Claude.
 
 ![Graphique en barres : victimes de la campagne d'août contre PaperCut par pays, dont 31 en France](victimes-aout.png)
 
@@ -35,8 +35,11 @@ En cas de compromission, l'éditeur conseille de réinstaller entièrement le se
 
 *Mise à jour du 29/12 : les versions 26.0.8 et 25.0.15 sont sorties. Le [bulletin de PaperCut](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/) décrit sept failles, dont deux notées 9,2 sur 10, que les attaques enchaînaient jusqu'à quatre pour exécuter du code à distance. L'éditeur fait état d'un « petit nombre » d'attaques.*
 
+*Mise à jour du 30/12 : la CISA a inscrit quatre failles de PaperCut NG/MF dans son [catalogue des failles exploitées](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) : trois du bulletin du 29 décembre et CVE-2026-94182, corrigée dès le 10 décembre. Les agences fédérales américaines ont jusqu'au 2 janvier pour corriger les plus graves.*
+
 ## Sources
 
+- [CISA : catalogue des failles exploitées (KEV), ajouts du 30 décembre 2026](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [PaperCut : bulletin de sécurité du 29 décembre 2026](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/)
 - [PaperCut : annonce de la mise à jour du 29 décembre](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/)
 - [Alerte du CERT-FR CERTFR-2026-ALE-025](https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/)
