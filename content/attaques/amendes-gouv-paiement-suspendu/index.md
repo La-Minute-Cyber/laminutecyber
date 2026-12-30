@@ -32,7 +32,7 @@ Selon Radio France, le parquet de Paris a ouvert une enquête. D'après Le Monde
 
 Pendant la coupure, le ministère indiquait qu'on pouvait payer par chèque, par serveur vocal, chez un buraliste ou sur les terminaux de la Française des Jeux. Si les fichiers sont authentiques, de vraies références d'amende pourraient rendre de faux avis de paiement très crédibles : ne payez pas depuis un lien reçu par SMS ou e-mail, et tapez vous-même l'adresse du site officiel. Si vous avez déjà réglé une amende par carte, un coup d'œil à vos relevés ne coûte rien.
 
-*Mise à jour du 30/12 : le paiement en ligne a repris le 30 décembre au matin, avec un délai de tolérance pour les jours d'interruption, selon Radio France.*
+*Mise à jour du 30/12 : le paiement en ligne a repris le 30 décembre au matin. Selon Radio France, le ministère de l'Intérieur accorde un délai supplémentaire de 12 jours à ceux dont la date limite de paiement tombait pendant la coupure.*
 
 ## Sources
 
