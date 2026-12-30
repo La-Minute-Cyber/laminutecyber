@@ -83,7 +83,7 @@ La faille est dans SOPE, le cadre logiciel sur lequel repose SOGo, développé p
 
 ![Schéma en quatre étapes : requête piégée, sortie du dossier des ressources, lecture de fichiers, accès à toutes les boîtes aux lettres](mecanisme.png)
 
-Selon mailcow, le correctif est dans les sources de SOPE depuis plus de trois semaines, mais Alinto n'a publié aucune version de SOGo qui le contienne : la dernière, 5.12.14, date du 23 novembre. mailcow a donc intégré lui-même la correction dans son image de SOGo. Les installations de SOGo hors mailcow utilisent le même SOPE ; ce qu'un attaquant peut y lire dépend de leur configuration.
+Selon mailcow, le correctif était dans les sources de SOPE depuis plus de trois semaines, sans aucune version de SOGo qui le contienne. mailcow a donc intégré lui-même la correction dans son image de SOGo. Alinto a publié SOGo et SOPE 5.12.15, qui l'incluent, le 30 décembre. Les installations de SOGo hors mailcow utilisent le même SOPE ; ce qu'un attaquant peut y lire dépend de leur configuration.
 
 ![Extrait des notes de version 2026-12b de mailcow : la faille de SOGo permet de lire les fichiers du conteneur sans connexion et d'accéder à toutes les boîtes aux lettres](notes-mailcow.png)
 *Extrait des [notes de version 2026-12b](https://mailcow.email/posts/2026/release-2026-12/) de mailcow, 28 décembre 2026.*
@@ -92,9 +92,12 @@ Selon mailcow, le correctif est dans les sources de SOPE depuis plus de trois se
 
 - Mettre à jour vers **mailcow 2026-12b** (`./update.sh`) : les versions 2026-12 et 2026-12a ne sont pas corrigées.
 - Si `DOVECOT_MASTER_PASS` est défini dans `mailcow.conf`, le changer après la mise à jour.
+- Hors mailcow, installer **SOGo et SOPE 5.12.15**.
 - Sans mise à jour possible, couper SOGo (`SKIP_SOGO=y`, ce qui désactive webmail, agendas, contacts et ActiveSync) ou ajouter les trois règles nginx publiées par mailcow, puis redémarrer.
 
-mailcow ne donne ni le nombre de serveurs attaqués, ni d'indices de compromission. Pour les utilisateurs de SOGo seul, la suite dépend d'Alinto.
+mailcow ne donne ni le nombre de serveurs attaqués, ni d'indices de compromission.
+
+*Mise à jour du 30/12 : Alinto a publié le 30 décembre SOGo 5.12.15 et SOPE 5.12.15, qui contient le correctif de la faille ; les installations de SOGo hors mailcow peuvent désormais être corrigées.*
 
 ### Sources
 
@@ -102,7 +105,8 @@ mailcow ne donne ni le nombre de serveurs attaqués, ni d'indices de compromissi
 - [NVD : CVE-2026-160795](https://nvd.nist.gov/vuln/detail/CVE-2026-160795)
 - [VulnCheck : avis sur SOPE 5.12.14](https://www.vulncheck.com/advisories/sope-through-5.12.14-unauthenticated-path-traversal-file-read-via-woresourcerequesthandler)
 - [Alinto : correctif de SOPE](https://github.com/Alinto/sope/commit/3f9f2e92f6a50708ab1e357248b5aa71629960b7)
-- [Alinto : journal des versions de SOGo](https://github.com/Alinto/sogo/blob/master/CHANGELOG.md)
+- [Alinto : journal des versions de SOGo (5.12.15, 30 décembre 2026)](https://github.com/Alinto/sogo/blob/master/CHANGELOG.md)
+- [Alinto : journal des modifications de SOPE 5.12.15](https://github.com/Alinto/sope/blob/SOPE-5.12.15/ChangeLog)
 - [mailcow : correctif PR #7866](https://github.com/mailcow/mailcow-dockerized/pull/7866)
 
 
