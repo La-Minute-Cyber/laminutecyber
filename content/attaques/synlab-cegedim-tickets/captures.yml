@@ -1,5 +1,5 @@
 - fichier: alerte-synlab.png
   url: https://www.synlab.fr/alertergpddec2026/
-  texte: "Le 15 décembre 2026, le GIE de SYNLAB France"
+  texte: "Cet incident concerne des informations personnelles"
   jusqua: "Des mesures de sécurité ont été mises en place par Cegedim"
   masquer: [".laboratoire-single-popup"]

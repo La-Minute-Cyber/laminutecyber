@@ -20,7 +20,7 @@ L'outil ne sert plus, et les systèmes de prise en charge des patients ne sont p
 
 ![Chronologie de l'incident, des correctifs d'Ivanti le 8 décembre à l'alerte de SYNLAB France le 29 décembre](chronologie.png)
 
-![Extrait de l'alerte de SYNLAB France décrivant l'accès du 10 décembre et les données concernées](alerte-synlab.png)
+![Extrait de l'alerte de SYNLAB France listant les données contenues dans les anciens tickets, des noms aux numéros de Sécurité sociale](alerte-synlab.png)
 *L'[alerte cybersécurité de SYNLAB France](https://www.synlab.fr/alertergpddec2026/), publiée le 29 décembre 2026.*
 
 ## Une attaque pendant la pose des correctifs
