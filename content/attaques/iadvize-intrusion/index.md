@@ -21,7 +21,7 @@ Le 28 décembre, iAdvize a résumé sur cette page le courriel envoyé à ses cl
 
 ## Le risque pour les clients
 
-L'inquiétude porte sur les outils que les clients ont reliés à iAdvize, par exemple un logiciel de relation client, en y enregistrant leurs identifiants. L'éditeur n'écrit pas qu'ils ont été volés, mais il demande de les remplacer et de chercher dans les journaux de ces outils tout usage depuis le soir du 26 décembre. Une intrusion chez un prestataire peut ainsi ouvrir la porte de ses clients : c'est ce qui s'est passé avec [le service de tickets d'Ivanti](/attaques/ivanti-itsm-cloud-suspendu/) quelques jours plus tôt.
+L'inquiétude porte sur les outils que les clients ont reliés à iAdvize en y enregistrant leurs identifiants. L'éditeur n'écrit pas qu'ils ont été volés, mais il demande de les remplacer et de chercher dans les journaux de ces outils tout usage depuis le soir du 26 décembre. Une intrusion chez un prestataire peut ainsi ouvrir la porte de ses clients : c'est ce qui s'est passé avec [le service de tickets d'Ivanti](/attaques/ivanti-itsm-cloud-suspendu/) quelques jours plus tôt.
 
 ![Mise à jour du 30 décembre sur la page d'état d'iAdvize](statut-iadvize.png)
 *La [page d'état d'iAdvize](https://status.iadvize.com/incidents/pzkw3vrprtwg), mise à jour du 30 décembre 2026.*
