@@ -6,7 +6,7 @@ date: 2026-12-30
 format: "article"
 showHero: False
 tags: ["Cryptographie post-quantique", "NSA", "CISA", "NIST", "ANSSI", "Courbes elliptiques", "IA"]
-summary: "La NSA, la CISA, le NIST et deux offices de la Maison-Blanche désignent quatre familles d'algorithmes à migrer en priorité après les découvertes mathématiques des IA : DSA, groupes Diffie-Hellman dépréciés, cryptographie à couplages et courbes elliptiques autres que P-384 et P-521."
+summary: "La NSA, la CISA, le NIST, le directeur du renseignement national et le directeur national de la cyber désignent quatre familles d'algorithmes à migrer en priorité après les découvertes mathématiques des IA : DSA, groupes Diffie-Hellman dépréciés, cryptographie à couplages et courbes elliptiques autres que P-384 et P-521."
 authors:
   - "gabin"
 ---
