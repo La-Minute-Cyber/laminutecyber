@@ -69,6 +69,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [SYNLAB France : données de santé et numéros de Sécurité sociale de patients volés dans un ancien outil de tickets de Cegedim](https://laminutecyber.fr/attaques/synlab-cegedim-tickets/) : Le réseau de laboratoires SYNLAB France prévient ses patients que d'anciens tickets de support informatique, volés le 10 décembre dans un outil Ivanti exploité par Cegedim, contenaient des données de santé, des numéros de Sécurité sociale et des données bancaires. — 2026-12-29
+
+
 - [Cadastre.gouv.fr : Bercy confirme une intrusion et un vol de données, le portail coupé depuis le 24 décembre](https://laminutecyber.fr/attaques/cadastre-gouv-fr-vol-donnees/) : Une intrusion sur le service de consultation du plan cadastral, dans la nuit du 23 au 24 décembre, a conduit à un vol de données : comptes utilisateurs et documentation cadastrale, propriétaires compris. Le nombre de personnes concernées n'est pas connu. — 2026-12-28
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [SUEZ suspend plus de vingt portails d'abonnés à l'eau après une cyberattaque](https://laminutecyber.fr/attaques/suez-portails-eau-suspendus/) : Depuis le 24 décembre, le portail Tout sur mon eau de SUEZ et plus de vingt sites d'abonnés de collectivités affichent un message de suspension « à la suite d'une cyberattaque ». Aucune fuite de données ni coupure d'eau n'est confirmée. — 2026-12-24
-
-
-- [Ministère de l'Intérieur : des connexions malveillantes vers Hesperis, l'accès mobile aux messageries](https://laminutecyber.fr/attaques/ministere-interieur-hesperis/) : Alerté par l'ANSSI, le ministère de l'Intérieur a coupé Hesperis, le système de gestion des téléphones professionnels qui donne accès aux boîtes mail. Moins d'une vingtaine de comptes sur 15 000 seraient touchés ; la DGSI enquête sur une possible ingérence étrangère. — 2026-12-24
 
 
 
