@@ -49,6 +49,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [GLPI : une faille du plugin GenericObject et une faille de 2020 exploitées, selon la CISA](https://laminutecyber.fr/vulnerabilit%C3%A9s/glpi-genericobject-exploitee/) : La CISA a ajouté le 29 décembre à son catalogue des failles exploitées une faille du plugin GenericObject de GLPI, enchaînée avec une autre pour exécuter du code sans compte, et une faille de GLPI corrigée en 2020. — 2026-12-29
 
 
+- [glibc : une faille vieille de 26 ans donne les droits root à un utilisateur local sur la plupart des distributions Linux](https://laminutecyber.fr/vulnerabilit%C3%A9s/glibc-output-charset-root/) : La faille CVE-2026-136270 de la glibc permet à un utilisateur sans privilège de devenir root via la variable OUTPUT_CHARSET et un programme comme su. Le correctif est sorti le 8 décembre ; les chercheurs ont publié leurs détails le 29. — 2026-12-29
+
+
 - [mailcow : une faille de SOGo exploitée donne accès à toutes les boîtes aux lettres, sans compte](https://laminutecyber.fr/vulnerabilit%C3%A9s/mailcow-sogo-lecture-fichiers/) : Une faille de SOPE, le socle du webmail SOGo, permet de lire les fichiers du serveur sans compte. Dans mailcow, elle mène à toutes les boîtes aux lettres. Le projet signale des attaques et publie un correctif le 28 décembre. — 2026-12-28
 
 
@@ -56,9 +59,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Anacron : une porte dérobée est restée un an dans Debian testing et a atteint Ubuntu 26.10 avant d'être découverte par Google](https://laminutecyber.fr/vulnerabilit%C3%A9s/anacron-porte-derobee/) : Une modification acceptée dans anacron en décembre 2025 cachait une porte dérobée capable d'exécuter un fichier précis en root. Debian testing, Kali et Ubuntu 26.10 sont touchés, pas les versions stables ni LTS. Il faut passer à 2.3-53.1 ou 2.3-50ubuntu1.1. — 2026-12-24
-
-
-- [Windows : la signature SMB peut être contrefaite, pas de correctif, Microsoft publie trois contournements](https://laminutecyber.fr/vulnerabilit%C3%A9s/windows-smb-signature-gmac/) : Une faiblesse du protocole SMB 3.1.1 permet à un attaquant qui intercepte le trafic de contrefaire des messages signés avec AES-GMAC. Samba a corrigé le 10 décembre ; Windows attend son correctif et Microsoft conseille d'imposer le chiffrement SMB d'ici là. — 2026-12-23
 
 
 
@@ -75,13 +75,13 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [iAdvize : la plateforme française de chat en ligne arrêtée depuis le 27 décembre, tous les comptes utilisateurs copiés](https://laminutecyber.fr/attaques/iadvize-intrusion/) : Un intrus a exporté la liste de tous les comptes utilisateurs et des clients de la plateforme de conversation iAdvize, hors ligne depuis le 27 décembre. L'éditeur nantais demande à ses clients de révoquer les identifiants de leurs outils enregistrés chez lui. — 2026-12-30
 
 
+- [ZeroTier : intrusion via une faille zero-day, les utilisateurs de contrôleurs hébergés invités à recréer leurs réseaux](https://laminutecyber.fr/attaques/zerotier-legacy-central/) : Un attaquant a eu accès aux systèmes de ZeroTier du 18 au 22 décembre via une faille inconnue de Legacy Central. Il aurait pu accéder aux clés des contrôleurs hébergés : l'éditeur demande de recréer ses réseaux et de réinitialiser sa double authentification. — 2026-12-29
+
+
 - [SYNLAB France : données de santé et numéros de Sécurité sociale de patients volés dans un ancien outil de tickets de Cegedim](https://laminutecyber.fr/attaques/synlab-cegedim-tickets/) : Le réseau de laboratoires SYNLAB France prévient ses patients que d'anciens tickets de support informatique, volés le 10 décembre dans un outil Ivanti exploité par Cegedim, contenaient des données de santé, des numéros de Sécurité sociale et des données bancaires. — 2026-12-29
 
 
 - [Cadastre.gouv.fr : Bercy confirme une intrusion et un vol de données, le portail coupé depuis le 24 décembre](https://laminutecyber.fr/attaques/cadastre-gouv-fr-vol-donnees/) : Une intrusion sur le service de consultation du plan cadastral, dans la nuit du 23 au 24 décembre, a conduit à un vol de données : comptes utilisateurs et documentation cadastrale, propriétaires compris. Le nombre de personnes concernées n'est pas connu. — 2026-12-28
-
-
-- [Mistral AI : un intrus a eu accès à des bacs à sable de Vibe début novembre, les clients invités à changer leurs secrets](https://laminutecyber.fr/attaques/mistral-vibe-bacs-a-sable/) : Mistral AI a prévenu le 24 décembre des clients de Vibe qu'un tiers avait accédé, les 3 et 4 novembre, à des bacs à sable où tournent ses agents. L'entreprise ne sait pas ce qui a été copié et demande de révoquer les secrets qui ont pu s'y trouver. — 2026-12-27
 
 
 
