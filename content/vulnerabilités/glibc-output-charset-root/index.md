@@ -19,7 +19,7 @@ La variable OUTPUT_CHARSET choisit l'encodage des messages traduits. Depuis son 
 
 ![Les quatre étapes de l'attaque, du réglage de la variable au shell root](mecanisme.png)
 
-Wakefield dit avoir obtenu un shell root sur Debian, Ubuntu en version bureau, RHEL, Fedora, Amazon Linux, Arch et openSUSE, en quelques secondes à une demi-heure selon le système. La technique suppose une glibc 2.32 ou plus récente, ou des correctifs rétroportés, et des traductions installées. Les images serveur et cloud d'Ubuntu sans pack de langue, Alpine et la plupart des images de conteneurs y échappent, selon les chercheurs. Aucune exploitation dans la nature n'est signalée.
+Wakefield dit avoir obtenu un shell root sur Debian, Ubuntu en version bureau, RHEL, Fedora, Amazon Linux, Arch et openSUSE, en quelques secondes à une demi-heure selon le système. La technique suppose une glibc 2.33 ou plus récente, ou les changements de 2.32 et 2.33 rétroportés, et des traductions installées. Les images serveur et cloud d'Ubuntu sans pack de langue, Alpine et la plupart des images de conteneurs y échappent, selon les chercheurs. Aucune exploitation dans la nature n'est signalée.
 
 ## Ce qu'il faut faire
 
@@ -30,7 +30,7 @@ Wakefield dit avoir obtenu un shell root sur Debian, Ubuntu en version bureau, R
 ![Extrait du suivi de sécurité de Debian pour CVE-2026-136270](tracker-debian.png)
 *Le [suivi de sécurité de Debian](https://security-tracker.debian.org/tracker/CVE-2026-136270) pour CVE-2026-136270, avec les versions corrigées.*
 
-Comme Looney Tunables en 2023, la faille passe par une variable d'environnement transmise aux programmes setuid. Elle ne donne pas d'accès à distance, mais transforme n'importe quel compte volé en accès administrateur.
+Comme Looney Tunables en 2023, la faille passe par une variable d'environnement transmise aux programmes setuid. Elle ne donne pas d'accès à distance, mais sur une machine non corrigée, elle transforme un simple compte volé en accès administrateur.
 
 ## Sources
 
