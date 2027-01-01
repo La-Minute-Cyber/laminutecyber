@@ -821,7 +821,7 @@ Si une de ces machines est partagée ou exposée (serveur de test, poste d'un pr
 
 - URL canonique : <https://laminutecyber.fr/attaques/amendes-gouv-paiement-suspendu/>
 - Date de publication : 2026-12-24
-- Dernière modification : 2026-12-30
+- Dernière modification : 2027-01-01
 - Rubrique : attaques
 - Mots-clés : ANTAI, Amendes, Fuite de données, Ministère de l'Intérieur, Hameçonnage
 
@@ -854,12 +854,15 @@ Pendant la coupure, le ministère indiquait qu'on pouvait payer par chèque, par
 
 *Mise à jour du 30/12 : le paiement en ligne a repris le 30 décembre au matin. Selon Radio France, le ministère de l'Intérieur accorde un délai supplémentaire de 12 jours à ceux dont la date limite de paiement tombait pendant la coupure.*
 
+*Mise à jour du 01/01 : amendes.gouv.fr affiche de nouveau une page de maintenance le 1er janvier 2027. La veille, selon l'AFP, Laurent Nuñez avait annoncé la fermeture pour trois jours du site de [France Titres](/attaques/france-titres-sites-etat-coupes/), piraté, un blocage qui devait aussi concerner celui de l'ANTAI.*
+
 ### Sources
 
-- [Page d'accueil d'amendes.gouv.fr (en maintenance du 24 au 30 décembre)](https://www.amendes.gouv.fr/)
+- [Page d'accueil d'amendes.gouv.fr (en maintenance du 24 au 30 décembre, puis de nouveau le 1er janvier 2027)](https://www.amendes.gouv.fr/)
 - [Radio France (ICI) : déclarations du ministère de l'Intérieur et moyens de paiement](https://www.ici.fr/infos/faits-divers-justice/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-l-acces-au-site-suspendu-5305568)
 - [Radio France (ICI) : le site de télépaiement de nouveau accessible, 30 décembre 2026](https://www.ici.fr/infos/faits-divers-justice/amendes-le-site-de-telepaiement-des-contraventions-de-nouveau-accessible-3293780)
 - [France 3 Bretagne : « aucune donnée personnelle n'est concernée », selon le ministère](https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/piratage-du-site-de-paiement-des-contraventions-le-ministere-de-l-interieur-affirme-qu-aucun-donnee-personnelle-n-est-concernee-3471410.html)
+- [LCP (avec AFP) : fermeture des sites de France Titres et de l'ANTAI, 31 décembre 2026](https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics)
 - [FrenchBreaches : analyse des fichiers diffusés](https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4)
 - [FrenchWeb : enquête du parquet de Paris et avis de l'ANSSI, selon Le Monde](https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b)
 - [ZATAZ : la revendication d'Angel_Batista](https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/)
