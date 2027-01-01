@@ -6,12 +6,12 @@ date: 2026-12-29
 format: "article"
 showHero: False
 tags: ["ZeroTier", "VPN", "Zero-day", "Intrusion", "MFA"]
-summary: "Un attaquant a eu accès aux systèmes de ZeroTier du 18 au 22 décembre via une faille inconnue de Legacy Central. Il a pu atteindre les clés des contrôleurs hébergés : l'éditeur demande de recréer ses réseaux et de réinitialiser sa double authentification."
+summary: "Un attaquant a eu accès aux systèmes de ZeroTier du 18 au 22 décembre via une faille inconnue de Legacy Central. Il aurait pu accéder aux clés des contrôleurs hébergés : l'éditeur demande de recréer ses réseaux et de réinitialiser sa double authentification."
 authors:
   - "gabin"
 ---
 
-ZeroTier, le réseau privé virtuel maillé qui relie les machines de nombreuses PME et particuliers, a subi une intrusion entre le 18 et le 22 décembre. Détectée le 21, elle a été annoncée le 24 au soir, heure du Pacifique, sur la [page de statut](https://status.zerotier.com/posts/details/PEAUZTB) : l'attaquant a atteint le réseau interne, des bases de données, des données de facturation limitées et peut-être les dépôts de code. Surtout, il a pu atteindre les clés des contrôleurs hébergés par ZeroTier.
+ZeroTier, le réseau privé virtuel maillé qui relie les machines de nombreuses PME et particuliers, a subi une intrusion entre le 18 et le 22 décembre. Détectée le 21, elle a été annoncée le 24 au soir, heure du Pacifique, sur la [page de statut](https://status.zerotier.com/posts/details/PEAUZTB) : l'attaquant a atteint le réseau interne, des bases de données, des données de facturation limitées et peut-être les dépôts de code. Surtout, il aurait pu accéder aux clés des contrôleurs hébergés par ZeroTier.
 
 ## Pourquoi il faut recréer ses réseaux
 
@@ -30,7 +30,7 @@ La cause serait une faille zero-day, c'est-à-dire inconnue jusque-là, dans le 
 ![Extrait de la FAQ d'assistance de ZeroTier sur la nécessité de recréer les réseaux](faq-zerotier.png)
 *La [FAQ d'assistance de ZeroTier](https://docs.zerotier.com/incident-support-faq/), publiée le 29 décembre 2026.*
 
-Le nombre de comptes touchés et la nature de la faille restent inconnus. Un service hébergé concentre les clés de milliers de réseaux : un contrôleur autohébergé évite ce point unique, pour qui peut l'administrer.
+Le nombre de comptes touchés et la nature de la faille restent inconnus. Un service hébergé concentre les clés des réseaux de tous ses clients : un contrôleur autohébergé évite ce point unique, pour qui peut l'administrer.
 
 ## Sources
 
