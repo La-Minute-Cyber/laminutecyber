@@ -69,6 +69,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 
+- [France Titres : des données compromises, l'État ferme impots.gouv.fr et les sites de l'Intérieur par précaution](https://laminutecyber.fr/attaques/france-titres-sites-etat-coupes/) : Le ministère de l'Intérieur confirme une compromission de données chez France Titres et coupe ses sites ouverts au public ; la DGFiP ferme impots.gouv.fr jusqu'au 4 janvier. Le parquet relie quatre attaques à un même auteur. — 2026-12-31
+
+
 - [iAdvize : la plateforme française de chat en ligne arrêtée depuis le 27 décembre, tous les comptes utilisateurs copiés](https://laminutecyber.fr/attaques/iadvize-intrusion/) : Un intrus a exporté la liste de tous les comptes utilisateurs et des clients de la plateforme de conversation iAdvize, hors ligne depuis le 27 décembre. L'éditeur nantais demande à ses clients de révoquer les identifiants de leurs outils enregistrés chez lui. — 2026-12-30
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [Mistral AI : un intrus a eu accès à des bacs à sable de Vibe début novembre, les clients invités à changer leurs secrets](https://laminutecyber.fr/attaques/mistral-vibe-bacs-a-sable/) : Mistral AI a prévenu le 24 décembre des clients de Vibe qu'un tiers avait accédé, les 3 et 4 novembre, à des bacs à sable où tournent ses agents. L'entreprise ne sait pas ce qui a été copié et demande de révoquer les secrets qui ont pu s'y trouver. — 2026-12-27
-
-
-- [Réservations d'hôtel volées et faux WhatsApp : Dayuse, Campanile et une année de fuites chez les prestataires](https://laminutecyber.fr/attaques/reservations-hotel-whatsapp/) : Dayuse, Campanile et le CRM hôtelier Experience CRM confirment en une semaine des accès à des réservations. Le scénario est connu depuis Medialog : les escrocs citent le vrai séjour sur WhatsApp et réclament la carte bancaire. — 2026-12-26
 
 
 
