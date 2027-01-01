@@ -2,3 +2,4 @@
   url: https://docs.zerotier.com/incident-support-faq/
   texte: "ZeroTier-hosted controllers were rebuilt with new keys"
   jusqua: "Should I create my new network"
+  masquer: ["#hs-banner-parent", "#hs-eu-cookie-confirmation"]
