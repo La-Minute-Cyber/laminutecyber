@@ -1,0 +1,4 @@
+- fichier: faq-zerotier.png
+  url: https://docs.zerotier.com/incident-support-faq/
+  texte: "ZeroTier-hosted controllers were rebuilt with new keys"
+  jusqua: "Should I create my new network"
