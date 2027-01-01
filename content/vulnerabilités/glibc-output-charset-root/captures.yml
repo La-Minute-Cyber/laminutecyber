@@ -1,4 +1,4 @@
 - fichier: tracker-debian.png
   url: https://security-tracker.debian.org/tracker/CVE-2026-136270
-  texte: "The OUTPUT_CHARSET environment variable"
+  texte: "Vulnerable and fixed packages"
   jusqua: "The information below is based"
