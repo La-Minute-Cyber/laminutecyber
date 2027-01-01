@@ -22,7 +22,7 @@ Selon le [communiqué du ministère](https://www.interieur.gouv.fr/actualites/co
 
 ## L'État coupe lui-même ses services
 
-Le 31 décembre, Laurent Nuñez a annoncé en point presse la fermeture de tous les sites du ministère de l'Intérieur ouverts au public pendant trois jours, « pour effectuer les vérifications nécessaires », selon franceinfo. D'après l'AFP, le site de l'ANTAI, qui sert à payer les amendes, était aussi concerné ; il répondait encore dans la nuit du 1er janvier.
+Le 31 décembre, Laurent Nuñez a annoncé en point presse la fermeture de tous les sites du ministère de l'Intérieur ouverts au public pendant trois jours, « pour effectuer les vérifications nécessaires », selon franceinfo. D'après l'AFP, le site de l'ANTAI, qui sert à payer les amendes, était aussi concerné ; amendes.gouv.fr était en maintenance le 1er janvier à la mi-journée.
 
 La DGFiP est allée plus loin. Sans faire état d'une intrusion chez elle, elle a suspendu « par précaution » l'accès à toutes ses applications exposées sur Internet, y compris celles de ses partenaires, « dans un contexte de recrudescence des cyberattaques visant les sites publics comme privés ». Jusqu'au matin du 4 janvier, impossible d'ouvrir son espace particulier ou professionnel, ni même de télécharger un formulaire. Des « mesures de tolérance » sont promises pour les démarches et les paiements bloqués.
 
@@ -60,11 +60,14 @@ Ces fermetures tombent huit jours après la promulgation de la [loi de transposi
 
 La question ouverte est désormais le volume réel des données prises chez France Titres, que seule la notification à la CNIL et aux usagers permettra de connaître. D'ici là, la réouverture des sites du 4 janvier dira si la stratégie de coupure préventive annoncée par le Premier ministre devient la règle.
 
+*Mise à jour du 01/01 : amendes.gouv.fr, le site de paiement des amendes de l'ANTAI, qui répondait encore dans la nuit, affiche une page de maintenance le 1er janvier à la mi-journée.*
+
 ## Sources
 
 - [Ministère de l'Intérieur : « France Titres - Suspension temporaire du site des services en ligne à la suite d'un incident de sécurité », 31 décembre 2026](https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite)
 - [DGFiP : avis d'indisponibilité des portails et d'impots.gouv.fr, du 31 décembre 2026 au 4 janvier 2027](https://www.impots.gouv.fr/actualite/indisponibilite-des-portails-de-la-dgfip-et-du-site-impotsgouvfr-du-31-decembre-2026-au-4)
 - [Ministère de l'Économie : accès illégitimes au service de consultation du plan cadastral, 28 décembre 2026](https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/)
+- [Page d'accueil d'amendes.gouv.fr, en maintenance le 1er janvier 2027](https://www.amendes.gouv.fr/)
 - [Sébastien Lecornu sur X, 30 décembre 2026](https://x.com/SebLecornu/status/2138227164684182004)
 - [LCP (avec AFP) : le parquet de Paris relie les quatre attaques à un même auteur, 31 décembre 2026](https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics)
 - [LCP : le site de l'Assemblée nationale défiguré, 30 décembre 2026](https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444)
