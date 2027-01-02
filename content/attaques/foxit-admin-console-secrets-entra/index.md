@@ -1,5 +1,5 @@
 ---
-title: "Foxit : une faille de l'Admin Console exploitée pour voler des secrets Entra ID, les clients doivent les supprimer"
+title: "Foxit : une faille de l'Admin Console exploitée pour voler des secrets Entra ID, à supprimer par les clients"
 coverTitle: "Foxit, secrets volés"
 coverKicker: "Intrusion · 31 décembre 2026"
 date: 2026-12-31
