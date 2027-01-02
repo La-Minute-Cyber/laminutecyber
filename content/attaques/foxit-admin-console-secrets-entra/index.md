@@ -12,7 +12,7 @@ authors:
   - "gabin"
 ---
 
-L'éditeur de logiciels PDF Foxit a publié le 31 décembre un [avis de sécurité](https://www.foxit.com/support/security-advisories/) sur une attaque visant ses systèmes, dont la Foxit Admin Console, sa console d'administration en ligne. Les attaquants ont exploité une faille d'autorisation entre clients (« cross-tenant ») : depuis un compte, ils ont pu lire les réglages d'intégration et les identifiants d'autres organisations. Foxit a observé des connexions non autorisées à des applications Microsoft Entra ID de ses clients. Il ne dit pas combien d'organisations sont touchées.
+L'éditeur de logiciels PDF Foxit a publié le 31 décembre un [avis de sécurité](https://www.foxit.com/support/security-advisories/) sur une attaque visant ses systèmes, dont la Foxit Admin Console, sa console d'administration en ligne. Les attaquants ont exploité une faille d'autorisation entre clients (« cross-tenant ») : depuis un compte, ils ont pu lire les réglages d'intégration et les identifiants d'autres organisations. Foxit a observé des connexions non autorisées à des applications Microsoft Entra ID de ses clients. Il ne dit pas combien d'organisations sont touchées.
 
 ## Un secret qui ouvre l'annuaire
 
@@ -38,4 +38,4 @@ Les prestataires qui gèrent la console pour plusieurs clients doivent contrôle
 
 ## Sources
 
-- [Foxit, avis de sécurité du 31 décembre 2026 « Coordinated Cyberattack Affecting Foxit Systems, Including Foxit Admin Console »](https://www.foxit.com/support/security-advisories/)
+- [Foxit, avis de sécurité du 31 décembre 2026 « Coordinated Cyberattack Affecting Foxit Systems, Including Foxit Admin Console »](https://www.foxit.com/support/security-advisories/)

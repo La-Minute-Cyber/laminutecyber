@@ -2,3 +2,4 @@
   url: https://www.foxit.com/support/security-advisories/
   texte: "Security Advisory: Coordinated Cyberattack"
   jusqua: "Timeline"
+  masquer: [".cky-consent-container", ".cky-overlay", ".cky-modal", ".cky-btn-revisit-wrapper", ".cky-consent-bar"]
