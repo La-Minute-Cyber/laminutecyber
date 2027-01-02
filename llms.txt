@@ -72,6 +72,9 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 - [France Titres : des données compromises, l'État ferme impots.gouv.fr et les sites de l'Intérieur par précaution](https://laminutecyber.fr/attaques/france-titres-sites-etat-coupes/) : Le ministère de l'Intérieur confirme une compromission de données chez France Titres et coupe ses sites ouverts au public ; la DGFiP ferme impots.gouv.fr jusqu'au 4 janvier. Le parquet relie quatre attaques à un même auteur. — 2026-12-31
 
 
+- [Foxit : une faille de l'Admin Console exploitée pour voler des secrets Entra ID, à supprimer par les clients](https://laminutecyber.fr/attaques/foxit-admin-console-secrets-entra/) : Des attaquants ont exploité une faille d'autorisation entre clients de la Foxit Admin Console et lu des secrets d'intégration, dont ceux de la synchronisation avec Microsoft Entra ID. Le correctif ne révoque pas les clés volées : les administrateurs doivent les supprimer eux-mêmes. — 2026-12-31
+
+
 - [iAdvize : la plateforme française de chat en ligne arrêtée depuis le 27 décembre, tous les comptes utilisateurs copiés](https://laminutecyber.fr/attaques/iadvize-intrusion/) : Un intrus a exporté la liste de tous les comptes utilisateurs et des clients de la plateforme de conversation iAdvize, hors ligne depuis le 27 décembre. L'éditeur nantais demande à ses clients de révoquer les identifiants de leurs outils enregistrés chez lui. — 2026-12-30
 
 
@@ -79,9 +82,6 @@ Média français d’actualité cybersécurité. Les articles sont courts, en fr
 
 
 - [SYNLAB France : données de santé et numéros de Sécurité sociale de patients volés dans un ancien outil de tickets de Cegedim](https://laminutecyber.fr/attaques/synlab-cegedim-tickets/) : Le réseau de laboratoires SYNLAB France prévient ses patients que d'anciens tickets de support informatique, volés le 10 décembre dans un outil Ivanti exploité par Cegedim, contenaient des données de santé, des numéros de Sécurité sociale et des données bancaires. — 2026-12-29
-
-
-- [Cadastre.gouv.fr : Bercy confirme une intrusion et un vol de données, le portail coupé depuis le 24 décembre](https://laminutecyber.fr/attaques/cadastre-gouv-fr-vol-donnees/) : Une intrusion sur le service de consultation du plan cadastral, dans la nuit du 23 au 24 décembre, a conduit à un vol de données : comptes utilisateurs et documentation cadastrale, propriétaires compris. Le nombre de personnes concernées n'est pas connu. — 2026-12-28
 
 
 
