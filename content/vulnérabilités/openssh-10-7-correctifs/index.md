@@ -11,13 +11,13 @@ authors:
   - "gabin"
 ---
 
-OpenSSH 10.7, publié le 28 décembre, est la plus grosse mise à jour récente du logiciel qui sert à administrer la plupart des serveurs Linux et BSD. Selon les [notes de version](https://www.openssh.com/releasenotes.html), les développeurs ont intégré en deux mois et demi plus de changements que pendant toute l'année 2025. Ils l'attribuent aux signalements de la communauté et au scanner de code libre d'Anthropic : beaucoup de rapports récents viennent d'outils d'IA.
+OpenSSH 10.7, publié le 28 décembre, est la plus grosse mise à jour récente du logiciel qui sert à administrer la plupart des serveurs Linux et BSD. Selon les [notes de version](https://www.openssh.com/releasenotes.html), les développeurs ont intégré en deux mois et demi plus de changements que pendant toute l'année 2025. Ils l'attribuent aux signalements de la communauté et à l'outil d'Anthropic qui analyse les logiciels libres : beaucoup de rapports récents viennent d'outils d'IA.
 
-![Nombre de changements listés dans les notes de version, de 48 pour 10.0 à 293 pour 10.7](entrees.png)
+![Nombre de changements listés dans les notes de version, de 49 pour 10.0 à 293 pour 10.7](entrees.png)
 
 ## Des mises à jour plus fréquentes
 
-L'équipe a remarqué que des failles trouvées par l'IA étaient ensuite redécouvertes par d'autres chercheurs. Elle en conclut que des attaquants qui ne signalent rien peuvent les trouver aussi, et publiera donc plus souvent, sans attendre la version prévue. Sur les 53 points de sécurité, elle juge que seuls trois ont un impact réel : une corruption mémoire du client dans le mode de multiplexage « -O proxy », qui n'est pas activé par défaut, face à un serveur malveillant ; une substitution de ticket Kerberos, possible seulement pour un attaquant placé entre le serveur et son KDC ; une usurpation de serveur quand la bibliothèque LDNS est mal configurée. Les notes ne signalent aucune exploitation.
+L'équipe a remarqué que des failles trouvées par l'IA étaient ensuite redécouvertes par d'autres chercheurs. Elle en conclut que des attaquants qui ne signalent rien peuvent les trouver aussi, et publiera donc plus souvent, sans attendre la version prévue. Sur les 53 points de sécurité, tous sauf trois ont selon elle un impact limité ou sont difficiles à atteindre en pratique. Les trois autres : une corruption mémoire du client dans le mode de multiplexage « -O proxy », qui n'est pas activé par défaut, face à un serveur malveillant ; une substitution de ticket Kerberos, possible seulement pour un attaquant placé entre le serveur et son KDC ; une usurpation de serveur quand la bibliothèque LDNS est mal configurée. Les notes ne signalent aucune exploitation.
 
 ![Début des notes de version d'OpenSSH 10.7](notes-openssh.png)
 *Les [notes de version d'OpenSSH 10.7](https://www.openssh.com/txt/release-10.7), 28 décembre 2026.*
